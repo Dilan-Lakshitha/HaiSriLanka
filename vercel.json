@@ -14,11 +14,421 @@
   "redirects": [
     {
       "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
       "destination": "https://www.haisrilanka.com/en",
       "permanent": true
     },
     {
-      "source": "/",
+      "source": "/index.csr.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/yalpanam.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/tour.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/sri-lanka-tours",
+      "permanent": true
+    },
+    {
+      "source": "/tours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/sri-lanka-tours",
+      "permanent": true
+    },
+    {
+      "source": "/packages.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/about",
+      "permanent": true
+    },
+    {
+      "source": "/booking.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/contact",
+      "permanent": true
+    },
+    {
+      "source": "/gallery.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/contact",
+      "permanent": true
+    },
+    {
+      "source": "/faq.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/faq",
+      "permanent": true
+    },
+    {
+      "source": "/daytours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/daytour.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/destination.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/destinations",
+      "permanent": true
+    },
+    {
+      "source": "/destinations.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/destinations",
+      "permanent": true
+    },
+    {
+      "source": "/multidaytours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/multi-day-tours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/eightdaystours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/classicsrilanka.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/fifteendaystours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/fivetours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/fivedaystours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/dayTours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/DayTours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/Destination.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/destinations",
+      "permanent": true
+    },
+    {
+      "source": "/eightDaysTours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/classicSrilanka.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/ClassicSrilanka.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/FifteenDaysTours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/FiveTours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/Yalpanam.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/multiDayTours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/MultiDayTours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/FiveDaysTours.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/index.csr.html",
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/yalpanam.html",
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/tour.html",
+      "destination": "https://www.haisrilanka.com/en/sri-lanka-tours",
+      "permanent": true
+    },
+    {
+      "source": "/tours.html",
+      "destination": "https://www.haisrilanka.com/en/sri-lanka-tours",
+      "permanent": true
+    },
+    {
+      "source": "/packages.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
       "destination": "https://www.haisrilanka.com/en",
       "permanent": true
     },
@@ -48,33 +458,58 @@
       "permanent": true
     },
     {
-      "source": "/yalpanam.html",
-      "destination": "https://www.haisrilanka.com/en",
+      "source": "/daytours.html",
+      "destination": "https://www.haisrilanka.com/en/day-tours",
       "permanent": true
     },
     {
-      "source": "/Yalpanam.html",
-      "destination": "https://www.haisrilanka.com/en",
+      "source": "/daytour.html",
+      "destination": "https://www.haisrilanka.com/en/day-tours",
       "permanent": true
     },
     {
-      "source": "/tour.html",
-      "destination": "https://www.haisrilanka.com/en/sri-lanka-tours",
+      "source": "/destination.html",
+      "destination": "https://www.haisrilanka.com/en/destinations",
       "permanent": true
     },
     {
-      "source": "/tours.html",
-      "destination": "https://www.haisrilanka.com/en/sri-lanka-tours",
+      "source": "/destinations.html",
+      "destination": "https://www.haisrilanka.com/en/destinations",
       "permanent": true
     },
     {
-      "source": "/packages.html",
+      "source": "/multidaytours.html",
       "destination": "https://www.haisrilanka.com/en/multi-day-tours",
       "permanent": true
     },
     {
-      "source": "/services.html",
-      "destination": "https://www.haisrilanka.com/en",
+      "source": "/multi-day-tours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/eightdaystours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/classicsrilanka.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/fifteendaystours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/fivetours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/fivedaystours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
       "permanent": true
     },
     {
@@ -88,22 +523,7 @@
       "permanent": true
     },
     {
-      "source": "/daytours.html",
-      "destination": "https://www.haisrilanka.com/en/day-tours",
-      "permanent": true
-    },
-    {
-      "source": "/destination.html",
-      "destination": "https://www.haisrilanka.com/en/destinations",
-      "permanent": true
-    },
-    {
       "source": "/Destination.html",
-      "destination": "https://www.haisrilanka.com/en/destinations",
-      "permanent": true
-    },
-    {
-      "source": "/destinations.html",
       "destination": "https://www.haisrilanka.com/en/destinations",
       "permanent": true
     },
@@ -128,18 +548,33 @@
       "permanent": true
     },
     {
-      "source": "/fifteendaystours.html",
-      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
-      "permanent": true
-    },
-    {
       "source": "/FiveTours.html",
       "destination": "https://www.haisrilanka.com/en/multi-day-tours",
       "permanent": true
     },
     {
-      "source": "/fivetours.html",
+      "source": "/Yalpanam.html",
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/multiDayTours.html",
       "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/MultiDayTours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/FiveDaysTours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "destination": "https://www.haisrilanka.com/en",
       "permanent": true
     },
     {
@@ -174,14 +609,25 @@
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "haisrilanka.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "haisrilanka.com"
+        }
+      ],
       "destination": "https://www.haisrilanka.com/:path*",
       "permanent": true
     }
   ],
   "rewrites": [
-    { "source": "/api/contact", "destination": "/api/contact" },
-    { "source": "/api/bookings", "destination": "/api/bookings" },
+    {
+      "source": "/api/contact",
+      "destination": "/api/contact"
+    },
+    {
+      "source": "/api/bookings",
+      "destination": "/api/bookings"
+    },
     {
       "source": "/((?!assets/).*)",
       "destination": "/index.html"
@@ -191,16 +637,31 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        }
       ]
     },
     {
       "source": "/sitemap(.*).xml",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, follow" },
-        { "key": "Content-Type", "value": "application/xml; charset=utf-8" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
       ]
     },
     {
@@ -214,15 +675,30 @@
     },
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/(.*)\\.js",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/(.*)\\.css",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

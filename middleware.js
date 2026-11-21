@@ -216,14 +216,13 @@ function requestHost(request, url) {
 function redirectTo(pathname, search, hash = '') {
   const path = pathname.startsWith('/') ? pathname : `/${pathname}`;
   const location = `${SITE_URL}${path}${search || ''}${hash || ''}`;
-  return new Response(null, {
-    status: 301,
-    headers: {
-      location,
-      // Help some crawlers that prefer Refresh alongside Location.
-      refresh: `0;url=${location}`,
-    },
-  });
+  // Absolute URL required (GSC / check:robots). Response.redirect keeps a full URL;
+  // also set Refresh in case a CDN relativizes Location on same-host hops.
+  const res = Response.redirect(location, 301);
+  const headers = new Headers(res.headers);
+  headers.set('Location', location);
+  headers.set('Refresh', `0;url=${location}`);
+  return new Response(null, { status: 301, headers });
 }
 
 /** UI tabs must not create crawlable duplicates (?tab=multi-day → clean URL + #hash). */

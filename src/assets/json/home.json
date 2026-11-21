@@ -30,30 +30,30 @@
       "src": "/assets/images/hero/carousel-nine-arch-ella.webp",
       "alt": "Nine Arch Bridge and tea country near Ella, Sri Lanka",
       "title": "Ella Nine Arch Bridge",
-      "width": 1400,
-      "height": 1120
+      "width": 1280,
+      "height": 1024
     },
     "images": [
       {
-        "src": "/assets/images/hero/carousel-guest-moments.webp",
+        "src": "/assets/images/hero/collage/main.webp",
         "alt": "Hai Sri Lanka guest moments, king coconuts, tuk tuk rides, cycling, and elephant experiences",
         "title": "Guest moments",
-        "width": 960,
-        "height": 540
+        "width": 1100,
+        "height": 900
       },
       {
         "src": "/assets/images/hero/carousel-safari-guests.webp",
         "alt": "Travelers on a Sri Lanka jeep safari with elephants nearby",
         "title": "Safari moments",
-        "width": 600,
-        "height": 450
+        "width": 960,
+        "height": 720
       },
       {
         "src": "/assets/images/hero/carousel-dambulla-guests.webp",
         "alt": "Travelers with their guide at Dambulla Cave Temple in Sri Lanka",
         "title": "Temple visits",
-        "width": 1280,
-        "height": 720
+        "width": 1024,
+        "height": 576
       },
       {
         "src": "/assets/images/hero/carousel-yala-leopard.webp",
@@ -66,8 +66,8 @@
         "src": "/assets/images/hero/carousel-nine-arch-ella.webp",
         "alt": "Nine Arch Bridge rising above tea plantations in Ella",
         "title": "Ella highlands",
-        "width": 1400,
-        "height": 1120
+        "width": 1280,
+        "height": 1024
       }
     ]
   },

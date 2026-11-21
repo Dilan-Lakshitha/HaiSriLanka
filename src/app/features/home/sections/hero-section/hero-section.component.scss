@@ -57,18 +57,21 @@
     }
   }
 
+  /* Opacity only — grid layout lives in index.html (survives adoption). */
+
   &__veil {
     position: absolute;
     inset: 0;
     z-index: 1;
+    /* Lighter mid-frame so the collage stays readable; keep bottom dark for copy. */
     background:
-      linear-gradient(180deg, rgba(15, 39, 68, 0.4) 0%, rgba(15, 39, 68, 0.18) 42%, rgba(9, 24, 44, 0.9) 100%),
-      linear-gradient(90deg, rgba(11, 61, 46, 0.35), transparent 55%);
+      linear-gradient(180deg, rgba(15, 39, 68, 0.28) 0%, rgba(15, 39, 68, 0.08) 38%, rgba(9, 24, 44, 0.78) 100%),
+      linear-gradient(90deg, rgba(11, 61, 46, 0.22), transparent 52%);
 
     @media (max-width: 768px) {
       background:
-        linear-gradient(180deg, rgba(15, 39, 68, 0.45) 0%, rgba(15, 39, 68, 0.22) 38%, rgba(9, 24, 44, 0.92) 100%),
-        linear-gradient(90deg, rgba(11, 61, 46, 0.28), transparent 70%);
+        linear-gradient(180deg, rgba(15, 39, 68, 0.32) 0%, rgba(15, 39, 68, 0.1) 34%, rgba(9, 24, 44, 0.82) 100%),
+        linear-gradient(90deg, rgba(11, 61, 46, 0.18), transparent 70%);
     }
   }
 
@@ -94,6 +97,7 @@
     text-transform: uppercase;
     font-size: 0.82rem;
     font-weight: 600;
+    text-shadow: 0 1px 10px rgba(9, 24, 44, 0.55);
 
     @media (max-width: 768px) {
       margin: 0 0 0.5rem;
@@ -108,6 +112,7 @@
     font-size: clamp(2.1rem, 5vw, 3.6rem);
     color: var(--color-sand);
     font-weight: 700;
+    text-shadow: 0 2px 18px rgba(9, 24, 44, 0.65);
 
     @media (max-width: 768px) {
       margin: 0 0 0.55rem;
@@ -123,6 +128,7 @@
     font-size: clamp(0.98rem, 1.8vw, 1.12rem);
     line-height: 1.6;
     opacity: 0.92;
+    text-shadow: 0 1px 12px rgba(9, 24, 44, 0.55);
 
     @media (max-width: 768px) {
       margin: 0 0 1.1rem;

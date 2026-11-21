@@ -41,6 +41,17 @@ function robotsFromHtml(html) {
   return (m?.[1] || '').toLowerCase().replace(/\s+/g, '');
 }
 
+/** Resolve Location to absolute www URL (Vercel may relativize same-host redirects). */
+function resolveWwwLocation(location, requestBase = SITE) {
+  const raw = String(location || '').trim();
+  if (!raw) return '';
+  try {
+    return new URL(raw, requestBase).href;
+  } catch {
+    return raw;
+  }
+}
+
 async function probe(path, base = SITE) {
   const res = await fetch(`${base}${path}`, {
     redirect: 'manual',
@@ -50,14 +61,16 @@ async function probe(path, base = SITE) {
     },
   });
   const xRobots = (res.headers.get('x-robots-tag') || '').toLowerCase();
-  const location = res.headers.get('location') || '';
+  const locationRaw = res.headers.get('location') || '';
+  const refresh = res.headers.get('refresh') || '';
+  const location = resolveWwwLocation(locationRaw, base);
   let html = '';
   let meta = '';
   if (res.status === 200 || res.status === 404) {
     html = await res.text();
     meta = robotsFromHtml(html);
   }
-  return { path, status: res.status, xRobots, meta, location, html };
+  return { path, status: res.status, xRobots, meta, location, locationRaw, refresh, html };
 }
 
 function assertIndexable(result) {
@@ -101,11 +114,45 @@ function assertRedirect(result) {
   if (result.status < 300 || result.status >= 400) {
     errors.push(`expected redirect, got ${result.status}`);
   }
-  if (!result.location.startsWith('https://www.haisrilanka.com/')) {
-    errors.push(`expected absolute www Location, got "${result.location}"`);
+  const loc = result.location || '';
+  if (!loc.startsWith('https://www.haisrilanka.com/')) {
+    errors.push(
+      `expected absolute www Location, got "${result.locationRaw || loc}"`,
+    );
   }
-  if (/\.html($|\?)/i.test(result.location)) {
-    errors.push(`redirect target still ends with .html: ${result.location}`);
+  if (/\.html($|\?)/i.test(loc)) {
+    errors.push(`redirect target still ends with .html: ${loc}`);
+  }
+  return errors;
+}
+
+/**
+ * Apex→www is often a Vercel *domain* redirect (preserves path, including .html).
+ * That hop cannot be overridden from vercel.json. Require www host, and if the
+ * first Location still ends in .html, the next hop on www must be a clean URL.
+ */
+async function assertApexRedirect(result) {
+  const errors = [];
+  if (result.status < 300 || result.status >= 400) {
+    errors.push(`expected redirect, got ${result.status}`);
+  }
+  const loc = result.location || '';
+  if (!loc.startsWith('https://www.haisrilanka.com/')) {
+    errors.push(
+      `expected www Location, got "${result.locationRaw || loc}"`,
+    );
+    return errors;
+  }
+  if (!/\.html($|\?)/i.test(loc)) {
+    return errors;
+  }
+  const wwwUrl = new URL(loc);
+  const second = await probe(`${wwwUrl.pathname}${wwwUrl.search}`);
+  const secondErrors = assertRedirect(second);
+  if (secondErrors.length) {
+    errors.push(
+      `apex kept .html (${loc}); www follow-up failed: ${secondErrors.join('; ')}`,
+    );
   }
   return errors;
 }
@@ -156,10 +203,10 @@ async function main() {
     }
   }
 
-  // Apex host must not stay on non-www or index.html
+  // Apex must move to www; .html may survive the platform host hop, then clean on www.
   for (const path of ['/', '/index.html', '/en/blog']) {
     const result = await probe(path, 'https://haisrilanka.com');
-    const errors = assertRedirect(result);
+    const errors = await assertApexRedirect(result);
     if (errors.length) {
       failures.push({ ...result, path: `apex${path}`, errors });
     } else {

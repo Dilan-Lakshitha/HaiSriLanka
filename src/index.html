@@ -21,7 +21,7 @@
       rel="preload"
       as="image"
       type="image/avif"
-      href="/assets/images/hero/carousel-guest-moments-800.avif"
+      href="/assets/images/hero/collage/main-800.avif"
       media="(max-width: 900px)"
       fetchpriority="high"
     />
@@ -29,7 +29,7 @@
       rel="preload"
       as="image"
       type="image/avif"
-      href="/assets/images/hero/carousel-guest-moments.avif"
+      href="/assets/images/hero/collage/main.avif"
       media="(min-width: 901px)"
       fetchpriority="high"
     />
@@ -165,21 +165,48 @@
       html.hsl-home #hsl-lcp-hero {
         display: block;
       }
-      #hsl-lcp-hero img,
-      #hsl-lcp-hero picture {
+      /* Collage grid — works in #hsl-lcp-hero and after Angular adopts into .hero */
+      .hsl-collage,
+      .hero__collage {
+        display: grid;
+        grid-template-columns: 1.35fr 0.7fr 0.7fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 5px;
+        width: 100%;
+        height: 100%;
+        background: #0b3d2e;
+        transition: opacity 0.9s ease;
+      }
+      .hsl-collage__main {
+        grid-column: 1;
+        grid-row: 1 / -1;
+        margin: 0;
         width: 100%;
         height: 100%;
         display: block;
       }
-      #hsl-lcp-hero img {
+      .hsl-collage__main img,
+      .hsl-collage__tile {
+        width: 100%;
+        height: 100%;
+        display: block;
         object-fit: cover;
         object-position: center;
       }
+      .hsl-collage__tile--tuk { grid-column: 2; grid-row: 1; }
+      .hsl-collage__tile--cycle { grid-column: 3; grid-row: 1; }
+      .hsl-collage__tile--bath { grid-column: 2; grid-row: 2; }
+      .hsl-collage__tile--ride { grid-column: 3; grid-row: 2; }
       @media (max-width: 768px) {
         #hsl-lcp-hero {
           height: 62svh;
           min-height: 24rem;
           max-height: none;
+        }
+        .hsl-collage,
+        .hero__collage {
+          grid-template-columns: 1.2fr 0.7fr 0.7fr;
+          gap: 3px;
         }
       }
       app-root {
@@ -249,32 +276,71 @@
       for Angular bootstrap (PSI "element render delay").
     -->
     <div id="hsl-lcp-hero" aria-hidden="true">
-      <picture id="hsl-lcp-picture">
-        <!-- Mobile: fixed 800w (~27KiB) — high-DPR phones were picking 1280 and failing PSI. -->
-        <source
-          media="(max-width: 900px)"
-          type="image/avif"
-          srcset="/assets/images/hero/carousel-guest-moments-800.avif"
-        />
-        <source
-          media="(max-width: 900px)"
-          type="image/webp"
-          srcset="/assets/images/hero/carousel-guest-moments-800.webp"
-        />
-        <source
-          type="image/avif"
-          srcset="/assets/images/hero/carousel-guest-moments.avif"
+      <!-- CSS collage: sharp main photo is LCP (~105KiB AVIF); side tiles are small + low priority. -->
+      <div id="hsl-lcp-picture" class="hsl-collage">
+        <picture class="hsl-collage__main">
+          <source
+            media="(max-width: 900px)"
+            type="image/avif"
+            srcset="/assets/images/hero/collage/main-800.avif"
+          />
+          <source
+            media="(max-width: 900px)"
+            type="image/webp"
+            srcset="/assets/images/hero/collage/main-800.webp"
+          />
+          <source type="image/avif" srcset="/assets/images/hero/collage/main.avif" />
+          <img
+            id="hsl-lcp-hero-img"
+            src="/assets/images/hero/collage/main.webp"
+            alt=""
+            width="1100"
+            height="900"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </picture>
+        <img
+          class="hsl-collage__tile hsl-collage__tile--tuk"
+          src="/assets/images/hero/collage/tuk.webp"
+          alt=""
+          width="480"
+          height="480"
+          decoding="async"
+          loading="lazy"
+          fetchpriority="low"
         />
         <img
-          id="hsl-lcp-hero-img"
-          src="/assets/images/hero/carousel-guest-moments.webp"
+          class="hsl-collage__tile hsl-collage__tile--cycle"
+          src="/assets/images/hero/collage/cycle.webp"
           alt=""
-          width="960"
-          height="540"
+          width="420"
+          height="560"
           decoding="async"
-          fetchpriority="high"
+          loading="lazy"
+          fetchpriority="low"
         />
-      </picture>
+        <img
+          class="hsl-collage__tile hsl-collage__tile--bath"
+          src="/assets/images/hero/collage/bath.webp"
+          alt=""
+          width="420"
+          height="560"
+          decoding="async"
+          loading="lazy"
+          fetchpriority="low"
+        />
+        <img
+          class="hsl-collage__tile hsl-collage__tile--ride"
+          src="/assets/images/hero/collage/ride.webp"
+          alt=""
+          width="420"
+          height="560"
+          decoding="async"
+          loading="lazy"
+          fetchpriority="low"
+        />
+      </div>
     </div>
     <script>
       (function () {

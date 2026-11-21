@@ -56,48 +56,8 @@ const jobs = [
     quality: 68,
     format: 'webp',
   },
-  {
-    file: path.join(IMG, 'hero/carousel-guest-moments-800.webp'),
-    width: 800,
-    quality: 42,
-    format: 'webp',
-  },
-  {
-    file: path.join(IMG, 'hero/carousel-guest-moments-960.webp'),
-    width: 960,
-    quality: 42,
-    format: 'webp',
-  },
-  {
-    file: path.join(IMG, 'hero/carousel-guest-moments.webp'),
-    width: 960,
-    quality: 42,
-    format: 'webp',
-  },
-  {
-    file: path.join(IMG, 'hero/carousel-guest-moments-800.avif'),
-    width: 800,
-    quality: 36,
-    format: 'avif',
-  },
-  {
-    file: path.join(IMG, 'hero/carousel-guest-moments-960.avif'),
-    width: 960,
-    quality: 34,
-    format: 'avif',
-  },
-  {
-    file: path.join(IMG, 'hero/carousel-guest-moments.avif'),
-    width: 960,
-    quality: 34,
-    format: 'avif',
-  },
-  {
-    file: path.join(IMG, 'hero/carousel-safari-guests.webp'),
-    width: 600,
-    quality: 50,
-    format: 'webp',
-  },
+  // Hero LCP/carousel: do NOT recompress here (destroys quality).
+  // Use: node scripts/optimize-hero-clarity.cjs (encodes from JPG/PNG masters).
   {
     file: path.join(IMG, 'hero/carousel-king-coconut.webp'),
     width: 1920,

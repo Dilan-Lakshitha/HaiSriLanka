@@ -80,14 +80,10 @@ export class HeroSectionComponent implements AfterViewInit {
         return;
       }
       const onZero = this.activeIndex() === 0;
-      const adopted = document.querySelector<HTMLImageElement>('img.hero__img--lcp');
-      const picture = adopted?.closest('picture') as HTMLElement | null;
-      if (adopted) {
-        adopted.classList.toggle('is-active', onZero);
-        adopted.style.opacity = onZero ? '1' : '0';
-      }
-      if (picture) {
-        picture.style.opacity = onZero ? '1' : '0';
+      const collage = document.querySelector<HTMLElement>('.hero__collage');
+      if (collage) {
+        collage.classList.toggle('is-active', onZero);
+        collage.style.opacity = onZero ? '1' : '0';
       }
       document.documentElement.classList.toggle('hsl-hero-carousel', !onZero);
     });
@@ -153,22 +149,28 @@ export class HeroSectionComponent implements AfterViewInit {
       (document.getElementById('hsl-lcp-picture') as HTMLElement | null) || shellImg;
 
     shellImg.id = '';
-    shellImg.className = 'hero__img hero__img--lcp is-active';
-    // Moved nodes are outside Angular emulated encapsulation — set layout inline.
-    const fill =
-      'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:1;pointer-events:none;';
-    shellImg.style.cssText = fill;
-    if (node !== shellImg) {
-      node.style.cssText =
-        'position:absolute;inset:0;width:100%;height:100%;margin:0;display:block;pointer-events:none;';
-    }
     shellImg.alt = first.alt || '';
     if (first.title) {
       shellImg.title = first.title;
     }
-    shellImg.setAttribute('width', String(first.width || 960));
-    shellImg.setAttribute('height', String(first.height || 540));
     shellImg.fetchPriority = 'high';
+
+    // CSS collage (or legacy single <img>) — keep outside Angular encapsulation via inline layout.
+    if (node.classList.contains('hsl-collage')) {
+      node.classList.add('hero__collage', 'is-active');
+      node.style.cssText =
+        'position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:1;pointer-events:none;z-index:0;';
+    } else {
+      shellImg.className = 'hero__img hero__img--lcp is-active';
+      const fill =
+        'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:1;pointer-events:none;';
+      shellImg.style.cssText = fill;
+      if (node !== shellImg) {
+        node.style.cssText =
+          'position:absolute;inset:0;width:100%;height:100%;margin:0;display:block;pointer-events:none;';
+      }
+    }
+
     media.insertBefore(node, media.firstChild);
     shell?.remove();
     document.documentElement.classList.remove('hsl-home');
