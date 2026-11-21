@@ -5,7 +5,7 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { map, of, switchMap, tap } from 'rxjs';
 import { RevealDirective } from '../../../core/directives/reveal.directive';
 import type { Destination, Experience, ImageAsset } from '../../../core/models';
@@ -22,6 +22,9 @@ import {
   absUrl,
 } from '../../../core/seo/schema/schema.builders';
 import { SeoService } from '../../../core/seo/seo.service';
+import { canonicalPathFor, isLocalizedText } from '../../../core/seo/locale-quality';
+import { goToNotFound } from '../../../core/seo/soft-404';
+import { APP_CONFIG } from '../../../core/config/app.config';
 import { BreadcrumbComponent } from '../../../shared/components/breadcrumb/breadcrumb.component';
 import { LightboxComponent } from '../../../shared/lightbox/lightbox.component';
 import { UiButtonComponent } from '../../../shared/ui/button/ui-button.component';
@@ -55,6 +58,7 @@ export class ExperienceDetailPageComponent {
   private readonly seo = inject(SeoService);
   private readonly breadcrumbs = inject(BreadcrumbService);
   private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
   readonly locale = inject(LocaleService);
 
   readonly galleryOpen = signal(false);
@@ -107,18 +111,7 @@ export class ExperienceDetailPageComponent {
           { label: vm.experience.title },
         ]);
       } else {
-        this.breadcrumbs.set([
-          { label: 'Home', url: `/${vm.lang}` },
-          { label: 'Experiences', url: `/${vm.lang}/things-to-do` },
-          { label: 'Not found' },
-        ]);
-        this.seo.update({
-          title: 'Experience not found | Hai Sri Lanka Tours',
-          description: 'This experience page could not be found.',
-          path: `things-to-do/${vm.slug}`,
-          noIndex: true,
-          jsonLd: null,
-        });
+        goToNotFound(this.router, vm.lang);
       }
     }),
   );
@@ -134,11 +127,19 @@ export class ExperienceDetailPageComponent {
 
   private applySeo(experience: Experience, lang: string): void {
     const path = `things-to-do/${experience.slug}`;
+    const localized = isLocalizedText(
+      lang,
+      experience.description || experience.shortDescription || experience.title,
+    );
+    const canonicalPath = canonicalPathFor(lang, path, localized);
     this.seo.update({
       title: experience.seo.metaTitle,
       description: experience.seo.metaDescription,
       keywords: experience.seo.keywords,
       path,
+      canonicalUrl: `${APP_CONFIG.siteUrl}${canonicalPath}`,
+      noIndex: !localized && lang !== 'en',
+      emitHreflang: localized || lang === 'en',
       image: experience.images[0]?.src,
       type: 'article',
       jsonLd: buildGraph(
@@ -151,7 +152,7 @@ export class ExperienceDetailPageComponent {
           '@type': 'TouristAttraction',
           name: experience.title,
           description: experience.shortDescription,
-          url: absUrl(`/${lang}/${path}`),
+          url: absUrl(canonicalPath),
           image: experience.images.map((img) => absUrl(img.src)),
         },
       ),

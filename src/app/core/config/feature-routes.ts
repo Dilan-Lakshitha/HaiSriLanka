@@ -115,6 +115,12 @@ export const FEATURE_CHILD_ROUTES: Routes = [
     data: { kind: 'terms', seoKey: 'terms', path: 'terms' },
   },
   {
+    // Dedicated 404 URL — middleware returns HTTP 404 + noindex (soft-404 target).
+    path: 'not-found',
+    loadComponent: () =>
+      import('../../features/not-found/not-found.component').then((m) => m.NotFoundComponent),
+  },
+  {
     path: '**',
     loadComponent: () =>
       import('../../features/not-found/not-found.component').then((m) => m.NotFoundComponent),

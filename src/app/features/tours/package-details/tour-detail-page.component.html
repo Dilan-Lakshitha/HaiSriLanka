@@ -1,5 +1,5 @@
 @if (vm$ | async; as vm) {
-  @if (vm) {
+  @if (vm.state === 'ok') {
     <article class="tour-detail">
       <app-tour-hero
         [tour]="vm.tour"
@@ -51,6 +51,8 @@
         />
       }
     </article>
+  } @else if (vm.state === 'error') {
+    <p class="tour-detail__missing">This tour could not be loaded. Please refresh the page.</p>
   } @else {
     <p class="tour-detail__missing">Tour not found.</p>
   }

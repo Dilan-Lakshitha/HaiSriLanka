@@ -95,14 +95,13 @@ export class TourHubPageComponent implements OnInit {
       { label: 'Tours' },
     ]);
 
-    this.route.queryParamMap.pipe(takeUntilDestroyed(this.destroyRef)).subscribe((params) => {
-      const tabParam = params.get('tab') || params.get('duration');
-      if (tabParam === 'multi-day' || tabParam === 'multi') {
-        this.activeTab.set('multi-day');
-      } else if (tabParam === 'day') {
-        this.activeTab.set('day');
-      }
-    });
+    // Prefer #day / #multi-day (not crawlable). Legacy ?tab= is 308'd away by middleware.
+    this.applyTabFromUrl();
+    if (typeof window !== 'undefined') {
+      const onHash = () => this.applyTabFromUrl();
+      window.addEventListener('hashchange', onHash);
+      this.destroyRef.onDestroy(() => window.removeEventListener('hashchange', onHash));
+    }
 
     this.destroyRef.onDestroy(() => this.breadcrumbs.clear());
   }
@@ -111,10 +110,24 @@ export class TourHubPageComponent implements OnInit {
     this.activeTab.set(tab);
     void this.router.navigate([], {
       relativeTo: this.route,
-      queryParams: { tab },
-      queryParamsHandling: 'merge',
+      fragment: tab,
+      queryParamsHandling: 'preserve',
       replaceUrl: true,
     });
+  }
+
+  private applyTabFromUrl(): void {
+    const fragment = (this.route.snapshot.fragment || '').toLowerCase();
+    const tabParam =
+      this.route.snapshot.queryParamMap.get('tab') ||
+      this.route.snapshot.queryParamMap.get('duration') ||
+      '';
+    const raw = fragment || tabParam;
+    if (raw === 'day') {
+      this.activeTab.set('day');
+    } else if (raw === 'multi-day' || raw === 'multi') {
+      this.activeTab.set('multi-day');
+    }
   }
 
   openQuickView(tour: Tour): void {
@@ -145,7 +158,8 @@ export class TourHubPageComponent implements OnInit {
           { name: 'Tours', url: `${APP_CONFIG.siteUrl}/${vm.lang}/sri-lanka-tours` },
           {
             name: vm.listLabel,
-            url: `${APP_CONFIG.siteUrl}/${vm.lang}/sri-lanka-tours?tab=${vm.tab}`,
+            // Never put ?tab= in schema — Google treats query variants as alternate pages.
+            url: `${APP_CONFIG.siteUrl}/${vm.lang}/sri-lanka-tours`,
           },
         ]),
         buildTourItemListSchema(vm.activeTours, vm.lang, vm.listLabel, 'sri-lanka-tours'),

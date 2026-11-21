@@ -8,7 +8,8 @@ const LOCALES_PATH = join(ROOT, 'src/assets/language/locales.json');
 const TODAY = new Date().toISOString().slice(0, 10);
 
 /**
- * Indexable hub + legal pages. Travel-guide remains a noindex stub.
+ * Indexable hub + legal pages. Keep in sync with seo-indexability.js.
+ * Travel-guide / booking / not-found stay noindex (not listed here).
  */
 const STATIC_PATHS = [
   '',
@@ -95,6 +96,7 @@ function urlEntry(lang, path, locales) {
   links.push(
     `    <xhtml:link rel="alternate" hreflang="x-default" href="${hrefFor('en', path)}"/>`,
   );
+  // Only www canonicals — never apex or legacy .html (those 308 away).
   return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${TODAY}</lastmod>\n${links.join('\n')}\n  </url>`;
 }
 

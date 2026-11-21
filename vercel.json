@@ -13,53 +13,169 @@
   },
   "redirects": [
     {
+      "source": "/index.html",
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
       "source": "/",
       "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "https://www.haisrilanka.com/en/about",
+      "permanent": true
+    },
+    {
+      "source": "/booking.html",
+      "destination": "https://www.haisrilanka.com/en/contact",
+      "permanent": true
+    },
+    {
+      "source": "/gallery.html",
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "https://www.haisrilanka.com/en/contact",
+      "permanent": true
+    },
+    {
+      "source": "/faq.html",
+      "destination": "https://www.haisrilanka.com/en/faq",
+      "permanent": true
+    },
+    {
+      "source": "/yalpanam.html",
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/Yalpanam.html",
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/tour.html",
+      "destination": "https://www.haisrilanka.com/en/sri-lanka-tours",
+      "permanent": true
+    },
+    {
+      "source": "/tours.html",
+      "destination": "https://www.haisrilanka.com/en/sri-lanka-tours",
+      "permanent": true
+    },
+    {
+      "source": "/packages.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "https://www.haisrilanka.com/en",
+      "permanent": true
+    },
+    {
+      "source": "/dayTours.html",
+      "destination": "https://www.haisrilanka.com/en/day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/DayTours.html",
+      "destination": "https://www.haisrilanka.com/en/day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/daytours.html",
+      "destination": "https://www.haisrilanka.com/en/day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/destination.html",
+      "destination": "https://www.haisrilanka.com/en/destinations",
+      "permanent": true
+    },
+    {
+      "source": "/Destination.html",
+      "destination": "https://www.haisrilanka.com/en/destinations",
+      "permanent": true
+    },
+    {
+      "source": "/destinations.html",
+      "destination": "https://www.haisrilanka.com/en/destinations",
+      "permanent": true
+    },
+    {
+      "source": "/eightDaysTours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/classicSrilanka.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/ClassicSrilanka.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/FifteenDaysTours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/fifteendaystours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/FiveTours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/fivetours.html",
+      "destination": "https://www.haisrilanka.com/en/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/multi day tours",
+      "destination": "https://www.haisrilanka.com/:lang/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/multi%20day%20tours",
+      "destination": "https://www.haisrilanka.com/:lang/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/multi_day_tours",
+      "destination": "https://www.haisrilanka.com/:lang/multi-day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/day tours",
+      "destination": "https://www.haisrilanka.com/:lang/day-tours",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/things to do",
+      "destination": "https://www.haisrilanka.com/:lang/things-to-do",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/sri lanka tours",
+      "destination": "https://www.haisrilanka.com/:lang/sri-lanka-tours",
       "permanent": true
     },
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "haisrilanka.com" }],
       "destination": "https://www.haisrilanka.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:lang/multi day tours",
-      "destination": "/:lang/multi-day-tours",
-      "permanent": true
-    },
-    {
-      "source": "/:lang/multi%20day%20tours",
-      "destination": "/:lang/multi-day-tours",
-      "permanent": true
-    },
-    {
-      "source": "/:lang/multi_day_tours",
-      "destination": "/:lang/multi-day-tours",
-      "permanent": true
-    },
-    {
-      "source": "/:lang/day tours",
-      "destination": "/:lang/day-tours",
-      "permanent": true
-    },
-    {
-      "source": "/:lang/things to do",
-      "destination": "/:lang/things-to-do",
-      "permanent": true
-    },
-    {
-      "source": "/:lang/sri lanka tours",
-      "destination": "/:lang/sri-lanka-tours",
-      "permanent": true
-    },
-    { "source": "/yalpanam.html", "destination": "/en", "permanent": true },
-    { "source": "/tour.html", "destination": "/en/sri-lanka-tours", "permanent": true },
-    { "source": "/packages.html", "destination": "/en/multi-day-tours", "permanent": true },
-    { "source": "/services.html", "destination": "/en", "permanent": true },
-    {
-      "source": "/eightDaysTours.html",
-      "destination": "/en/multi-day-tours",
       "permanent": true
     }
   ],
@@ -78,6 +194,13 @@
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
         { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" }
+      ]
+    },
+    {
+      "source": "/sitemap(.*).xml",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, follow" },
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" }
       ]
     },
     {

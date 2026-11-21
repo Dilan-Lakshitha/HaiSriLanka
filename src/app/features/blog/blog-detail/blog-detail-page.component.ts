@@ -4,7 +4,7 @@ import {
   Component,
   inject,
 } from '@angular/core';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { map, of, switchMap, tap } from 'rxjs';
 import { RevealDirective } from '../../../core/directives/reveal.directive';
 import type { BlogPost } from '../../../core/models';
@@ -18,6 +18,9 @@ import {
   buildGraph,
 } from '../../../core/seo/schema/schema.builders';
 import { SeoService } from '../../../core/seo/seo.service';
+import { canonicalPathFor, isLocalizedText } from '../../../core/seo/locale-quality';
+import { goToNotFound } from '../../../core/seo/soft-404';
+import { APP_CONFIG } from '../../../core/config/app.config';
 import { BreadcrumbComponent } from '../../../shared/components/breadcrumb/breadcrumb.component';
 import { UiButtonComponent } from '../../../shared/ui/button/ui-button.component';
 import { UiContainerComponent } from '../../../shared/ui/container/ui-container.component';
@@ -47,6 +50,7 @@ export class BlogDetailPageComponent {
   private readonly seo = inject(SeoService);
   private readonly breadcrumbs = inject(BreadcrumbService);
   private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
   readonly locale = inject(LocaleService);
 
   readonly vm$ = this.route.paramMap.pipe(
@@ -88,29 +92,23 @@ export class BlogDetailPageComponent {
           { label: vm.post.title },
         ]);
       } else {
-        this.breadcrumbs.set([
-          { label: 'Home', url: `/${vm.lang}` },
-          { label: 'Journal', url: `/${vm.lang}/blog` },
-          { label: 'Not found' },
-        ]);
-        this.seo.update({
-          title: 'Article not found | Hai Sri Lanka Tours',
-          description: 'This journal article could not be found.',
-          path: `blog/${vm.slug}`,
-          noIndex: true,
-          jsonLd: null,
-        });
+        goToNotFound(this.router, vm.lang);
       }
     }),
   );
 
   private applySeo(post: BlogPost, lang: string): void {
     const path = `blog/${post.slug}`;
+    const localized = isLocalizedText(lang, post.content || post.excerpt || post.title);
+    const canonicalPath = canonicalPathFor(lang, path, localized);
     this.seo.update({
       title: post.seo.metaTitle,
       description: post.seo.metaDescription,
       keywords: post.seo.keywords,
       path,
+      canonicalUrl: `${APP_CONFIG.siteUrl}${canonicalPath}`,
+      noIndex: !localized && lang !== 'en',
+      emitHreflang: localized || lang === 'en',
       image: post.images[0]?.src,
       type: 'article',
       jsonLd: buildGraph(

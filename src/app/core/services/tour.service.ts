@@ -1,5 +1,5 @@
 import { Injectable, inject } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpErrorResponse } from '@angular/common/http';
 import {
   Observable,
   catchError,
@@ -18,6 +18,12 @@ import type {
 } from '../models/tour.model';
 import { ContentLocalizeService } from './content-localize.service';
 import { LocaleService } from './locale.service';
+
+/** Result of loading one tour by slug — never conflate network errors with 404. */
+export type TourLookup =
+  | { kind: 'found'; tour: Tour }
+  | { kind: 'missing' }
+  | { kind: 'error' };
 
 @Injectable({ providedIn: 'root' })
 export class TourService {
@@ -89,36 +95,63 @@ export class TourService {
   }
 
   getBySlug(slug: string): Observable<Tour | undefined> {
+    return this.lookupBySlug(slug).pipe(
+      map((result) => (result.kind === 'found' ? result.tour : undefined)),
+    );
+  }
+
+  /**
+   * Load a published tour. Distinguishes missing (404/draft) from transport errors
+   * so the detail page never paints noindex on a real URL after a flaky fetch.
+   */
+  lookupBySlug(slug: string): Observable<TourLookup> {
     return combineLatest([
       this.http.get<Tour>(`/assets/json/tours/items/${slug}.json`).pipe(
-        map((tour) => (tour.status === 'published' ? tour : undefined)),
-        catchError(() => of(undefined)),
+        map((tour): TourLookup =>
+          tour.status === 'published' ? { kind: 'found', tour } : { kind: 'missing' },
+        ),
+        catchError((err: unknown): Observable<TourLookup> => {
+          if (err instanceof HttpErrorResponse && err.status === 404) {
+            return of({ kind: 'missing' });
+          }
+          return of({ kind: 'error' });
+        }),
       ),
       this.lang$,
     ]).pipe(
-      switchMap(([tour, lang]) => {
-        if (!tour) {
-          return of(undefined);
+      switchMap(([result, lang]) => {
+        if (result.kind !== 'found') {
+          return of(result);
         }
-        return this.localize.localizeEntity(tour, `tours/items/${tour.slug}.json`, lang);
+        return this.localize
+          .localizeEntity(result.tour, `tours/items/${result.tour.slug}.json`, lang)
+          .pipe(map((tour) => ({ kind: 'found' as const, tour })));
       }),
     );
   }
 
   getByLocalizedSlug(_locale: string, slug: string): Observable<Tour | undefined> {
-    return this.getBySlug(slug).pipe(
+    return this.lookupByLocalizedSlug(_locale, slug).pipe(
+      map((result) => (result.kind === 'found' ? result.tour : undefined)),
+    );
+  }
+
+  lookupByLocalizedSlug(_locale: string, slug: string): Observable<TourLookup> {
+    return this.lookupBySlug(slug).pipe(
       switchMap((direct) => {
-        if (direct) {
+        if (direct.kind === 'found' || direct.kind === 'error') {
           return of(direct);
         }
         return this.getAllTours().pipe(
-          map((tours) =>
-            tours.find(
+          map((tours): TourLookup => {
+            const tour = tours.find(
               (t) =>
                 t.slug === slug ||
                 (t.localizedSlugs && Object.values(t.localizedSlugs).includes(slug)),
-            ),
-          ),
+            );
+            return tour ? { kind: 'found', tour } : { kind: 'missing' };
+          }),
+          catchError((): Observable<TourLookup> => of({ kind: 'error' })),
         );
       }),
     );

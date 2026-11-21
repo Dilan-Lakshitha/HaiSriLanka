@@ -9,9 +9,13 @@ export interface SeoInput {
   description: string;
   keywords?: string[];
   path?: string;
+  /** Absolute or path-only override. Use when locale content is an English stub → EN URL. */
+  canonicalUrl?: string;
   image?: string;
   type?: 'website' | 'article' | 'product';
   noIndex?: boolean;
+  /** When false, skip hreflang cluster (untranslated locale shells). Default true. */
+  emitHreflang?: boolean;
   jsonLd?: Record<string, unknown> | Array<Record<string, unknown>> | null;
 }
 
@@ -30,8 +34,13 @@ export class SeoService {
     const lang = this.locale.activeLang();
     const path = (input.path ?? '').replace(/^\//, '');
     const canonicalPath = path ? `/${lang}/${path}` : `/${lang}`;
-    const canonicalUrl = `${APP_CONFIG.siteUrl}${canonicalPath}`;
+    const canonicalUrl = input.canonicalUrl
+      ? input.canonicalUrl.startsWith('http')
+        ? input.canonicalUrl
+        : `${APP_CONFIG.siteUrl}${input.canonicalUrl.startsWith('/') ? input.canonicalUrl : `/${input.canonicalUrl}`}`
+      : `${APP_CONFIG.siteUrl}${canonicalPath}`;
     const image = this.resolveImage(input.image);
+    const emitHreflang = input.emitHreflang !== false && input.noIndex !== true;
 
     this.title.setTitle(input.title);
     this.meta.updateTag({ name: 'description', content: input.description });
@@ -42,19 +51,20 @@ export class SeoService {
       this.meta.removeTag("name='keywords'");
     }
 
+    // Default is index,follow. Untranslated locale shells use noindex + EN canonical.
+    const robots = input.noIndex === true ? 'noindex,follow' : 'index,follow';
     this.meta.updateTag({
       name: 'robots',
-      content: input.noIndex ? 'noindex,nofollow' : 'index,follow',
+      content: robots,
     });
 
-    if (input.noIndex) {
-      this.removeLink('canonical');
+    this.setLink('canonical', canonicalUrl);
+    if (emitHreflang) {
+      this.setHreflang(path);
+    } else {
       this.document.head
         .querySelectorAll('link[rel="alternate"][hreflang]')
         .forEach((n: Element) => n.remove());
-    } else {
-      this.setLink('canonical', canonicalUrl);
-      this.setHreflang(path);
     }
 
     this.meta.updateTag({ property: 'og:title', content: input.title });

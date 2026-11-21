@@ -62,7 +62,7 @@ export class PageSeoFacade {
       description,
       path,
       image: extras?.image,
-      noIndex: extras?.noIndex ?? false,
+      noIndex: extras?.noIndex === true,
       jsonLd: graph,
     });
   }

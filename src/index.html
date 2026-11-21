@@ -10,7 +10,10 @@
       name="description"
       content="Book a private Sri Lanka tour with your own driver guide. Day trips and 4 to 12 day packages to Sigiriya, Kandy, Ella, Yala & Galle. Hotels included. Pay at destination."
     />
+    <!-- Default indexable; middleware/Angular override to noindex only for stubs/404/booking. -->
+    <meta name="robots" content="index,follow" />
     <link rel="icon" type="image/png" href="favicon.png" />
+
     <link rel="apple-touch-icon" href="favicon.png" />
     <!-- Manifest is injected after idle (was on the critical network tree). -->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -183,7 +186,32 @@
         position: relative;
         z-index: 1;
       }
+      /* First-byte crawl content from middleware — visible to crawlers, replaced after boot. */
+      #hsl-seo-crawl {
+        max-width: 72rem;
+        margin: 0 auto;
+        padding: 1.25rem 1rem 2rem;
+        font-family: Poppins, Arial, sans-serif;
+        color: #0f2744;
+        line-height: 1.55;
+      }
+      #hsl-seo-crawl h1 {
+        font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+        margin: 0 0 0.75rem;
+      }
+      #hsl-seo-crawl nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.65rem 1rem;
+        list-style: none;
+        padding: 0;
+        margin: 1.25rem 0 0;
+      }
+      #hsl-seo-crawl a {
+        color: #0b3d2e;
+      }
     </style>
+
     <!-- Consent Mode v2 defaults only — gtag.js loads after idle/input (cuts TBT). -->
     <script>
       window.dataLayer = window.dataLayer || [];

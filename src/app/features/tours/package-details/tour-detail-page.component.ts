@@ -6,6 +6,8 @@ import { TourService } from '../../../core/services/tour.service';
 import { ReviewService, CompanyService } from '../../../core/services/content.services';
 import { LocaleService } from '../../../core/services/locale.service';
 import { SeoService } from '../../../core/seo/seo.service';
+import { goToNotFound } from '../../../core/seo/soft-404';
+import { canonicalPathFor, isLocalizedText } from '../../../core/seo/locale-quality';
 import { APP_CONFIG } from '../../../core/config/app.config';
 import {
   buildBreadcrumbSchema,
@@ -75,11 +77,15 @@ export class TourDetailPageComponent {
   readonly vm$ = this.route.paramMap.pipe(
     switchMap((params) => {
       const slug = params.get('slug') ?? '';
-      return this.tours.getByLocalizedSlug(this.locale.activeLang(), slug).pipe(
-        switchMap((tour) => {
-          if (!tour) {
-            return of(null);
+      return this.tours.lookupByLocalizedSlug(this.locale.activeLang(), slug).pipe(
+        switchMap((lookup) => {
+          if (lookup.kind === 'missing') {
+            return of({ state: 'missing' as const });
           }
+          if (lookup.kind === 'error') {
+            return of({ state: 'error' as const });
+          }
+          const tour = lookup.tour;
           return combineLatest({
             tour: of(tour),
             reviews: this.reviews.getByTourSlug(tour.slug).pipe(
@@ -96,19 +102,23 @@ export class TourDetailPageComponent {
             ),
             related: this.tours.getBySlugs(tourRelatedSlugs(tour)),
             company: this.company.getCompany(),
-          });
+          }).pipe(map((data) => ({ state: 'ok' as const, ...data })));
         }),
       );
     }),
     map((data) => {
-      if (!data) {
-        return null;
+      if (data.state !== 'ok') {
+        return data;
       }
       const detailPath = data.tour.category === 'day' ? 'day-tour' : 'multi-day-tour';
       const listPath = data.tour.category === 'day' ? 'day-tours' : 'multi-day-tours';
       const gallery: ImageAsset[] = tourGallery(data.tour);
       return {
-        ...data,
+        state: 'ok' as const,
+        tour: data.tour,
+        reviews: data.reviews,
+        related: data.related,
+        company: data.company,
         lang: this.locale.activeLang(),
         detailPath,
         listPath,
@@ -120,19 +130,23 @@ export class TourDetailPageComponent {
       };
     }),
     tap((vm) => {
-      if (vm) {
+      if (vm.state === 'ok') {
         this.applySeo(vm);
-      } else {
-        const segments = this.router.url.split('/').filter(Boolean);
-        const path = segments.slice(1).join('/') || 'tour-not-found';
-        this.seo.update({
-          title: 'Tour not found | Hai Sri Lanka Tours',
-          description: 'This tour could not be found.',
-          path,
-          noIndex: true,
-          jsonLd: null,
-        });
+        return;
       }
+      if (vm.state === 'missing') {
+        // Leave content URL; move crawlers to HTTP 404 + noindex (never poison this URL).
+        goToNotFound(this.router, this.locale.activeLang());
+        return;
+      }
+      // Transient fetch failure: keep middleware index,follow — do not set noindex.
+      this.seo.update({
+        title: 'Tour temporarily unavailable | Hai Sri Lanka Tours',
+        description: 'This tour page could not be loaded. Please try again.',
+        path: this.router.url.split('/').filter(Boolean).slice(1).join('/') || 'tour',
+        noIndex: false,
+        jsonLd: null,
+      });
     }),
   );
 
@@ -165,14 +179,23 @@ export class TourDetailPageComponent {
       url: productUrl,
     };
 
+    const localized = isLocalizedText(
+      lang,
+      tour.overview || tour.description || tour.metaDescription || tour.title,
+    );
+    const canonicalPath = canonicalPathFor(lang, path, localized);
+
     this.seo.update({
       title: tour.seoTitle || tour.seo.metaTitle,
       description: tour.metaDescription || tour.seo.metaDescription,
       keywords: tour.seo.keywords,
       path,
+      canonicalUrl: `${APP_CONFIG.siteUrl}${canonicalPath}`,
       image: tour.heroImage?.src || tour.images[0]?.src,
       type: 'product',
-      noIndex: tour.seo.noIndex,
+      // Untranslated locale shells defer to EN; explicit tour.seo.noIndex still wins.
+      noIndex: tour.seo.noIndex === true || (!localized && lang !== 'en'),
+      emitHreflang: localized || lang === 'en',
       jsonLd: buildGraph(
         buildOrganizationSchema(company),
         buildTourProductSchema(tour, lang, reviews),

@@ -5,7 +5,7 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { map, of, switchMap, tap } from 'rxjs';
 import { RevealDirective } from '../../../core/directives/reveal.directive';
 import type { Destination, ImageAsset } from '../../../core/models';
@@ -19,6 +19,9 @@ import {
   absUrl,
 } from '../../../core/seo/schema/schema.builders';
 import { SeoService } from '../../../core/seo/seo.service';
+import { canonicalPathFor, isLocalizedText } from '../../../core/seo/locale-quality';
+import { goToNotFound } from '../../../core/seo/soft-404';
+import { APP_CONFIG } from '../../../core/config/app.config';
 import { BreadcrumbComponent } from '../../../shared/components/breadcrumb/breadcrumb.component';
 import { LightboxComponent } from '../../../shared/lightbox/lightbox.component';
 import { UiButtonComponent } from '../../../shared/ui/button/ui-button.component';
@@ -51,6 +54,7 @@ export class DestinationDetailPageComponent {
   private readonly seo = inject(SeoService);
   private readonly breadcrumbs = inject(BreadcrumbService);
   private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
   readonly locale = inject(LocaleService);
 
   readonly galleryOpen = signal(false);
@@ -91,18 +95,7 @@ export class DestinationDetailPageComponent {
           { label: vm.destination.title },
         ]);
       } else {
-        this.breadcrumbs.set([
-          { label: 'Home', url: `/${vm.lang}` },
-          { label: 'Destinations', url: `/${vm.lang}/destinations` },
-          { label: 'Not found' },
-        ]);
-        this.seo.update({
-          title: 'Destination not found | Hai Sri Lanka Tours',
-          description: 'This destination page could not be found.',
-          path: `destinations/${vm.slug}`,
-          noIndex: true,
-          jsonLd: null,
-        });
+        goToNotFound(this.router, vm.lang);
       }
     }),
   );
@@ -118,11 +111,19 @@ export class DestinationDetailPageComponent {
 
   private applySeo(destination: Destination, lang: string): void {
     const path = `destinations/${destination.slug}`;
+    const localized = isLocalizedText(
+      lang,
+      destination.description || destination.shortDescription || destination.title,
+    );
+    const canonicalPath = canonicalPathFor(lang, path, localized);
     this.seo.update({
       title: destination.seo.metaTitle,
       description: destination.seo.metaDescription,
       keywords: destination.seo.keywords,
       path,
+      canonicalUrl: `${APP_CONFIG.siteUrl}${canonicalPath}`,
+      noIndex: !localized && lang !== 'en',
+      emitHreflang: localized || lang === 'en',
       image: destination.images[0]?.src,
       type: 'article',
       jsonLd: buildGraph(
@@ -135,7 +136,7 @@ export class DestinationDetailPageComponent {
           '@type': 'TouristAttraction',
           name: destination.title,
           description: destination.shortDescription,
-          url: absUrl(`/${lang}/${path}`),
+          url: absUrl(canonicalPath),
           image: destination.images.map((img) => absUrl(img.src)),
           address: {
             '@type': 'PostalAddress',

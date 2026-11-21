@@ -1,102 +1,102 @@
 [
   {
     "slug": "galle",
-    "title": "Galle",
-    "shortDescription": "UNESCO listed fort city on Sri Lanka’s southern coast.",
-    "description": "Wander Dutch era ramparts, boutique streets, and ocean light in one of Asia’s most atmospheric coastal towns. Galle pairs heritage walks with beach evenings and mangrove boat safaris nearby ideal as a day trip from Colombo or a soft landing on multi day routes.",
+    "title": "加勒",
+    "shortDescription": "斯里兰卡南海岸的联合国教科文组织古城。",
+    "description": "漫步荷兰时期城墙、精品小街与海风光影，加勒是亚洲最有氛围的海滨古城之一。适合从科伦坡一日游，也可作为多日行程中的轻松落脚点，搭配海滩夜晚与附近红树林船游。",
     "seo": {
-      "metaTitle": "Galle Travel Guide | Destinations | Hai Sri Lanka",
-      "metaDescription": "Plan your visit to Galle with Hai Sri Lanka fort walks, beaches, mangrove safaris, and curated southern coast tours."
+      "metaTitle": "加勒旅行指南 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 规划加勒之旅：古城漫步、海滩、红树林与南海岸私人行程。"
     }
   },
   {
     "slug": "sigiriya",
-    "title": "Sigiriya",
-    "shortDescription": "The Lion Rock fortress and Cultural Triangle icon.",
-    "description": "Climb the ancient rock fortress for frescoes, mirror wall lore, and jungle views across the Cultural Triangle. Pair Sigiriya with Dambulla cave temples for a full day, or linger across a multi day route with Pidurangala sunsets and countryside stays.",
+    "title": "锡吉里耶",
+    "shortDescription": "狮子岩要塞与文化三角区地标。",
+    "description": "登上古代岩堡，欣赏壁画、镜墙传说与文化三角区丛林景色。可与丹布勒石窟同日安排，或在多日路线中加入皮杜朗加拉日落与乡间住宿，节奏更从容。",
     "seo": {
-      "metaTitle": "Sigiriya Travel Guide | Destinations | Hai Sri Lanka",
-      "metaDescription": "Discover Sigiriya with Hai Sri Lanka Tours Lion Rock, gardens, Dambulla, and Cultural Triangle journeys."
+      "metaTitle": "锡吉里耶旅行指南 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 探索锡吉里耶狮子岩、花园、丹布勒与文化三角区私人旅程。"
     }
   },
   {
     "slug": "kandy",
-    "title": "Kandy",
-    "shortDescription": "Sacred lakeside city and gateway to the highlands.",
-    "description": "Temple of the Tooth, serene lake circuits, and cool hill air mark Kandy as the cultural heart of the island. From here, highland trains and tea country roads open toward Ella making Kandy a natural midpoint on classic Ceylon itineraries.",
+    "title": "康提",
+    "shortDescription": "圣湖之城与高地门户。",
+    "description": "佛牙寺、湖畔环线与清凉山气，使康提成为岛上的文化中心。从这里可搭乘高地火车或茶乡公路前往埃拉，是经典锡兰行程的自然中点。",
     "seo": {
-      "metaTitle": "Kandy Travel Guide | Destinations | Hai Sri Lanka",
-      "metaDescription": "Explore Kandy Temple of the Tooth and highland gateway with Hai Sri Lanka private tours."
+      "metaTitle": "康提旅行指南 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 私人导游探索康提佛牙寺与高地门户。"
     }
   },
   {
     "slug": "yala",
-    "title": "Yala",
-    "shortDescription": "Iconic safari country on Sri Lanka’s southeast.",
-    "description": "Dawn game drives across scrub forest and lagoons leopard, elephant, and coastal light. Yala rewards early starts and private jeep pacing, then softens into southern beach nights on longer island routes.",
+    "title": "亚拉",
+    "shortDescription": "斯里兰卡东南部标志性野生动物园。",
+    "description": "黎明吉普车穿越灌木与潟湖，寻找豹、象与海岸晨光。亚拉奖励早起与私人车队节奏；在更长的环岛行程中，可衔接到南海岸的轻松海滩夜晚。",
     "seo": {
-      "metaTitle": "Yala National Park | Destinations | Hai Sri Lanka",
-      "metaDescription": "Plan Yala safari experiences with Hai Sri Lanka Tours private jeeps, wildlife, and southeast coast routes."
+      "metaTitle": "亚拉国家公园 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 规划亚拉 safari：私人吉普、野生动物与东南海岸路线。"
     }
   },
   {
     "slug": "ella",
-    "title": "Ella",
-    "shortDescription": "Highland tea country, Nine Arch Bridge, and cool mornings.",
-    "description": "Ella is the soft heart of Sri Lanka’s hill country misty tea slopes, the iconic Nine Arch Bridge, and short walks with huge views. Arrive by scenic train or private vehicle and linger for waterfalls, cafés, and unhurried highland evenings.",
+    "title": "埃拉",
+    "shortDescription": "高地茶园、九拱桥与清凉早晨。",
+    "description": "埃拉是斯里兰卡高地的柔软中心：薄雾茶坡、标志性九拱桥，以及视野开阔的短途徒步。可乘观光火车或私人车辆抵达，留下时间看瀑布、咖啡馆与不疾不徐的山城夜晚。",
     "seo": {
-      "metaTitle": "Ella Travel Guide | Destinations | Hai Sri Lanka",
-      "metaDescription": "Visit Ella with Hai Sri Lanka Nine Arch Bridge, tea country, and highland private tours."
+      "metaTitle": "埃拉旅行指南 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 造访埃拉九拱桥、茶乡与高地私人行程。"
     }
   },
   {
     "slug": "colombo",
-    "title": "Colombo",
-    "shortDescription": "Gateway city of markets, temples, and coastal boulevard light.",
-    "description": "Colombo sets the tone for arrival Galle Face breezes, temples and churches in one grid, and modern dining beside colonial façades. Use it as a soft first night, a day of city culture, or a calm finale before flying home.",
+    "title": "科伦坡",
+    "shortDescription": "市场、寺庙与海滨大道交汇的门户城市。",
+    "description": "科伦坡为抵达定下基调：加勒菲斯海风、同城网格中的寺庙与教堂，以及殖民立面旁的现代餐饮。可作为轻松的首晚、一日城市文化，或回国前的平静收尾。",
     "seo": {
-      "metaTitle": "Colombo Travel Guide | Destinations | Hai Sri Lanka",
-      "metaDescription": "Discover Colombo with Hai Sri Lanka city culture, coastal evenings, and private arrival tours."
+      "metaTitle": "科伦坡旅行指南 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 发现科伦坡城市文化、海滨夜晚与私人抵达行程。"
     }
   },
   {
     "slug": "anuradhapura",
-    "title": "Anuradhapura",
-    "shortDescription": "Ancient capitals, dagobas, and sacred Bodhi shade.",
-    "description": "Anuradhapura invites slower cultural days vast dagobas, monastic ruins, and the sacred Sri Maha Bodhi. Cycle or ride between sites with private guides, then continue deeper into the Cultural Triangle toward Sigiriya and Polonnaruwa.",
+    "title": "阿努拉德普勒",
+    "shortDescription": "古城佛塔与圣菩提树荫。",
+    "description": "阿努拉德普勒适合更慢的文化日：宏伟佛塔、寺院遗迹与神圣的斯里摩诃菩提树。可在私人导游带领下骑行或乘车穿行，再深入文化三角区前往锡吉里耶与波隆纳鲁沃。",
     "seo": {
-      "metaTitle": "Anuradhapura Travel Guide | Destinations | Hai Sri Lanka",
-      "metaDescription": "Explore Anuradhapura’s sacred city with Hai Sri Lanka private Cultural Triangle tours."
+      "metaTitle": "阿努拉德普勒旅行指南 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 私人文化三角区行程探索阿努拉德普勒圣城。"
     }
   },
   {
     "slug": "polonnaruwa",
-    "title": "Polonnaruwa",
-    "shortDescription": "Medieval ruins, rock temples, and quiet tanks.",
-    "description": "Polonnaruwa’s medieval capital rewards bicycle loops and private guiding among stone palaces, Buddha images, and reservoir shorelines. Pair it with Sigiriya or Anuradhapura for a Cultural Triangle sequence that never feels rushed.",
+    "title": "波隆纳鲁沃",
+    "shortDescription": "中世纪遗迹、岩庙与宁静水塘。",
+    "description": "波隆纳鲁沃的中世纪都城适合骑行环线与私人讲解：石殿、佛像与水库岸线。可与锡吉里耶或阿努拉德普勒组合，让文化三角区行程不显仓促。",
     "seo": {
-      "metaTitle": "Polonnaruwa Travel Guide | Destinations | Hai Sri Lanka",
-      "metaDescription": "Visit Polonnaruwa with Hai Sri Lanka medieval ruins and Cultural Triangle private tours."
+      "metaTitle": "波隆纳鲁沃旅行指南 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 参观波隆纳鲁沃中世纪遗迹与文化三角区私人行程。"
     }
   },
   {
     "slug": "arugam-bay",
-    "title": "Arugam Bay",
-    "shortDescription": "East coast surf town with lagoon sunsets.",
-    "description": "Arugam Bay brings easier east coast energy surf breaks, lagoon life, and long golden evenings. Best in season, it makes a striking finale or freestanding stay when you want ocean space beyond the south.",
+    "title": "阿鲁甘湾",
+    "shortDescription": "东海岸冲浪小镇与潟湖日落。",
+    "description": "阿鲁甘湾带来更轻松的东海岸节奏：浪点、潟湖生活与悠长金色傍晚。旺季尤佳，若想在南部之外拥有更开阔的海面空间，可作为鲜明收尾或独立停留。",
     "seo": {
-      "metaTitle": "Arugam Bay Travel Guide | Destinations | Hai Sri Lanka",
-      "metaDescription": "Plan Arugam Bay with Hai Sri Lanka east coast surf, lagoons, and longer private itineraries."
+      "metaTitle": "阿鲁甘湾旅行指南 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 规划阿鲁甘湾：东海岸冲浪、潟湖与更长私人行程。"
     }
   },
   {
     "slug": "tea-country",
-    "title": "Tea Country",
-    "shortDescription": "Nuwara Eliya hills, mist, and plantation mornings.",
-    "description": "Tea country stretches through Nuwara Eliya and hillside estates where green waves meet cool air. Factory visits, garden walks, and classic colonial towns give highland itineraries texture between Kandy and Ella.",
+    "title": "茶乡",
+    "shortDescription": "努沃勒埃利耶山丘、薄雾与茶园清晨。",
+    "description": "茶乡绵延努沃勒埃利耶与山坡庄园，绿色波浪遇见清凉空气。工厂参观、花园漫步与殖民风小镇，为康提与埃拉之间的高地行程增添层次。",
     "seo": {
-      "metaTitle": "Tea Country Travel Guide | Destinations | Hai Sri Lanka",
-      "metaDescription": "Explore Sri Lanka’s tea country with Hai Sri Lanka Nuwara Eliya, plantations, and highland private tours."
+      "metaTitle": "茶乡旅行指南 | 目的地 | Hai Sri Lanka",
+      "metaDescription": "与 Hai Sri Lanka 探索斯里兰卡茶乡：努沃勒埃利耶、茶园与高地私人行程。"
     }
   }
 ]

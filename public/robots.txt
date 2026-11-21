@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 
+# Legacy .html URLs are 308-redirected to www canonicals (do not Disallow — Google must see the redirect).
 Sitemap: https://www.haisrilanka.com/sitemap-index.xml
 # See /llms.txt for AI/agent guidance

@@ -10,6 +10,8 @@
     "serve:ssr:haisrilanka": "node dist/haisrilanka/server/server.mjs",
     "sitemap": "node scripts/generate-sitemaps.mjs",
     "build:vercel": "npm run build && npm run sitemap",
+    "check:robots": "node scripts/check-robots.mjs",
+    "audit:locales": "node scripts/audit-locale-duplicates.mjs",
     "organize:images": "node scripts/organize-images.cjs"
   },
   "private": true,

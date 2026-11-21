@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component, inject, OnInit } from '@angular/core';
-import { Router, RouterLink } from '@angular/router';
+import { RouterLink } from '@angular/router';
 import { TranslocoPipe } from '@jsverse/transloco';
 import { UiContainerComponent } from '../../shared/ui/container/ui-container.component';
 import { UiHeadingComponent } from '../../shared/ui/heading/ui-heading.component';
@@ -27,15 +27,12 @@ import { BreadcrumbService } from '../../core/services/breadcrumb.service';
 export class NotFoundComponent implements OnInit {
   private readonly seo = inject(PageSeoFacade);
   private readonly breadcrumbs = inject(BreadcrumbService);
-  private readonly router = inject(Router);
   readonly locale = inject(LocaleService);
 
   ngOnInit(): void {
     this.breadcrumbs.set([{ label: '404' }]);
-    const lang = this.locale.activeLang();
-    const raw = this.router.url.split('?')[0].replace(/^\//, '');
-    const path = raw.startsWith(`${lang}/`) ? raw.slice(lang.length + 1) : raw;
-    void this.seo.applyTranslatedPage('notFound', path || '404', {
+    // Always SEO against /not-found so wildcard junk URLs do not keep competing paths.
+    void this.seo.applyTranslatedPage('notFound', 'not-found', {
       includeWebsite: false,
       noIndex: true,
     });
