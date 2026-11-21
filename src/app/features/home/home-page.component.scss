@@ -6,18 +6,13 @@
   /* Match shell-main floor so footer never sits under the fold on first paint. */
   min-height: 100dvh;
 
-  /* Matches .hero locked height so footer never sits under the fold then jumps. */
+  /* Matches .hero floor so the skeleton doesn't jump when content mounts. */
   &__hero-slot {
-    height: 78vh;
-    height: 78dvh;
-    min-height: 32rem;
-    max-height: 56rem;
+    min-height: clamp(40rem, 72dvh, 48rem);
     background: var(--color-navy);
 
     @media (max-width: 768px) {
-      height: 62svh;
-      min-height: 24rem;
-      max-height: none;
+      min-height: clamp(34rem, 78svh, 44rem);
     }
   }
 

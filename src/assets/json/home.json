@@ -35,10 +35,17 @@
     },
     "images": [
       {
-        "src": "/assets/images/hero/collage/main.webp",
+        "src": "/assets/images/hero/carousel-safari-jeep.webp",
+        "alt": "Guests on a Habarana jeep safari with Hai Sri Lanka",
+        "title": "Jeep safari guests",
+        "width": 1280,
+        "height": 930
+      },
+      {
+        "src": "/assets/images/hero/carousel-guest-moments.webp",
         "alt": "Hai Sri Lanka guest moments, king coconuts, tuk tuk rides, cycling, and elephant experiences",
         "title": "Guest moments",
-        "width": 1100,
+        "width": 1600,
         "height": 900
       },
       {

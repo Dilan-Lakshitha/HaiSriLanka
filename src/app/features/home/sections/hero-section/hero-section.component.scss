@@ -1,21 +1,20 @@
 .hero {
   position: relative;
-  /* Locked height (not only min-height) so late font/copy cannot grow the section. */
-  height: 78vh;
-  height: 78dvh;
-  min-height: 32rem;
-  max-height: 56rem;
+  isolation: isolate;
+  /*
+   * Do NOT use contain:layout — it makes height:auto ignore in-flow content
+   * and clips CTAs against min-height.
+   */
+  min-height: clamp(40rem, 72dvh, 48rem);
+  height: auto;
   display: grid;
   align-items: end;
   color: var(--color-sand);
   overflow: hidden;
-  contain: layout;
   background: var(--color-navy);
 
   @media (max-width: 768px) {
-    height: 62svh;
-    min-height: 24rem;
-    max-height: none;
+    min-height: clamp(34rem, 78svh, 44rem);
   }
 
   &__media {
@@ -30,7 +29,8 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
+    /* Bias up so jeep-safari faces stay in frame. */
+    object-position: center 28%;
     opacity: 0;
     transition: opacity 0.9s var(--ease-premium, ease);
     pointer-events: none;
@@ -46,7 +46,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center;
+      object-position: center 28%;
       pointer-events: none;
       opacity: 0;
       transition: opacity 0.9s var(--ease-premium, ease);
@@ -57,21 +57,19 @@
     }
   }
 
-  /* Opacity only — grid layout lives in index.html (survives adoption). */
-
   &__veil {
     position: absolute;
     inset: 0;
     z-index: 1;
-    /* Lighter mid-frame so the collage stays readable; keep bottom dark for copy. */
+    /* Light veil — keep the photo clear; only shade the bottom for copy contrast. */
     background:
-      linear-gradient(180deg, rgba(15, 39, 68, 0.28) 0%, rgba(15, 39, 68, 0.08) 38%, rgba(9, 24, 44, 0.78) 100%),
-      linear-gradient(90deg, rgba(11, 61, 46, 0.22), transparent 52%);
+      linear-gradient(180deg, rgba(15, 39, 68, 0.12) 0%, rgba(15, 39, 68, 0.04) 48%, rgba(9, 24, 44, 0.72) 100%),
+      linear-gradient(90deg, rgba(9, 24, 44, 0.28) 0%, rgba(9, 24, 44, 0.08) 42%, transparent 68%);
 
     @media (max-width: 768px) {
       background:
-        linear-gradient(180deg, rgba(15, 39, 68, 0.32) 0%, rgba(15, 39, 68, 0.1) 34%, rgba(9, 24, 44, 0.82) 100%),
-        linear-gradient(90deg, rgba(11, 61, 46, 0.18), transparent 70%);
+        linear-gradient(180deg, rgba(15, 39, 68, 0.16) 0%, rgba(15, 39, 68, 0.06) 42%, rgba(9, 24, 44, 0.78) 100%),
+        linear-gradient(90deg, rgba(9, 24, 44, 0.22) 0%, transparent 65%);
     }
   }
 
@@ -80,13 +78,14 @@
     z-index: 2;
     width: min(100% - 2.5rem, var(--container));
     margin: 0 auto;
-    padding: calc(var(--header-height) + 3.25rem) 0 4.5rem;
+    /* Top: top-bar + nav. Bottom: buttons + perks clear of dots. */
+    padding: calc(var(--header-height) + 2.4rem + 1.5rem) 0 5.25rem;
     /* Avoid animation-fill both+opacity:0 — that delayed LCP on hero text. */
     animation: hero-rise 0.7s var(--ease-premium) both;
 
     @media (max-width: 768px) {
       width: min(100% - 1.75rem, var(--container));
-      padding: calc(var(--header-height) + 0.75rem) 0 3.25rem;
+      padding: calc(var(--header-height-mobile, var(--header-height)) + 1rem) 0 4.75rem;
     }
   }
 

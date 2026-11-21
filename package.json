@@ -14,7 +14,7 @@
     "sync:redirects": "node scripts/sync-vercel-redirects.mjs",
     "audit:locales": "node scripts/audit-locale-duplicates.mjs",
     "organize:images": "node scripts/organize-images.cjs",
-    "optimize:hero": "node scripts/build-hero-collage-tiles.cjs && node scripts/rebuild-hero-collage.cjs"
+    "optimize:hero": "node scripts/rebuild-hero-collage.cjs"
   },
   "private": true,
   "packageManager": "npm@11.12.1",
