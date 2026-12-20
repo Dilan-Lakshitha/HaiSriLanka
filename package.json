@@ -4,6 +4,7 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "prebuild": "node scripts/build-seo-index.mjs",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
@@ -11,6 +12,8 @@
     "sitemap": "node scripts/generate-sitemaps.mjs",
     "build:vercel": "npm run build && npm run sitemap",
     "check:robots": "node scripts/check-robots.mjs",
+    "check:sitemap": "node scripts/check-sitemap.mjs",
+    "seo:index": "node scripts/build-seo-index.mjs",
     "sync:redirects": "node scripts/sync-vercel-redirects.mjs",
     "audit:locales": "node scripts/audit-locale-duplicates.mjs",
     "organize:images": "node scripts/organize-images.cjs",

@@ -17,7 +17,9 @@ export function isLocalizedText(lang: string, text: string, enText = ''): boolea
   }
   const local = String(text || '').trim();
   const english = String(enText || '').trim();
-  if (local.length < 24) {
+  // CJK: a short sentence is already a full translation (keep in sync with seo-indexability.js).
+  const minLength = lang === 'zh' || lang === 'ja' ? 8 : 24;
+  if (local.length < minLength) {
     return false;
   }
   const localNorm = normalizeText(local);

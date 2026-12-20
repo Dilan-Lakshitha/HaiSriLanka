@@ -92,7 +92,7 @@
       "description": "Частные туры по Шри-Ланке и индивидуальные пакеты. Однодневные и многодневные маршруты: Сигирия, Канди, Элла, Яла, Галле и побережье, гид, отели, оплата на месте."
     },
     "about": {
-      "title": "О Hai Sri Lanka Tours | Частные inbound-путешествия",
+      "title": "О Hai Sri Lanka Tours | Частные путешествия по Шри-Ланке",
       "description": "Hai Sri Lanka Tours в Коломбо, частные однодневные и многодневные туры по Шри-Ланке с 2020 года."
     },
     "toursHub": {
@@ -112,20 +112,20 @@
       "description": "Лучшие места Шри-Ланки: Галле, Сигирия, Канди, Яла, Элла, Коломбо и чайный край. Составьте частный тур по главным направлениям острова."
     },
     "travelGuide": {
-      "title": "Sri Lanka Путешествия Путеводитель | Hai Sri Lanka",
-      "description": "Practical Sri Lanka travel guidance from Hai Sri Lanka Tours."
+      "title": "Путеводитель по Шри-Ланке | Hai Sri Lanka",
+      "description": "Практические советы о путешествии по Шри-Ланке от Hai Sri Lanka Tours."
     },
     "thingsToDo": {
-      "title": "Развлечения in Sri Lanka | Hai Sri Lanka",
-      "description": "Experiences and things to do across Sri Lanka with Hai Sri Lanka Tours."
+      "title": "Чем заняться на Шри-Ланке | Hai Sri Lanka",
+      "description": "Впечатления и чем заняться на Шри-Ланке вместе с Hai Sri Lanka Tours: сафари, храмы, чайные холмы и побережье."
     },
     "reviews": {
-      "title": "Guest Отзывы | Hai Sri Lanka Туры",
-      "description": "Read Google and TripAdvisor reviews from Hai Sri Lanka travelers."
+      "title": "Отзывы гостей | Hai Sri Lanka Tours",
+      "description": "Читайте отзывы путешественников Hai Sri Lanka в Google и TripAdvisor."
     },
     "gallery": {
       "title": "Галерея | Hai Sri Lanka Туры",
-      "description": "A visual journey through Sri Lanka with Hai Sri Lanka Tours."
+      "description": "Визуальное путешествие по Шри-Ланке с Hai Sri Lanka Tours."
     },
     "faq": {
       "title": "FAQ | Частные туры по Шри-Ланке | Hai Sri Lanka",
@@ -137,11 +137,11 @@
     },
     "blog": {
       "title": "Путешествия Блог | Hai Sri Lanka",
-      "description": "Sri Lanka travel tips, guides, and stories from Hai Sri Lanka Tours."
+      "description": "Советы, путеводители и истории о путешествиях по Шри-Ланке от Hai Sri Lanka Tours."
     },
     "booking": {
-      "title": "Book a Tour | Hai Sri Lanka",
-      "description": "Request a private tour booking with Hai Sri Lanka Tours. No online payment required."
+      "title": "Забронировать тур | Hai Sri Lanka",
+      "description": "Отправьте заявку на частный тур с Hai Sri Lanka Tours. Онлайн-оплата не требуется."
     },
     "privacy": {
       "title": "Конфиденциальность | Hai Sri Lanka Tours",
@@ -153,7 +153,7 @@
     },
     "notFound": {
       "title": "Страница не найдена | Hai Sri Lanka",
-      "description": "The requested page could not be found."
+      "description": "Запрошенная страница не найдена."
     }
   },
   "tour": {
@@ -205,7 +205,7 @@
     "estimatedTotal": "Ориентировочная сумма",
     "guestDetails": "Данные гостя",
     "name": "Имя",
-    "email": "E-mail",
+    "email": "Эл. почта",
     "phone": "Телефон",
     "country": "Страна",
     "paymentNote": "Онлайн-оплата не производилась. Вы можете оплатить на месте после подтверждения тура. Копия этих данных также отправлена на ваш e-mail.",
@@ -234,7 +234,7 @@
     "formTitle": "Отправить сообщение",
     "formLead": "Расскажите, что вы ищете. Сообщение сразу попадает в нашу почту.",
     "name": "Имя *",
-    "email": "Email *",
+    "email": "Эл. почта *",
     "whatsapp": "Номер WhatsApp *",
     "message": "Сообщение *",
     "validation": "Укажите имя, действующий email, номер WhatsApp и короткое сообщение.",
@@ -246,7 +246,7 @@
     "phone": "Телефон",
     "whatsappLabel": "WhatsApp",
     "whatsappValue": "Написать в WhatsApp",
-    "emailLabel": "Email",
+    "emailLabel": "Эл. почта",
     "findUs": "Мы в сети",
     "ctaEyebrow": "Когда будете готовы",
     "ctaBody": "Посмотрите однодневные и многодневные туры, затем сообщите нам даты.",
@@ -310,7 +310,7 @@
     "sections": [
       {
         "title": "Кто мы",
-        "body": "Hai Sri Lanka Tours, inbound-компания в Коломбо. Контакт: haisrilankatour@gmail.com или +94 74 313 7241."
+        "body": "Hai Sri Lanka Tours, туроператор в Коломбо. Контакт: haisrilankatour@gmail.com или +94 74 313 7241."
       },
       {
         "title": "Какие данные",
@@ -321,7 +321,7 @@
         "body": "Ответы, подтверждение туров, логистика и письма о бронировании. Данные не продаём. Аналитика только после согласия на cookies."
       },
       {
-        "title": "Cookies",
+        "title": "Файлы cookie",
         "body": "Необходимые cookies для сайта. Аналитика и реклама (включая Google) только при «Принять все»."
       },
       {

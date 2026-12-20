@@ -3,6 +3,16 @@ import { DOCUMENT } from '@angular/common';
 import { Meta, Title } from '@angular/platform-browser';
 import { APP_CONFIG } from '../config/app.config';
 import { LocaleService } from '../services/locale.service';
+import seoIndexFile from '../../../assets/json/seo-index.json';
+
+/**
+ * Built by scripts/build-seo-index.mjs. Same file the Vercel middleware and the
+ * sitemaps use, so the tags Google sees after rendering JS always match the first HTML.
+ * pages[path] = locales whose version of that page is indexable.
+ */
+const SEO_INDEX_PAGES: Readonly<Record<string, readonly string[]>> = (
+  seoIndexFile as { pages: Record<string, string[]> }
+).pages;
 
 export interface SeoInput {
   title: string;
@@ -32,15 +42,33 @@ export class SeoService {
 
   update(input: SeoInput): void {
     const lang = this.locale.activeLang();
-    const path = (input.path ?? '').replace(/^\//, '');
+    const path = (input.path ?? '').split(/[?#]/)[0].replace(/^\/+|\/+$/g, '');
     const canonicalPath = path ? `/${lang}/${path}` : `/${lang}`;
-    const canonicalUrl = input.canonicalUrl
+    let canonicalUrl = input.canonicalUrl
       ? input.canonicalUrl.startsWith('http')
         ? input.canonicalUrl
         : `${APP_CONFIG.siteUrl}${input.canonicalUrl.startsWith('/') ? input.canonicalUrl : `/${input.canonicalUrl}`}`
       : `${APP_CONFIG.siteUrl}${canonicalPath}`;
+    let noIndex = input.noIndex === true;
+    let hreflangLocales: readonly string[] | null = null;
+
+    // Public pages: seo-index.json is authoritative (never a per-page heuristic),
+    // so robots/canonical/hreflang match the middleware's first HTML and the sitemap.
+    const siblings = Object.prototype.hasOwnProperty.call(SEO_INDEX_PAGES, path)
+      ? SEO_INDEX_PAGES[path]
+      : undefined;
+    if (siblings) {
+      const indexable = siblings.includes(lang);
+      noIndex = !indexable;
+      canonicalUrl = indexable
+        ? `${APP_CONFIG.siteUrl}${canonicalPath}`
+        : `${APP_CONFIG.siteUrl}${path ? `/en/${path}` : '/en'}`;
+      hreflangLocales = indexable ? siblings : [];
+    }
+
     const image = this.resolveImage(input.image);
-    const emitHreflang = input.emitHreflang !== false && input.noIndex !== true;
+    const emitHreflang =
+      input.emitHreflang !== false && !noIndex && (hreflangLocales === null || hreflangLocales.length > 0);
 
     this.title.setTitle(input.title);
     this.meta.updateTag({ name: 'description', content: input.description });
@@ -52,7 +80,7 @@ export class SeoService {
     }
 
     // Default is index,follow. Untranslated locale shells use noindex + EN canonical.
-    const robots = input.noIndex === true ? 'noindex,follow' : 'index,follow';
+    const robots = noIndex ? 'noindex,follow' : 'index,follow';
     this.meta.updateTag({
       name: 'robots',
       content: robots,
@@ -60,7 +88,7 @@ export class SeoService {
 
     this.setLink('canonical', canonicalUrl);
     if (emitHreflang) {
-      this.setHreflang(path);
+      this.setHreflang(path, hreflangLocales);
     } else {
       this.document.head
         .querySelectorAll('link[rel="alternate"][hreflang]')
@@ -135,12 +163,14 @@ export class SeoService {
       .forEach((n: Element) => n.remove());
   }
 
-  private setHreflang(path: string): void {
+  private setHreflang(path: string, only: readonly string[] | null = null): void {
     this.document.head
       .querySelectorAll('link[rel="alternate"][hreflang]')
       .forEach((n: Element) => n.remove());
 
-    const enabled = this.locale.enabledLocales();
+    const enabled = this.locale
+      .enabledLocales()
+      .filter((l) => only === null || only.includes(l.code));
     const locales =
       enabled.length > 0
         ? enabled

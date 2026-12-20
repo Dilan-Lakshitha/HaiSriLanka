@@ -1,82 +1,82 @@
 [
   {
     "slug": "wildlife-safaris",
-    "title": "Wildlife Safaris",
-    "shortDescription": "Private jeep mornings for leopard, elephant, and park light.",
-    "description": "Move at dawn through scrub, lagoon, and grassland with a private jeep and guide who knows when to wait. From Yala to broader park circuits, safari days are paced for sightings never rushed convoy chaos then ease into southern coast nights on longer itineraries.",
+    "title": "Сафари в национальных парках",
+    "shortDescription": "Утренние выезды на частном джипе за леопардами, слонами и мягким светом парка.",
+    "description": "Отправляйтесь на рассвете через заросли, лагуны и луга на частном джипе с гидом, который знает, когда стоит подождать. От Яла до других парков — сафари идёт в спокойном темпе ради встреч с животными, без суеты колонн машин, а в длинных маршрутах завершается вечерами на южном побережье.",
     "seo": {
-      "metaTitle": "Wildlife Safaris in Sri Lanka | Experiences | Hai Sri Lanka",
-      "metaDescription": "Private wildlife safaris with Hai Sri Lanka Yala game drives, elephants, and carefully paced park mornings."
+      "metaTitle": "Сафари на Шри-Ланке | Впечатления | Hai Sri Lanka",
+      "metaDescription": "Частные сафари с Hai Sri Lanka: выезды в Яла, слоны и неспешные утра в национальных парках."
     }
   },
   {
     "slug": "elephant-encounters",
-    "title": "Elephant Encounters",
-    "shortDescription": "River baths, forest rides, and respectful wildlife moments.",
-    "description": "Meet Asia’s gentle giants through carefully chosen encounters riverside bathing, forest rides near Sigiriya, and ethical viewing that puts animal welfare first. Ideal as a highlight day within Cultural Triangle or highland routes.",
+    "title": "Встречи со слонами",
+    "shortDescription": "Купание в реке, прогулки по лесу и бережное общение с дикой природой.",
+    "description": "Познакомьтесь с добрыми великанами Азии через тщательно подобранные встречи: купание у реки, прогулки по лесу рядом с Сигирией и этичное наблюдение, где благополучие животных на первом месте. Идеально как яркий день в маршрутах по Культурному треугольнику или горным районам.",
     "seo": {
-      "metaTitle": "Elephant Experiences in Sri Lanka | Hai Sri Lanka",
-      "metaDescription": "Plan ethical elephant encounters with Hai Sri Lanka bathing, forest rides, and Cultural Triangle wildlife moments."
+      "metaTitle": "Встречи со слонами на Шри-Ланке | Hai Sri Lanka",
+      "metaDescription": "Этичные встречи со слонами с Hai Sri Lanka: купание, прогулки по лесу и дикая природа Культурного треугольника."
     }
   },
   {
     "slug": "temple-heritage",
-    "title": "Temples & Heritage",
-    "shortDescription": "Cave temples, sacred cities, and living Buddhist culture.",
-    "description": "Step into Sri Lanka’s spiritual architecture Dambulla’s painted caves, Kandy’s Temple of the Tooth, and ancient capitals of the Cultural Triangle. Private guides keep temple etiquette clear and pacing unhurried so the atmosphere stays intact.",
+    "title": "Храмы и наследие",
+    "shortDescription": "Пещерные храмы, священные города и живая буддийская культура.",
+    "description": "Окунитесь в духовную архитектуру Шри-Ланки: расписные пещеры Дамбуллы, Храм Зуба в Канди и древние столицы Культурного треугольника. Частные гиды объясняют правила поведения в храмах и не торопят, чтобы сохранить атмосферу.",
     "seo": {
-      "metaTitle": "Temple & Heritage Experiences | Hai Sri Lanka",
-      "metaDescription": "Explore Sri Lanka’s temples and heritage with Hai Sri Lanka Dambulla, Kandy, and Cultural Triangle private tours."
+      "metaTitle": "Храмы и культурное наследие | Hai Sri Lanka",
+      "metaDescription": "Храмы и наследие Шри-Ланки с Hai Sri Lanka: частные туры в Дамбуллу, Канди и Культурный треугольник."
     }
   },
   {
     "slug": "mangrove-boat-safaris",
-    "title": "Mangrove Boat Safaris",
-    "shortDescription": "Quiet waterways, root tunnels, and south coast wildlife.",
-    "description": "Slip into mangrove tunnels on a private boat birds overhead, still water under the hull, and a slower coastal rhythm. Perfect as a half day beside Galle Fort walks or a soft adventure on southern routes.",
+    "title": "Прогулки на лодке по мангровым зарослям",
+    "shortDescription": "Тихие протоки, туннели из корней и природа южного побережья.",
+    "description": "Проскользните на частной лодке в мангровые туннели: птицы над головой, гладь воды под днищем и неспешный ритм побережья. Отлично подходит на полдня рядом с прогулками по форту Галле или как мягкое приключение на южных маршрутах.",
     "seo": {
-      "metaTitle": "Mangrove Boat Safaris | Experiences | Hai Sri Lanka",
-      "metaDescription": "Private mangrove boat safaris with Hai Sri Lanka quiet channels, wildlife, and Galle coast days."
+      "metaTitle": "Прогулки на лодке по мангровым зарослям | Впечатления | Hai Sri Lanka",
+      "metaDescription": "Частные лодочные прогулки по мангровым зарослям с Hai Sri Lanka: тихие протоки, дикая природа и дни на побережье Галле."
     }
   },
   {
     "slug": "tuk-tuk-adventures",
-    "title": "Tuk Tuk Adventures",
-    "shortDescription": "Local lanes, open air rides, and city soul.",
-    "description": "See towns the way locals do open sides, market turns, and a chauffeur guide who knows the shortcuts. Tuk tuk hops thread between temples, cafés, and viewpoints without the sealed bus feeling of a group coach.",
+    "title": "Приключения на тук-туке",
+    "shortDescription": "Местные улочки, поездки на открытом воздухе и душа города.",
+    "description": "Посмотрите на города глазами местных: открытые бока, повороты у рынков и водитель-гид, знающий короткие пути. Поездки на тук-туке соединяют храмы, кафе и смотровые площадки без ощущения закрытого группового автобуса.",
     "seo": {
-      "metaTitle": "Tuk Tuk Adventures in Sri Lanka | Hai Sri Lanka",
-      "metaDescription": "Private tuk tuk adventures with Hai Sri Lanka local lanes, flexible city stops, and open air travel."
+      "metaTitle": "Приключения на тук-туке на Шри-Ланке | Hai Sri Lanka",
+      "metaDescription": "Частные поездки на тук-туке с Hai Sri Lanka: местные улочки, гибкие остановки в городе и путешествие на открытом воздухе."
     }
   },
   {
     "slug": "highland-scenic",
-    "title": "Highland & Scenic Rails",
-    "shortDescription": "Tea mist, Nine Arch Bridge, and cool mountain air.",
-    "description": "Climb into Sri Lanka’s hill country for tea slopes, iconic bridges, and scenic train windows. Ella and tea country deliver soft adventure short walks, cool mornings, and viewpoints that earn their place on classic island routes.",
+    "title": "Горы и живописные железные дороги",
+    "shortDescription": "Чайный туман, мост Девяти арок и прохладный горный воздух.",
+    "description": "Поднимитесь в холмистую страну Шри-Ланки: чайные склоны, знаменитые мосты и виды из окна поезда. Элла и чайный край дарят мягкие приключения: короткие прогулки, прохладные утра и смотровые площадки, по праву входящие в классические маршруты по острову.",
     "seo": {
-      "metaTitle": "Highland & Scenic Rail Experiences | Hai Sri Lanka",
-      "metaDescription": "Discover Ella and tea country with Hai Sri Lanka Nine Arch Bridge, highland trains, and private mountain routes."
+      "metaTitle": "Горы и живописные поезда | Hai Sri Lanka",
+      "metaDescription": "Откройте Эллу и чайный край с Hai Sri Lanka: мост Девяти арок, горные поезда и частные маршруты в горах."
     }
   },
   {
     "slug": "village-life",
-    "title": "Village Life",
-    "shortDescription": "Tractor rides, countryside hospitality, and rural Sri Lanka.",
-    "description": "Leave the highway for village lanes tractor carts, rice fields, home hospitality, and the quieter rhythms that travelers remember longest. Soft cultural immersion that slots into multi day itineraries without feeling staged.",
+    "title": "Деревенская жизнь",
+    "shortDescription": "Поездки на тракторе, сельское гостеприимство и деревенская Шри-Ланка.",
+    "description": "Сверните с трассы на деревенские дороги: тракторные повозки, рисовые поля, домашнее гостеприимство и тихий ритм жизни, который путешественники помнят дольше всего. Мягкое культурное погружение, которое естественно вписывается в многодневные маршруты.",
     "seo": {
-      "metaTitle": "Village Life Experiences in Sri Lanka | Hai Sri Lanka",
-      "metaDescription": "Experience Sri Lankan village life with Hai Sri Lanka tractor rides, local hosts, and countryside hospitality."
+      "metaTitle": "Деревенская жизнь на Шри-Ланке | Hai Sri Lanka",
+      "metaDescription": "Деревенская жизнь Шри-Ланки с Hai Sri Lanka: поездки на тракторе, местные хозяева и сельское гостеприимство."
     }
   },
   {
     "slug": "cycling-trails",
-    "title": "Cycling Trails",
-    "shortDescription": "Active mornings on shaded paths and country lanes.",
-    "description": "Pedal through tropical greenery on quiet tracks family friendly routes and guided rides that stretch the legs without turning the day into a race. Pair cycling with tea country, villages, or coast depending on your itinerary.",
+    "title": "Велосипедные маршруты",
+    "shortDescription": "Активные утра на тенистых тропах и сельских дорогах.",
+    "description": "Крутите педали среди тропической зелени по тихим тропам: семейные маршруты и поездки с гидом, которые разминают ноги, не превращая день в гонку. Совмещайте велопрогулки с чайным краем, деревнями или побережьем в зависимости от маршрута.",
     "seo": {
-      "metaTitle": "Cycling Trails in Sri Lanka | Experiences | Hai Sri Lanka",
-      "metaDescription": "Cycle Sri Lanka’s countryside with Hai Sri Lanka guided trails, family friendly pace, and scenic highland lanes."
+      "metaTitle": "Велосипедные маршруты на Шри-Ланке | Впечатления | Hai Sri Lanka",
+      "metaDescription": "Велопрогулки по сельской Шри-Ланке с Hai Sri Lanka: маршруты с гидом, спокойный семейный темп и живописные горные дороги."
     }
   }
 ]

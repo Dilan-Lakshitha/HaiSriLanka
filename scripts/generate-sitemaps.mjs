@@ -8,61 +8,18 @@ const LOCALES_PATH = join(ROOT, 'src/assets/language/locales.json');
 const TODAY = new Date().toISOString().slice(0, 10);
 
 /**
- * Indexable hub + legal pages. Keep in sync with seo-indexability.js.
- * Travel-guide / booking / not-found stay noindex (not listed here).
+ * URLs come ONLY from src/assets/json/seo-index.json (built by build-seo-index.mjs).
+ * That is the same file the middleware and Angular use for robots/canonical/hreflang,
+ * so a sitemap can never list a URL that the page itself marks noindex or canonical-to-EN.
  */
-const STATIC_PATHS = [
-  '',
-  'about',
-  'sri-lanka-tours',
-  'day-tours',
-  'multi-day-tours',
-  'destinations',
-  'things-to-do',
-  'blog',
-  'contact',
-  'reviews',
-  'faq',
-  'privacy',
-  'terms',
-];
+const SEO_INDEX_PATH = join(ROOT, 'src/assets/json/seo-index.json');
 
-function readJson(relPath) {
-  const full = join(ROOT, relPath);
-  if (!existsSync(full)) return null;
-  return JSON.parse(readFileSync(full, 'utf8'));
-}
-
-function publishedSlugs(items, slugKey = 'slug') {
-  if (!Array.isArray(items)) return [];
-  return items
-    .filter((item) => !item.status || item.status === 'published')
-    .map((item) => item[slugKey])
-    .filter(Boolean);
-}
-
-function loadContentUrls() {
-  const day = readJson('src/assets/json/tours/day-tours.json') || [];
-  const multi = readJson('src/assets/json/tours/multi-day-tours.json') || [];
-  const destinations = readJson('src/assets/json/destinations.json') || [];
-  const experiences = readJson('src/assets/json/experiences.json') || [];
-  const blogs = readJson('src/assets/json/blogs.json') || [];
-  const manifest = readJson('src/assets/json/tours/manifest.json');
-  const manifestTours = Array.isArray(manifest?.tours) ? manifest.tours : [];
-  const manifestDay = publishedSlugs(
-    manifestTours.filter((t) => t.category === 'day'),
-  );
-  const manifestMulti = publishedSlugs(
-    manifestTours.filter((t) => t.category === 'multi-day'),
-  );
-
-  return {
-    dayTours: [...new Set([...publishedSlugs(day), ...manifestDay])],
-    multiDayTours: [...new Set([...publishedSlugs(multi), ...manifestMulti])],
-    destinations: publishedSlugs(destinations),
-    experiences: publishedSlugs(experiences),
-    blogs: publishedSlugs(blogs),
-  };
+function loadSeoIndex() {
+  if (!existsSync(SEO_INDEX_PATH)) {
+    console.error('generate-sitemaps: missing seo-index.json. Run `npm run seo:index` first.');
+    process.exit(1);
+  }
+  return JSON.parse(readFileSync(SEO_INDEX_PATH, 'utf8'));
 }
 
 function loadLocales() {
@@ -73,23 +30,14 @@ function loadLocales() {
   return data.locales.filter((l) => l.enabled);
 }
 
-function allPaths(content) {
-  const paths = [...STATIC_PATHS];
-  for (const slug of content.dayTours) paths.push(`day-tour/${slug}`);
-  for (const slug of content.multiDayTours) paths.push(`multi-day-tour/${slug}`);
-  for (const slug of content.destinations) paths.push(`destinations/${slug}`);
-  for (const slug of content.experiences) paths.push(`things-to-do/${slug}`);
-  for (const slug of content.blogs) paths.push(`blog/${slug}`);
-  return paths;
-}
-
 function hrefFor(lang, path) {
   return path ? `${SITE_URL}/${lang}/${path}` : `${SITE_URL}/${lang}`;
 }
 
-function urlEntry(lang, path, locales) {
+function urlEntry(lang, path, siblings) {
   const loc = hrefFor(lang, path);
-  const links = locales.map(
+  // hreflang only between versions that are themselves indexable.
+  const links = siblings.map(
     (l) =>
       `    <xhtml:link rel="alternate" hreflang="${l.hreflang || l.code}" href="${hrefFor(l.code, path)}"/>`,
   );
@@ -100,20 +48,24 @@ function urlEntry(lang, path, locales) {
   return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${TODAY}</lastmod>\n${links.join('\n')}\n  </url>`;
 }
 
-function buildLocaleSitemap(lang, paths, locales) {
-  const urls = paths.map((path) => urlEntry(lang, path, locales));
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`;
-}
-
 const locales = loadLocales();
-const content = loadContentUrls();
-const paths = allPaths(content);
+const seoIndex = loadSeoIndex();
 mkdirSync(PUBLIC, { recursive: true });
 
 const indexEntries = [];
+let total = 0;
 for (const locale of locales) {
+  const urls = [];
+  for (const [path, langs] of Object.entries(seoIndex.pages)) {
+    if (!langs.includes(locale.code)) continue;
+    const siblings = locales.filter((l) => langs.includes(l.code));
+    urls.push(urlEntry(locale.code, path, siblings));
+  }
+  if (!urls.length) continue;
+  total += urls.length;
   const fileName = `sitemap-${locale.code}.xml`;
-  writeFileSync(join(PUBLIC, fileName), buildLocaleSitemap(locale.code, paths, locales));
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`;
+  writeFileSync(join(PUBLIC, fileName), xml);
   indexEntries.push(`  <sitemap>\n    <loc>${SITE_URL}/${fileName}</loc>\n  </sitemap>`);
 }
 
@@ -121,5 +73,5 @@ const index = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http
 writeFileSync(join(PUBLIC, 'sitemap-index.xml'), index);
 
 console.log(
-  `Generated sitemaps for ${locales.length} locales (${paths.length} URLs each) with hreflang annotations.`,
+  `Generated sitemaps for ${indexEntries.length} locales (${total} indexable URLs) from seo-index.json.`,
 );

@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run build && node scripts/generate-sitemaps.mjs && node scripts/prepare-vercel.mjs",
+  "buildCommand": "node scripts/build-seo-index.mjs --check && npm run build && node scripts/generate-sitemaps.mjs && node scripts/prepare-vercel.mjs",
   "outputDirectory": "dist/haisrilanka/browser",
   "framework": null,
   "functions": {

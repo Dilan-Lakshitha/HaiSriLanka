@@ -18,12 +18,13 @@ import pl from './src/assets/i18n/pl.json';
 import ru from './src/assets/i18n/ru.json';
 import sv from './src/assets/i18n/sv.json';
 import zh from './src/assets/i18n/zh.json';
+import seoIndex from './src/assets/json/seo-index.json';
 import {
   CRAWL_NAV,
-  INDEXABLE_DETAIL_HUBS,
   LEGACY_HTML,
   STRIP_QUERY_PARAMS,
-  isLocalizedText,
+  indexableLocalesFor,
+  resolvePageContent,
   shouldNoIndex,
 } from './seo-indexability.js';
 
@@ -46,26 +47,6 @@ const LOCALES = [
 ];
 
 const LOCALE_CODES = new Set(LOCALES.map((l) => l.code));
-
-const SEO_KEY_BY_HUB = {
-  '': 'home',
-  about: 'about',
-  contact: 'contact',
-  destinations: 'destinations',
-  'sri-lanka-tours': 'toursHub',
-  'day-tours': 'dayTours',
-  'day-tour': 'dayTours',
-  'multi-day-tours': 'multiDayTours',
-  'multi-day-tour': 'multiDayTours',
-  'things-to-do': 'thingsToDo',
-  blog: 'blog',
-  reviews: 'reviews',
-  faq: 'faq',
-  privacy: 'privacy',
-  terms: 'terms',
-  'travel-guide': 'travelGuide',
-  'not-found': 'notFound',
-};
 
 const OG_LOCALE = {
   en: 'en_US',
@@ -144,15 +125,22 @@ export default async function middleware(request) {
     return;
   }
 
-  const content = await resolvePageContent(request, parsed.lang, parsed.rest);
-  // Untranslated locale pages: agree with Google — canonical to EN (clears GSC conflict).
-  const localized = content.localized !== false;
-  const noIndex = pathBlocked || (!localized && parsed.lang !== 'en');
-  const indexable = !noIndex;
-  const canonicalLang = localized || parsed.lang === 'en' ? parsed.lang : 'en';
+  const content = await resolvePageContent(parsed.lang, parsed.rest, {
+    loadJson: (path) => fetchJson(request, path),
+    i18n: I18N,
+  });
+  // seo-index.json (built from the same content at deploy time) is the ONLY source of
+  // truth for indexability. Sitemap + Angular read the same file, so signals always agree.
+  const siblings = pathBlocked ? null : indexableLocalesFor(seoIndex, parsed.rest);
+  const localized = Boolean(siblings && siblings.includes(parsed.lang));
+  const noIndex = !localized;
+  const hreflangLocales = localized ? LOCALES.filter((l) => siblings.includes(l.code)) : [];
+  // Untranslated locale copy → canonical to EN (only when the EN page itself is indexable).
+  const canonicalLang = localized || !siblings ? parsed.lang : 'en';
   const canonicalPath = parsed.rest
     ? `/${canonicalLang}/${parsed.rest}`
     : `/${canonicalLang}`;
+  const jsonLd = localized ? buildJsonLd(content, parsed.lang, parsed.rest, canonicalPath) : null;
 
   let html = await indexRes.text();
   html = injectDocument(html, {
@@ -163,11 +151,10 @@ export default async function middleware(request) {
     h1: content.h1,
     body: content.body,
     bullets: content.bullets,
-    jsonLd: content.jsonLd,
+    jsonLd,
     noIndex,
-    indexable: !pathBlocked && localized,
     canonicalPath,
-    emitHreflang: !pathBlocked && localized,
+    hreflangLocales,
   });
 
   const headers = {
@@ -179,8 +166,8 @@ export default async function middleware(request) {
     'referrer-policy': 'strict-origin-when-cross-origin',
   };
   const linkParts = [`<${SITE_URL}${canonicalPath}>; rel="canonical"`];
-  if (!pathBlocked && localized) {
-    for (const loc of LOCALES) {
+  if (hreflangLocales.length) {
+    for (const loc of hreflangLocales) {
       const href = parsed.rest
         ? `${SITE_URL}/${loc.code}/${parsed.rest}`
         : `${SITE_URL}/${loc.code}`;
@@ -316,18 +303,6 @@ function normalizeRest(rest) {
   return decoded.replace(/\s+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
 }
 
-function seoPack(lang, key) {
-  const fromLang = I18N[lang]?.seo?.[key];
-  const fromEn = I18N.en?.seo?.[key];
-  return {
-    title: fromLang?.title || fromEn?.title || 'Hai Sri Lanka Tours | Private Sri Lanka Travel',
-    description:
-      fromLang?.description ||
-      fromEn?.description ||
-      'Private Sri Lanka tours with Hai Sri Lanka.',
-  };
-}
-
 function navLabel(lang, key) {
   return I18N[lang]?.nav?.[key] || I18N.en?.nav?.[key] || key;
 }
@@ -344,203 +319,34 @@ async function fetchJson(request, path) {
   }
 }
 
-async function resolvePageContent(request, lang, rest) {
-  const hub = rest ? rest.split('/')[0] : '';
-  const slug = rest.includes('/') ? rest.split('/')[1] : '';
-  const pack = seoPack(lang, SEO_KEY_BY_HUB[hub] || SEO_KEY_BY_HUB[''] || 'home');
-
-  if (slug && (hub === 'day-tour' || hub === 'multi-day-tour')) {
-    return resolveTourContent(request, lang, hub, slug, pack);
-  }
-  if (slug && hub === 'destinations') {
-    return resolveListEntityContent(
-      request,
-      lang,
-      slug,
-      pack,
-      '/assets/json/destinations.json',
-      `/assets/json/locales/${lang}/destinations.json`,
-      'destinations',
-    );
-  }
-  if (slug && hub === 'things-to-do') {
-    return resolveListEntityContent(
-      request,
-      lang,
-      slug,
-      pack,
-      '/assets/json/experiences.json',
-      `/assets/json/locales/${lang}/experiences.json`,
-      'things-to-do',
-    );
-  }
-  if (slug && hub === 'blog') {
-    return resolveListEntityContent(
-      request,
-      lang,
-      slug,
-      pack,
-      '/assets/json/blogs.json',
-      `/assets/json/locales/${lang}/blogs.json`,
-      'blog',
-    );
-  }
-
-  const enPack = seoPack('en', SEO_KEY_BY_HUB[hub] || SEO_KEY_BY_HUB[''] || 'home');
-  return {
-    title: pack.title,
-    description: pack.description,
-    h1: pack.title.split('|')[0].trim(),
-    body: pack.description,
-    bullets: [],
-    localized: isLocalizedText(lang, pack.description, enPack.description),
-    jsonLd: buildWebPageJsonLd(lang, rest, pack.title, pack.description),
-  };
-}
-
-async function resolveTourContent(request, lang, hub, slug, pack) {
-  const base = await fetchJson(request, `/assets/json/tours/items/${slug}.json`);
-  if (!base || base.status === 'draft') {
+function buildJsonLd(content, lang, rest, canonicalPath) {
+  const url = `${SITE_URL}${canonicalPath}`;
+  if (content.kind === 'Product') {
     return {
-      title: pack.title,
-      description: pack.description,
-      h1: pack.title.split('|')[0].trim(),
-      body: pack.description,
-      bullets: [],
-      localized: false,
-      jsonLd: null,
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: content.title,
+      description: content.description,
+      url,
+      brand: { '@type': 'Brand', name: 'Hai Sri Lanka Tours' },
     };
   }
-  const overlay =
-    lang === 'en'
-      ? null
-      : await fetchJson(request, `/assets/json/locales/${lang}/tours/items/${slug}.json`);
-  const title =
-    overlay?.seoTitle ||
-    overlay?.title ||
-    base.seoTitle ||
-    base.seo?.metaTitle ||
-    base.title;
-  const description =
-    overlay?.metaDescription ||
-    overlay?.shortDescription ||
-    base.metaDescription ||
-    base.seo?.metaDescription ||
-    base.shortDescription ||
-    pack.description;
-  const body =
-    overlay?.overview ||
-    overlay?.description ||
-    base.overview ||
-    base.description ||
-    description;
-  const enBody = base.overview || base.description || base.metaDescription || '';
-  const localized = isLocalizedText(lang, body, enBody);
-  const bullets = (overlay?.highlights || base.highlights || [])
-    .slice(0, 6)
-    .map((h) => (typeof h === 'string' ? h : h.title))
-    .filter(Boolean);
-  const canonicalLang = localized || lang === 'en' ? lang : 'en';
-  const canonicalPath = `/${canonicalLang}/${hub}/${slug}`;
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: title,
-    description,
-    url: `${SITE_URL}${canonicalPath}`,
-    brand: { '@type': 'Brand', name: 'Hai Sri Lanka Tours' },
-  };
-  return { title, description, h1: title, body, bullets, localized, jsonLd };
-}
-
-async function resolveListEntityContent(
-  request,
-  lang,
-  slug,
-  pack,
-  listPath,
-  localeListPath,
-  hub,
-) {
-  const list = (await fetchJson(request, listPath)) || [];
-  const base = Array.isArray(list) ? list.find((item) => item.slug === slug) : null;
-  if (!base) {
+  if (content.kind === 'Article' || content.kind === 'TouristAttraction') {
     return {
-      title: pack.title,
-      description: pack.description,
-      h1: pack.title.split('|')[0].trim(),
-      body: pack.description,
-      bullets: [],
-      localized: false,
-      jsonLd: null,
+      '@context': 'https://schema.org',
+      '@type': content.kind,
+      name: content.title,
+      description: String(content.description || '').slice(0, 500),
+      url,
     };
   }
-  let overlay = null;
-  if (lang !== 'en') {
-    const localeList = (await fetchJson(request, localeListPath)) || [];
-    overlay = Array.isArray(localeList)
-      ? localeList.find((item) => item.slug === slug)
-      : null;
-  }
-  const title =
-    overlay?.seo?.metaTitle ||
-    overlay?.title ||
-    base.seo?.metaTitle ||
-    base.title;
-  const description =
-    overlay?.seo?.metaDescription ||
-    overlay?.shortDescription ||
-    overlay?.description ||
-    base.seo?.metaDescription ||
-    base.shortDescription ||
-    base.description ||
-    pack.description;
-  const body =
-    overlay?.description ||
-    overlay?.content ||
-    base.description ||
-    base.content ||
-    description;
-  const enBody = base.description || base.content || base.shortDescription || '';
-  const localized = isLocalizedText(
-    lang,
-    typeof body === 'string' ? body : '',
-    typeof enBody === 'string' ? enBody : '',
-  );
-  const bullets = (overlay?.highlights || base.highlights || []).slice(0, 6).filter(Boolean);
-  const canonicalLang = localized || lang === 'en' ? lang : 'en';
-  const canonicalPath = `/${canonicalLang}/${hub}/${slug}`;
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': hub === 'blog' ? 'Article' : 'TouristAttraction',
-    name: title,
-    description: typeof description === 'string' ? description.slice(0, 500) : '',
-    url: `${SITE_URL}${canonicalPath}`,
-  };
-  return {
-    title,
-    description: typeof description === 'string' ? description : pack.description,
-    h1: title,
-    body: typeof body === 'string' ? body : description,
-    bullets: bullets.map((b) => (typeof b === 'string' ? b : b.title)).filter(Boolean),
-    localized,
-    jsonLd,
-  };
-}
-
-function buildWebPageJsonLd(lang, rest, title, description) {
-  const path = rest ? `/${lang}/${rest}` : `/${lang}`;
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: title,
-    description,
-    url: `${SITE_URL}${path}`,
-    isPartOf: {
-      '@type': 'WebSite',
-      name: 'Hai Sri Lanka Tours',
-      url: SITE_URL,
-    },
+    name: content.title,
+    description: content.description,
+    url,
+    isPartOf: { '@type': 'WebSite', name: 'Hai Sri Lanka Tours', url: SITE_URL },
     inLanguage: lang === 'zh' ? 'zh-CN' : lang,
   };
 }
@@ -550,7 +356,7 @@ function injectDocument(html, seo) {
     seo.canonicalPath || (seo.rest ? `/${seo.lang}/${seo.rest}` : `/${seo.lang}`);
   const canonical = `${SITE_URL}${canonicalPath}`;
   const robots = seo.noIndex ? 'noindex,follow' : 'index,follow';
-  const emitCluster = seo.emitHreflang !== false && !seo.noIndex;
+  const hreflangLocales = seo.noIndex ? [] : seo.hreflangLocales || [];
 
   const tags = [`<meta name="robots" content="${robots}">`];
   tags.unshift(`<link rel="canonical" href="${canonical}">`);
@@ -561,8 +367,8 @@ function injectDocument(html, seo) {
   tags.push(`<meta property="og:locale" content="${OG_LOCALE[seo.lang] || seo.lang}">`);
   tags.push(`<meta property="og:site_name" content="Hai Sri Lanka Tours">`);
 
-  if (emitCluster) {
-    const alternates = LOCALES.map((loc) => {
+  if (hreflangLocales.length) {
+    const alternates = hreflangLocales.map((loc) => {
       const href = seo.rest ? `${SITE_URL}/${loc.code}/${seo.rest}` : `${SITE_URL}/${loc.code}`;
       return `<link rel="alternate" hreflang="${loc.hreflang}" href="${href}">`;
     }).join('');

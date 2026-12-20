@@ -1,28 +1,28 @@
 {
-  "title": "12 дней Island Explorer с отелями 4 ЗВЕЗДЫ и частным трансфером",
-  "seoTitle": "12 дней Island Explorer с отелями 4 ЗВЕЗДЫ и частным трансфером | Hai Sri Lanka",
-  "metaDescription": "Private 12 дней Sri Lanka tour: Wilpattu safari, Sigiriya, Trincomalee whales, Kandy, tea country, Ella, Galle, and Kalutara.",
-  "shortDescription": "Wilpattu, east coast, highlands, and south in twelve days - 4 STAR hotels and Частный транспорт throughout.",
-  "overview": "An eleven night private exploration from Wilpattu and the Cultural Triangle to Trincomalee's east coast for dolphin and whale watching, scuba, and snorkeling.\nReturn inland via Dambulla and Kandy, rise into tea country and Ella, then finish through Galle, turtle hatcheries, and Bentota before a Colombo city tour and airport departure, wildlife, culture, east coast, and south coast in one unhurried circuit.",
-  "description": "An eleven night private exploration from Wilpattu and the Cultural Triangle to Trincomalee's east coast for dolphin and whale watching, scuba, and snorkeling.\nReturn inland via Dambulla and Kandy, rise into tea country and Ella, then finish through Galle, turtle hatcheries, and Bentota before a Colombo city tour and airport departure, wildlife, culture, east coast, and south coast in one unhurried circuit.",
+  "title": "12 дней «Открытие острова» с отелями 4* и частным трансфером",
+  "seoTitle": "12 дней «Открытие острова» с отелями 4* и частным трансфером | Hai Sri Lanka",
+  "metaDescription": "Частный 12-дневный тур по Шри-Ланке: сафари в Вилпатту, Сигирия, киты в Тринкомали, Канди, чайный край, Элла, Галле и Калутара.",
+  "shortDescription": "Вилпатту, восточное побережье, горы и юг за двенадцать дней — отели 4* и частный транспорт на всём маршруте.",
+  "overview": "Одиннадцать ночей частного путешествия: от Вилпатту и Культурного треугольника до восточного побережья в Тринкомали — дельфины и киты, дайвинг и снорклинг.\nВозвращение вглубь острова через Дамбуллу и Канди, подъём в чайный край и Эллу, а затем финал через Галле, черепашьи фермы и Бентоту, обзорная экскурсия по Коломбо и вылет из аэропорта. Дикая природа, культура, восточное и южное побережье — в одном неспешном маршруте.",
+  "description": "Одиннадцать ночей частного путешествия: от Вилпатту и Культурного треугольника до восточного побережья в Тринкомали — дельфины и киты, дайвинг и снорклинг.\nВозвращение вглубь острова через Дамбуллу и Канди, подъём в чайный край и Эллу, а затем финал через Галле, черепашьи фермы и Бентоту, обзорная экскурсия по Коломбо и вылет из аэропорта. Дикая природа, культура, восточное и южное побережье — в одном неспешном маршруте.",
   "duration": "12 дней / 11 ночей",
-  "travelStyle": "Wildlife",
+  "travelStyle": "Дикая природа",
   "highlights": [
     {
-      "title": "Wilpattu and dry zone safaris",
-      "description": "Wild lakes at Wilpattu, then Minneriya or Kaudulla for elephants in the Cultural Triangle."
+      "title": "Вилпатту и сафари в засушливой зоне",
+      "description": "Дикие озёра Вилпатту, затем Миннерия или Каудулла — слоны Культурного треугольника."
     },
     {
-      "title": "Sigiriya, Pidurangala and Trincomalee",
-      "description": "Rock fortresses then the east coast for dolphins, whales, and marine days."
+      "title": "Сигирия, Пидурангала и Тринкомали",
+      "description": "Скальные крепости, затем восточное побережье — дельфины, киты и морские дни."
     },
     {
-      "title": "Kandy culture and highland tea",
-      "description": "The Temple of the Tooth, lake city, and a slow climb into Nuwara Eliya and Ella."
+      "title": "Культура Канди и горный чай",
+      "description": "Храм Зуба, город у озера и неспешный подъём в Нувара-Элию и Эллу."
     },
     {
-      "title": "Ella, Galle Fort and Bentota",
-      "description": "Hill viewpoints, then the south coast, fort walls, turtles, and a beach close before Colombo."
+      "title": "Элла, форт Галле и Бентота",
+      "description": "Горные смотровые площадки, затем южное побережье, стены форта, черепахи и пляжный финал перед Коломбо."
     }
   ],
   "included": [
@@ -40,67 +40,67 @@
     "Обед"
   ],
   "seo": {
-    "metaTitle": "12 дней Island Explorer с отелями 4 ЗВЕЗДЫ и частным трансфером | Hai Sri Lanka",
-    "metaDescription": "Private 12 дней Sri Lanka tour: Wilpattu safari, Sigiriya, Trincomalee whales, Kandy, tea country, Ella, Galle, and Kalutara."
+    "metaTitle": "12 дней «Открытие острова» с отелями 4* и частным трансфером | Hai Sri Lanka",
+    "metaDescription": "Частный 12-дневный тур по Шри-Ланке: сафари в Вилпатту, Сигирия, киты в Тринкомали, Канди, чайный край, Элла, Галле и Калутара."
   },
   "itinerary": [
     {
-      "title": "Airport / Hotel to Wilpattu",
-      "description": "Travel north to Wilpattu for a safari in one of Sri Lanka’s oldest and wildest national parks, then overnight near Wilpattu or Anuradhapura."
+      "title": "Аэропорт / отель — Вилпатту",
+      "description": "Переезд на север в Вилпатту на сафари в одном из старейших и самых диких национальных парков Шри-Ланки, затем ночёвка рядом с Вилпатту или в Анурадхапуре."
     },
     {
-      "title": "Wilpattu to Sigiriya",
-      "description": "Continue to Sigiriya to climb Lion Rock, enjoy a village tour, and unwind with an Ayurveda massage."
+      "title": "Вилпатту — Сигирия",
+      "description": "Переезд в Сигирию: подъём на Львиную скалу, экскурсия по деревне и аюрведический массаж."
     },
     {
-      "title": "Sigiriya",
-      "description": "Climb Pidurangala for sunrise or panoramic views, then an elephant safari at Minneriya, Kaudulla, or Hurulu Eco Park."
+      "title": "Сигирия",
+      "description": "Подъём на Пидурангалу ради рассвета или панорамных видов, затем сафари со слонами в Миннерии, Каудулле или эко-парке Хурулу."
     },
     {
-      "title": "Sigiriya to Trincomalee",
-      "description": "Cross to the east coast for Koneswaram Hindu Temple and Lover’s Leap viewpoints above the Indian Ocean."
+      "title": "Сигирия — Тринкомали",
+      "description": "Переезд на восточное побережье: индуистский храм Конесварам и смотровые площадки Lover’s Leap над Индийским океаном."
     },
     {
-      "title": "Trincomalee",
-      "description": "A full east coast day for dolphin and whale watching, scuba diving, and snorkeling in clear waters."
+      "title": "Тринкомали",
+      "description": "Целый день на восточном побережье: наблюдение за дельфинами и китами, дайвинг и снорклинг в прозрачной воде."
     },
     {
-      "title": "Trincomalee to Kandy",
-      "description": "Return inland via Dambulla Cave Temple and Matale Spice Garden, then a gem museum, Upper Lake Drive, and Kandyan cultural dance."
+      "title": "Тринкомали — Канди",
+      "description": "Возвращение вглубь острова через пещерный храм Дамбулла и сад специй Матале, затем музей драгоценных камней, поездка вдоль Верхнего озера и канди́йские танцы."
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Morning at the Temple of the Tooth Relic, then climb into the tea hills with Ambuluwawa Tower, a plantation and factory visit, and a Nuwara Eliya city tour."
+      "title": "Канди — Нувара-Элия",
+      "description": "Утро в Храме Зуба Будды, затем подъём к чайным холмам: башня Амбулувава, плантация и фабрика, экскурсия по Нувара-Элии."
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Early trek in Horton Plains National Park, then continue to Ella by scenic train through the hills."
+      "title": "Нувара-Элия — Элла",
+      "description": "Ранний треккинг в национальном парке Хортон-Плейнс, затем живописный поезд через холмы до Эллы."
     },
     {
-      "title": "Ella",
-      "description": "A relaxed Ella day, city tour in the morning, then free time to unwind in the hills."
+      "title": "Элла",
+      "description": "Спокойный день в Элле: утром экскурсия по городку, затем свободное время для отдыха в горах."
     },
     {
-      "title": "Ella to Galle",
-      "description": "Descend toward the south coast with a stop at Ravana Falls, then explore historic Galle Fort."
+      "title": "Элла — Галле",
+      "description": "Спуск к южному побережью с остановкой у водопада Равана, затем прогулка по историческому форту Галле."
     },
     {
-      "title": "Galle to Kalutara",
-      "description": "Visit a turtle hatchery and enjoy a Bentota boat ride before overnighting in Kalutara."
+      "title": "Галле — Калутара",
+      "description": "Посещение черепашьей фермы и прогулка на лодке в Бентоте перед ночёвкой в Калутаре."
     },
     {
-      "title": "Kalutara to Airport",
-      "description": "A Colombo city tour timed to your schedule, then private drop off to the airport."
+      "title": "Калутара — аэропорт",
+      "description": "Обзорная экскурсия по Коломбо в удобное для вас время, затем частный трансфер в аэропорт."
     }
   ],
   "faqs": [
     {
-      "question": "Can the itinerary be customized?",
-      "answer": "Yes. We tailor pace, hotels, and experiences, including safari parks and marine activities, to your preferences."
+      "question": "Можно ли изменить маршрут?",
+      "answer": "Да. Мы подстраиваем темп, отели и впечатления под ваши пожелания, включая выбор национальных парков и морских активностей."
     },
     {
-      "question": "Is whale watching seasonal?",
-      "answer": "Trincomalee whale and dolphin watching is typically best from May to October. Outside peak season we suggest snorkeling, diving, or other coastal alternatives."
+      "question": "Наблюдение за китами зависит от сезона?",
+      "answer": "Лучшее время для наблюдения за китами и дельфинами в Тринкомали — обычно с мая по октябрь. Вне сезона мы предлагаем снорклинг, дайвинг или другие варианты на побережье."
     }
   ]
 }

@@ -92,7 +92,7 @@
       "description": "スリランカのプライベートツアーとオーダーメイドの休暇パッケージ。シギリヤ、キャンディ、エラ、ヤラ、ゴール、海岸への日帰り・周遊。英語ガイド、ホテル、現地払い。"
     },
     "about": {
-      "title": "Hai Sri Lanka Tours について | プライベート inbound",
+      "title": "Hai Sri Lanka Tours について | プライベート旅行",
       "description": "コロンボの Hai Sri Lanka Tours。2020年よりスリランカのプライベート日帰り・連泊ツアー。"
     },
     "toursHub": {
@@ -112,20 +112,20 @@
       "description": "スリランカの見どころ：ゴール、シギリヤ、キャンディ、ヤラ、エラ、コロンボ、茶畑。島の主要スポットを巡るプライベートツアーを計画。"
     },
     "travelGuide": {
-      "title": "Sri Lanka 旅行 ガイド | Hai Sri Lanka",
-      "description": "Practical Sri Lanka travel guidance from Hai Sri Lanka Tours."
+      "title": "スリランカ旅行ガイド | Hai Sri Lanka",
+      "description": "Hai Sri Lanka Tours によるスリランカ旅行の実用ガイド。"
     },
     "thingsToDo": {
-      "title": "体験 in Sri Lanka | Hai Sri Lanka",
-      "description": "Experiences and things to do across Sri Lanka with Hai Sri Lanka Tours."
+      "title": "スリランカの体験 | Hai Sri Lanka",
+      "description": "Hai Sri Lanka Tours と楽しむスリランカ各地の体験とアクティビティ。サファリ、寺院、紅茶の丘、海岸まで。"
     },
     "reviews": {
-      "title": "Guest レビュー | Hai Sri Lanka ツアー",
-      "description": "Read Google and TripAdvisor reviews from Hai Sri Lanka travelers."
+      "title": "お客様の口コミ | Hai Sri Lanka Tours",
+      "description": "Hai Sri Lanka をご利用いただいた旅行者の Google・TripAdvisor の口コミをご覧ください。"
     },
     "gallery": {
       "title": "ギャラリー | Hai Sri Lanka ツアー",
-      "description": "A visual journey through Sri Lanka with Hai Sri Lanka Tours."
+      "description": "Hai Sri Lanka Tours と巡るスリランカのビジュアル紀行。"
     },
     "faq": {
       "title": "FAQ | スリランカ プライベートツアー | Hai Sri Lanka",
@@ -137,11 +137,11 @@
     },
     "blog": {
       "title": "旅行 ブログ | Hai Sri Lanka",
-      "description": "Sri Lanka travel tips, guides, and stories from Hai Sri Lanka Tours."
+      "description": "Hai Sri Lanka Tours によるスリランカ旅行のヒント、ガイド、旅のストーリー。"
     },
     "booking": {
-      "title": "Book a Tour | Hai Sri Lanka",
-      "description": "Request a private tour booking with Hai Sri Lanka Tours. No online payment required."
+      "title": "ツアーを予約 | Hai Sri Lanka",
+      "description": "Hai Sri Lanka Tours のプライベートツアーを予約リクエスト。オンライン決済は不要です。"
     },
     "privacy": {
       "title": "プライバシーポリシー | Hai Sri Lanka Tours",
@@ -153,7 +153,7 @@
     },
     "notFound": {
       "title": "ページが見つかりません | Hai Sri Lanka",
-      "description": "The requested page could not be found."
+      "description": "お探しのページが見つかりませんでした。"
     }
   },
   "tour": {
@@ -269,7 +269,7 @@
   },
   "aboutPage": {
     "eyebrow": "私たちについて",
-    "title": "スリランカのプライベート inbound スタジオ",
+    "title": "スリランカのプライベート旅行 スタジオ",
     "intro": "Hai Sri Lanka Tours は、現地払いのプライベート日帰り・連泊の旅をつくります。",
     "storyTitle": "私たちのこと",
     "story1": "2020年コロンボ設立。カップル・家族・友人向けの少人数 inbound チームで、相乗りバスのない島旅を届けます。",
@@ -310,7 +310,7 @@
     "sections": [
       {
         "title": "事業者",
-        "body": "Hai Sri Lanka Tours はコロンボの inbound 旅行会社です。連絡先: haisrilankatour@gmail.com / +94 74 313 7241。"
+        "body": "Hai Sri Lanka Tours はコロンボの インバウンド旅行会社です。連絡先: haisrilankatour@gmail.com / +94 74 313 7241。"
       },
       {
         "title": "取得する情報",

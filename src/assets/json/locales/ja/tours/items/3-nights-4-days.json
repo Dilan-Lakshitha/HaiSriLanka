@@ -1,28 +1,28 @@
 {
-  "title": "4日間 Ceylon Escape （4つ星ホテル＆専用車）",
-  "seoTitle": "4日間 Ceylon Escape （4つ星ホテル＆専用車） | Hai Sri Lanka",
-  "metaDescription": "Private 4日間 Sri Lanka tour: Kandy, Ella, Yala safari, Mirissa whale watching, Galle Fort, and Bentota.",
-  "shortDescription": "Kandy, Ella, Yala, and the south coast in four days - 4 STAR hotels and a private driver throughout.",
-  "overview": "A compact four day private journey from the highlands to the south coast. Begin with Kandy's culture and tea country, continue by scenic train into Ella, then wildlife at Yala National Park.\nYour finale follows the southern shoreline, Mirissa for the ocean, Galle Fort for heritage, and Bentota for a boat safari, before drop off at your hotel or the airport. Ideal when you want Sri Lanka's classic highlights without a long itinerary.",
-  "description": "A compact four day private journey from the highlands to the south coast. Begin with Kandy's culture and tea country, continue by scenic train into Ella, then wildlife at Yala National Park.\nYour finale follows the southern shoreline, Mirissa for the ocean, Galle Fort for heritage, and Bentota for a boat safari, before drop off at your hotel or the airport. Ideal when you want Sri Lanka's classic highlights without a long itinerary.",
+  "title": "4日間 セイロン・エスケープ （4つ星ホテル＆専用車）",
+  "seoTitle": "4日間 セイロン・エスケープ （4つ星ホテル＆専用車） | Hai Sri Lanka",
+  "metaDescription": "スリランカ4日間プライベートツアー：キャンディ、エッラ、ヤーラ・サファリ、ミリッサのホエールウォッチング、ゴール・フォート、ベントタ。",
+  "shortDescription": "4日間でキャンディ、エッラ、ヤーラ、南海岸へ。全行程4つ星ホテルと専属ドライバー付き。",
+  "overview": "高原から南海岸へ向かう、コンパクトな4日間のプライベートな旅。キャンディの文化と紅茶の里から始まり、絶景列車でエッラへ、そしてヤーラ国立公園で野生動物に出会います。\nフィナーレは南の海岸線沿い。海のミリッサ、歴史のゴール・フォート、ボートサファリのベントタを巡り、ホテルまたは空港までお送りします。長い旅程なしでスリランカの定番ハイライトを楽しみたい方に最適です。",
+  "description": "高原から南海岸へ向かう、コンパクトな4日間のプライベートな旅。キャンディの文化と紅茶の里から始まり、絶景列車でエッラへ、そしてヤーラ国立公園で野生動物に出会います。\nフィナーレは南の海岸線沿い。海のミリッサ、歴史のゴール・フォート、ボートサファリのベントタを巡り、ホテルまたは空港までお送りします。長い旅程なしでスリランカの定番ハイライトを楽しみたい方に最適です。",
   "duration": "4日間 / 3泊",
-  "travelStyle": "Culture",
+  "travelStyle": "文化",
   "highlights": [
     {
-      "title": "Pinnawala and Kandy evening",
-      "description": "A cultural first day toward the hills, with time for Pinnawala and a Kandy evening of lake views and a traditional dance show."
+      "title": "ピンナワラとキャンディの夜",
+      "description": "丘陵地帯へ向かう文化の初日。ピンナワラを訪れ、キャンディでは湖の景色と伝統舞踊ショーの夜を楽しみます。"
     },
     {
-      "title": "Temple of the Tooth and tea country",
-      "description": "Visit the sacred temple in Kandy, then climb into tea estates and highland scenery on the way toward Ella."
+      "title": "仏歯寺と紅茶の里",
+      "description": "キャンディの聖なる寺院を訪れた後、エッラへ向かう途中で紅茶農園と高原の景色の中へ。"
     },
     {
-      "title": "Scenic train and Yala safari",
-      "description": "A hill country train window, Ravana Falls, and a jeep safari in Yala for leopards, elephants, and wild coast scrub."
+      "title": "絶景列車とヤーラ・サファリ",
+      "description": "丘陵地帯の車窓、ラーワナ滝、そしてヤーラでヒョウやゾウ、海岸の原野を探すジープサファリ。"
     },
     {
-      "title": "South coast finale",
-      "description": "Mirissa whale watching, Galle Fort, a turtle hatchery, and Bentota before your hotel or airport drop."
+      "title": "南海岸のフィナーレ",
+      "description": "ミリッサのホエールウォッチング、ゴール・フォート、ウミガメ孵化場、ベントタを巡り、ホテルまたは空港へ。"
     }
   ],
   "included": [
@@ -40,35 +40,35 @@
     "昼食"
   ],
   "seo": {
-    "metaTitle": "4日間 Ceylon Escape （4つ星ホテル＆専用車） | Hai Sri Lanka",
-    "metaDescription": "Private 4日間 Sri Lanka tour: Kandy, Ella, Yala safari, Mirissa whale watching, Galle Fort, and Bentota."
+    "metaTitle": "4日間 セイロン・エスケープ （4つ星ホテル＆専用車） | Hai Sri Lanka",
+    "metaDescription": "スリランカ4日間プライベートツアー：キャンディ、エッラ、ヤーラ・サファリ、ミリッサのホエールウォッチング、ゴール・フォート、ベントタ。"
   },
   "itinerary": [
     {
-      "title": "Airport / Hotel to Kandy",
-      "description": "Travel inland toward Kandy with classic cultural stops, elephants at Pinnawala, spice garden scents, lakeside views, and an evening of Kandyan dance."
+      "title": "空港／ホテル → キャンディ",
+      "description": "定番の文化スポットを巡りながら内陸のキャンディへ。ピンナワラのゾウ、スパイスガーデンの香り、湖畔の景色、そしてキャンディアン・ダンスの夜。"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Morning at the Temple of the Tooth Relic, then climb into tea country with a factory visit before settling into Ella for a gentle city tour."
+      "title": "キャンディ → エッラ",
+      "description": "朝は仏歯寺を参拝し、紅茶の里へ上って工場を見学。エッラに到着後、のんびりと町を散策します。"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Ride the scenic train through the hills, pause at Ravana Falls, then continue to Yala for an afternoon or evening safari in the national park."
+      "title": "エッラ → ヤーラ",
+      "description": "丘陵を走る絶景列車に乗り、ラーワナ滝に立ち寄った後、ヤーラへ。国立公園で午後または夕方のサファリを楽しみます。"
     },
     {
-      "title": "Yala to Bentota to Hotel / Airport",
-      "description": "Coastal finale along the south: Mirissa whale watching or snorkeling with whales or sea turtles, Galle Fort, a turtle hatchery, and a Bentota boat safari before your hotel or airport drop off."
+      "title": "ヤーラ → ベントタ → ホテル／空港",
+      "description": "南海岸でのフィナーレ：ミリッサでホエールウォッチング、またはクジラやウミガメとのシュノーケリング、ゴール・フォート、ウミガメ孵化場、ベントタのボートサファリを楽しみ、ホテルまたは空港までお送りします。"
     }
   ],
   "faqs": [
     {
-      "question": "Can the itinerary be customized?",
-      "answer": "Yes. We tailor pace, hotels, and experiences, for example swapping whale watching for more beach time, to your preferences."
+      "question": "旅程はカスタマイズできますか？",
+      "answer": "はい。ペース、ホテル、体験内容をご希望に合わせて調整します。たとえばホエールウォッチングをビーチでの時間に変更することも可能です。"
     },
     {
-      "question": "Is whale watching seasonal?",
-      "answer": "Mirissa whale watching is typically best from November to April. Outside peak season we suggest snorkeling with sea turtles or other coastal alternatives."
+      "question": "ホエールウォッチングには季節がありますか？",
+      "answer": "ミリッサのホエールウォッチングは通常11月から4月がベストシーズンです。シーズン外はウミガメとのシュノーケリングなど、海岸での代替プランをご提案します。"
     }
   ]
 }

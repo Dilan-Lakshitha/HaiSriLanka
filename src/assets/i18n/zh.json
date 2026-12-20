@@ -92,7 +92,7 @@
       "description": "斯里兰卡私人行程与定制度假套餐。一日游与多日线路覆盖狮子岩、康提、埃拉、亚拉、加勒与海岸, 英语导游、酒店、抵达后付款。"
     },
     "about": {
-      "title": "关于 Hai Sri Lanka Tours | 私人 inbound 旅行",
+      "title": "关于 Hai Sri Lanka Tours | 私人入境旅行",
       "description": "科伦坡 Hai Sri Lanka Tours, 自 2020 年起提供斯里兰卡私人一日游与多日行程。"
     },
     "toursHub": {
@@ -112,20 +112,20 @@
       "description": "斯里兰卡热门地点：加勒、狮子岩、康提、亚拉、埃拉、科伦坡与茶乡。围绕岛屿核心景点规划私人行程。"
     },
     "travelGuide": {
-      "title": "Sri Lanka 旅行 指南 | Hai Sri Lanka",
-      "description": "Practical Sri Lanka travel guidance from Hai Sri Lanka Tours."
+      "title": "斯里兰卡旅行指南 | Hai Sri Lanka",
+      "description": "Hai Sri Lanka Tours 提供的斯里兰卡实用旅行指南。"
     },
     "thingsToDo": {
-      "title": "体验 in Sri Lanka | Hai Sri Lanka",
-      "description": "Experiences and things to do across Sri Lanka with Hai Sri Lanka Tours."
+      "title": "斯里兰卡体验 | Hai Sri Lanka",
+      "description": "与 Hai Sri Lanka Tours 一起探索斯里兰卡各地的体验与玩乐：野生动物园、寺庙、茶园与海岸。"
     },
     "reviews": {
-      "title": "Guest 评价 | Hai Sri Lanka 行程",
-      "description": "Read Google and TripAdvisor reviews from Hai Sri Lanka travelers."
+      "title": "旅客评价 | Hai Sri Lanka Tours",
+      "description": "阅读 Hai Sri Lanka 旅客在 Google 和 TripAdvisor 上的真实评价。"
     },
     "gallery": {
       "title": "图库 | Hai Sri Lanka 行程",
-      "description": "A visual journey through Sri Lanka with Hai Sri Lanka Tours."
+      "description": "跟随 Hai Sri Lanka Tours 的镜头，用影像游览斯里兰卡。"
     },
     "faq": {
       "title": "常见问题 | 斯里兰卡私人行程 | Hai Sri Lanka",
@@ -137,11 +137,11 @@
     },
     "blog": {
       "title": "旅行 博客 | Hai Sri Lanka",
-      "description": "Sri Lanka travel tips, guides, and stories from Hai Sri Lanka Tours."
+      "description": "Hai Sri Lanka Tours 分享的斯里兰卡旅行贴士、攻略与旅行故事。"
     },
     "booking": {
-      "title": "Book a Tour | Hai Sri Lanka",
-      "description": "Request a private tour booking with Hai Sri Lanka Tours. No online payment required."
+      "title": "预订行程 | Hai Sri Lanka",
+      "description": "向 Hai Sri Lanka Tours 提交私人行程预订申请，无需在线付款。"
     },
     "privacy": {
       "title": "隐私政策 | Hai Sri Lanka Tours",
@@ -153,7 +153,7 @@
     },
     "notFound": {
       "title": "页面未找到 | Hai Sri Lanka",
-      "description": "The requested page could not be found."
+      "description": "找不到您请求的页面。"
     }
   },
   "tour": {
@@ -310,7 +310,7 @@
     "sections": [
       {
         "title": "我们是谁",
-        "body": "Hai Sri Lanka Tours 是位于科伦坡的 inbound 旅行公司。联系：haisrilankatour@gmail.com 或 +94 74 313 7241。"
+        "body": "Hai Sri Lanka Tours 是位于科伦坡的 入境旅游公司。联系：haisrilankatour@gmail.com 或 +94 74 313 7241。"
       },
       {
         "title": "收集的信息",
