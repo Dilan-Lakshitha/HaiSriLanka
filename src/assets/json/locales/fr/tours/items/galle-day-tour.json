@@ -48,13 +48,112 @@
   "itinerary": [
     {
       "title": "Côte sud : tortues, Bentota, mémorial et fort de Galle",
-      "description": "Prise en charge le matin et route vers le sud. Écloserie de tortues, bateau sur la Bentota, mémorial du tsunami, puis fort hollandais de Galle UNESCO avant le retour le soir."
+      "description": "Prise en charge le matin et route vers le sud. Écloserie de tortues, bateau sur la Bentota, mémorial du tsunami, puis fort hollandais de Galle UNESCO avant le retour le soir.",
+      "highlights": [
+        "Écloserie de tortues marines, visite de conservation et espèces de tortues",
+        "Balade en bateau sur la rivière Bentota, mangroves et faune",
+        "Mémorial du tsunami, histoire du tsunami de 2004",
+        "Fort hollandais de Galle, remparts classés par l’UNESCO et vue sur l’océan"
+      ],
+      "location": {
+        "region": "Province du Sud"
+      },
+      "images": [
+        {
+          "alt": "Tour de l’horloge et remparts du fort de Galle",
+          "title": "Tour de l’horloge du fort de Galle"
+        }
+      ],
+      "locations": [
+        "Écloserie de tortues marines",
+        "Rivière Bentota",
+        "Mémorial du tsunami",
+        "Galle Dutch Fort"
+      ],
+      "optionalActivities": [
+        "En option : pause café dans le fort de Galle ou plus de temps sur les remparts"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Est ce une visite privée ?",
       "answer": "Oui. Toutes les excursions d'une journée à Hai Sri Lanka sont privées pour votre groupe."
+    }
+  ],
+  "destinations": [
+    "Galle",
+    "Galle Fort",
+    "Bentota",
+    "Province du Sud"
+  ],
+  "route": [
+    {
+      "name": "Écloserie de tortues marines"
+    },
+    {
+      "name": "Rivière Bentota"
+    },
+    {
+      "name": "Mémorial du tsunami"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Tour de l’horloge et remparts du fort de Galle lors d’une excursion privée",
+    "title": "Excursion d’une journée à Galle"
+  },
+  "gallery": [
+    {
+      "alt": "Tour de l’horloge en pierre du fort de Galle avec des visiteurs sur les remparts",
+      "title": "Tour de l’horloge du fort de Galle"
+    },
+    {
+      "alt": "Voyageurs au phare de Galle sur les remparts du fort hollandais au coucher du soleil",
+      "title": "Phare de Galle"
+    },
+    {
+      "alt": "Intérieur de l’église réformée hollandaise du fort de Galle",
+      "title": "Église réformée hollandaise"
+    },
+    {
+      "alt": "Pierres tombales hollandaises historiques dans la Groote Kerk du fort de Galle",
+      "title": "Pierres tombales de l’église hollandaise"
+    },
+    {
+      "alt": "Tortues marines dans une écloserie de la côte sud",
+      "title": "Écloserie de tortues marines"
+    },
+    {
+      "alt": "Balade en bateau dans les mangroves de la côte sud",
+      "title": "Balade en bateau sur la rivière Bentota"
+    }
+  ],
+  "location": {
+    "region": "Province du Sud"
+  },
+  "images": [
+    {
+      "alt": "Tour de l’horloge et remparts du fort de Galle",
+      "title": "Excursion d’une journée à Galle"
+    }
+  ],
+  "includes": [
+    "Véhicule privé climatisé",
+    "Chauffeur professionnel anglophone",
+    "Prise en charge et dépose",
+    "Carburant et frais de stationnement",
+    "Service 24 h/24",
+    "Eau en bouteille offerte"
+  ],
+  "excludes": [
+    "Droits d’entrée",
+    "Déjeuner"
+  ],
+  "faq": [
+    {
+      "question": "S’agit il d’un circuit privé ?",
+      "answer": "Oui. Toutes les excursions Hai Sri Lanka sont privées pour votre groupe."
     }
   ]
 }

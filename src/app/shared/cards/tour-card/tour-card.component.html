@@ -20,7 +20,7 @@
       </ul>
     }
     <span class="tour-card__duration">{{ tour().duration }}</span>
-    <div class="tour-card__actions" aria-label="Tour actions">
+    <div class="tour-card__actions" [attr.aria-label]="'ui.tourActions' | transloco">
       <button type="button" (click)="onQuickView($event)">{{ 'common.quickView' | transloco }}</button>
       <button type="button" (click)="toggleCompare($event)" [attr.aria-pressed]="isCompared()">
         {{ isCompared() ? ('common.compared' | transloco) : ('common.compare' | transloco) }}

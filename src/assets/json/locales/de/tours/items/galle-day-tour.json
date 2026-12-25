@@ -48,10 +48,109 @@
   "itinerary": [
     {
       "title": "Südküste: Schildkröten, Bentota, Mahnmal & Galle Fort",
-      "description": "Morgendliche Hotelabholung und Fahrt nach Süden. Schildkrötenstation, Bootsfahrt auf dem Bentota, Tsunami Mahnmal und UNESCO Galle Dutch Fort vor der Rückkehr am Abend."
+      "description": "Morgendliche Hotelabholung und Fahrt nach Süden. Schildkrötenstation, Bootsfahrt auf dem Bentota, Tsunami Mahnmal und UNESCO Galle Dutch Fort vor der Rückkehr am Abend.",
+      "highlights": [
+        "Meeresschildkrötenstation, Besuch zum Artenschutz und Schildkrötenarten",
+        "Bootsfahrt auf dem Bentota Fluss, Mangroven und Tierwelt",
+        "Tsunami Gedenkstätte, Geschichte des Tsunamis von 2004",
+        "Holländisches Fort in Galle, UNESCO Wälle und Meerblick"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Uhrturm und Wälle des Galle Fort",
+          "title": "Uhrturm im Galle Fort"
+        }
+      ],
+      "locations": [
+        "Meeresschildkrötenstation",
+        "Bentota Fluss",
+        "Tsunami Gedenkstätte",
+        "Galle Dutch Fort"
+      ],
+      "optionalActivities": [
+        "Optional: Cafépause im Galle Fort oder mehr Zeit auf den Wällen"
+      ]
     }
   ],
   "faqs": [
+    {
+      "question": "Ist das eine private Tour?",
+      "answer": "Ja. Alle Tagestouren von Hai Sri Lanka sind privat für Ihre Gruppe."
+    }
+  ],
+  "destinations": [
+    "Galle",
+    "Galle Fort",
+    "Bentota",
+    "Südprovinz"
+  ],
+  "route": [
+    {
+      "name": "Meeresschildkrötenstation"
+    },
+    {
+      "name": "Bentota Fluss"
+    },
+    {
+      "name": "Tsunami Gedenkstätte"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Uhrturm und Wälle des Galle Fort auf einer privaten Tagestour",
+    "title": "Galle Tagestour"
+  },
+  "gallery": [
+    {
+      "alt": "Historischer steinerner Uhrturm im Galle Fort mit Besuchern auf den Wällen",
+      "title": "Uhrturm im Galle Fort"
+    },
+    {
+      "alt": "Gäste am Leuchtturm von Galle auf den Wällen des holländischen Forts bei Sonnenuntergang",
+      "title": "Leuchtturm von Galle"
+    },
+    {
+      "alt": "Innenraum der Niederländisch Reformierten Kirche im Galle Fort",
+      "title": "Niederländisch Reformierte Kirche"
+    },
+    {
+      "alt": "Historische holländische Grabsteine in der Groote Kerk im Galle Fort",
+      "title": "Grabsteine der Holländischen Kirche"
+    },
+    {
+      "alt": "Meeresschildkröten in einer Station an der Südküste",
+      "title": "Meeresschildkrötenstation"
+    },
+    {
+      "alt": "Bootsfahrt durch die Mangroven der Südküste",
+      "title": "Bootsfahrt auf dem Bentota Fluss"
+    }
+  ],
+  "location": {
+    "region": "Südprovinz"
+  },
+  "images": [
+    {
+      "alt": "Uhrturm und Wälle des Galle Fort",
+      "title": "Galle Tagestour"
+    }
+  ],
+  "includes": [
+    "Klimatisierter Privatwagen",
+    "Englischsprachiger professioneller Fahrer",
+    "Abholung und Rücktransfer",
+    "Kraftstoff und Parkgebühren",
+    "Service rund um die Uhr",
+    "Kostenloses Flaschenwasser"
+  ],
+  "excludes": [
+    "Eintrittsgelder",
+    "Mittagessen"
+  ],
+  "faq": [
     {
       "question": "Ist das eine private Tour?",
       "answer": "Ja. Alle Tagestouren von Hai Sri Lanka sind privat für Ihre Gruppe."

@@ -9,20 +9,20 @@
   "travelStyle": "Dieren in het wild",
   "highlights": [
     {
-      "title": "Wilpattu and dry zone safaris",
-      "description": "Wild lakes at Wilpattu, then Minneriya or Kaudulla for elephants in the Cultural Triangle."
+      "title": "Safari’s in Wilpattu en de droge zone",
+      "description": "Wilde meren in Wilpattu, daarna Minneriya of Kaudulla voor olifanten in de Culturele Driehoek."
     },
     {
-      "title": "Sigiriya, Pidurangala and Trincomalee",
-      "description": "Rock fortresses then the east coast for dolphins, whales, and marine days."
+      "title": "Sigiriya, Pidurangala en Trincomalee",
+      "description": "Rotsvestingen en daarna de oostkust voor dolfijnen, walvissen en dagen op zee."
     },
     {
-      "title": "Kandy culture and highland tea",
-      "description": "The Temple of the Tooth, lake city, and a slow climb into Nuwara Eliya and Ella."
+      "title": "Cultuur in Kandy en thee uit het hoogland",
+      "description": "De Tempel van de Tand, de stad aan het meer en een rustige klim naar Nuwara Eliya en Ella."
     },
     {
-      "title": "Ella, Galle Fort and Bentota",
-      "description": "Hill viewpoints, then the south coast, fort walls, turtles, and a beach close before Colombo."
+      "title": "Ella, Galle Fort en Bentota",
+      "description": "Uitkijkpunten in de heuvels, dan de zuidkust, vestingmuren, schildpadden en een strandafsluiter voor Colombo."
     }
   ],
   "included": [
@@ -45,62 +45,326 @@
   },
   "itinerary": [
     {
-      "title": "Luchthaven / hotel to Wilpattu",
-      "description": "Reis noordwaarts naar Wilpattu voor een safari in een van de oudste en wildste nationale parken van Sri Lanka en overnacht vervolgens in de buurt van Wilpattu of Anuradhapura."
+      "title": "Luchthaven / hotel → Wilpattu",
+      "description": "Reis noordwaarts naar Wilpattu voor een safari in een van de oudste en wildste nationale parken van Sri Lanka en overnacht vervolgens in de buurt van Wilpattu of Anuradhapura.",
+      "highlights": [
+        "Safari in het Wilpattu National Park"
+      ],
+      "location": {
+        "region": "Noordwestelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Wildsafari in Sri Lanka"
+        }
+      ],
+      "accommodation": "Hotel in Wilpattu / Anuradhapura",
+      "locations": [
+        "Luchthaven / hotel",
+        "Wilpattu"
+      ]
     },
     {
-      "title": "Wilpattu to Sigiriya",
-      "description": "Ga verder naar Sigiriya om Lion Rock te beklimmen, geniet van een dorpstour en ontspan met een Ayurveda massage."
+      "title": "Van Wilpattu naar Sigiriya",
+      "description": "Ga verder naar Sigiriya om Lion Rock te beklimmen, geniet van een dorpstour en ontspan met een Ayurveda massage.",
+      "highlights": [
+        "Bezoek aan de rotsvesting Sigiriya",
+        "Dorpstour",
+        "Ayurvedische massage"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Gasten bij de Sigiriya rots"
+        }
+      ],
+      "accommodation": "Hotel in Sigiriya"
     },
     {
       "title": "Sigiriya",
-      "description": "Beklim Pidurangala voor zonsopgang of een panoramisch uitzicht, en ga vervolgens op olifantensafari in Minneriya, Kaudulla of Hurulu Eco Park."
+      "description": "Beklim Pidurangala voor zonsopgang of een panoramisch uitzicht, en ga vervolgens op olifantensafari in Minneriya, Kaudulla of Hurulu Eco Park.",
+      "highlights": [
+        "Bezoek aan de Pidurangala rots",
+        "Safari in Minneriya / Kaudulla / ecopark"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Olifanten in een ecopark in de Culturele Driehoek"
+        }
+      ],
+      "accommodation": "Hotel in Sigiriya"
     },
     {
-      "title": "Sigiriya to Trincomalee",
-      "description": "Steek over naar de oostkust voor de uitkijkpunten Koneswaram Hindu Temple en Lover's Leap boven de Indische Oceaan."
+      "title": "Van Sigiriya naar Trincomalee",
+      "description": "Steek over naar de oostkust voor de uitkijkpunten Koneswaram Hindu Temple en Lover's Leap boven de Indische Oceaan.",
+      "highlights": [
+        "Hindoetempel Koneswaram",
+        "Lover’s Leap"
+      ],
+      "location": {
+        "region": "Oostelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Oostkust bij Trincomalee"
+        }
+      ],
+      "accommodation": "Hotel in Trincomalee"
     },
     {
       "title": "Trincomalee",
-      "description": "Een volledige dag aan de oostkust voor het spotten van dolfijnen en walvissen, duiken en snorkelen in helder water."
+      "description": "Een volledige dag aan de oostkust voor het spotten van dolfijnen en walvissen, duiken en snorkelen in helder water.",
+      "highlights": [
+        "Dolfijnen en walvissen spotten",
+        "Duiken",
+        "Snorkelen"
+      ],
+      "location": {
+        "region": "Oostelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Kustwateren van Trincomalee voor walvissen spotten en duiken",
+          "title": "Activiteiten aan de oostkust"
+        }
+      ],
+      "accommodation": "Hotel in Trincomalee"
     },
     {
-      "title": "Trincomalee to Kandy",
-      "description": "Keer landinwaarts via de Dambulla grottempel en Matale Spice Garden, vervolgens een edelstenenmuseum, Upper Lake Drive en de culturele dans van Kandyan."
+      "title": "Van Trincomalee naar Kandy",
+      "description": "Keer landinwaarts via de Dambulla grottempel en Matale Spice Garden, vervolgens een edelstenenmuseum, Upper Lake Drive en de culturele dans van Kandyan.",
+      "highlights": [
+        "Bezoek aan de grottempel van Dambulla",
+        "Bezoek aan de specerijentuin in Matale",
+        "Edelsteenmuseum",
+        "Rit langs het bovenmeer",
+        "Kandyaanse culturele dans"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Reizigers bij de grottempel van Dambulla"
+        }
+      ],
+      "accommodation": "Hotel in Kandy"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Ochtend bij de Tempel van de Tand, daarna klim je de theeheuvels in met de Ambuluwawa toren, een plantage- en fabrieksbezoek en een stadstour door Nuwara Eliya."
+      "title": "Van Kandy naar Nuwara Eliya",
+      "description": "Ochtend bij de Tempel van de Tand, daarna klim je de theeheuvels in met de Ambuluwawa toren, een plantage- en fabrieksbezoek en een stadstour door Nuwara Eliya.",
+      "highlights": [
+        "Bezoek aan de Tempel van de Tandrelikwie",
+        "Ambuluwawa Tower",
+        "Bezoek aan theeplantage en theefabriek",
+        "Stadstour"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Theeplantages bij Nuwara Eliya",
+          "title": "Theeland"
+        }
+      ],
+      "accommodation": "Hotel in Nuwara Eliya"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Vroege trektocht in het Horton Plains National Park en dan verder naar Ella met een schilderachtige trein door de heuvels."
+      "title": "Van Nuwara Eliya naar Ella",
+      "description": "Vroege trektocht in het Horton Plains National Park en dan verder naar Ella met een schilderachtige trein door de heuvels.",
+      "highlights": [
+        "Wandeling in het Horton Plains National Park",
+        "Treinrit"
+      ],
+      "location": {
+        "region": "Provincie Uva"
+      },
+      "images": [
+        {
+          "alt": "Gezin geniet van het heuvelland van Ella"
+        }
+      ],
+      "accommodation": "Hotel in Ella"
     },
     {
       "title": "Ella",
-      "description": "Een ontspannen Ella dag - stadstour in de ochtend, daarna vrije tijd om tot rust te komen in de heuvels."
+      "description": "Een ontspannen Ella dag - stadstour in de ochtend, daarna vrije tijd om tot rust te komen in de heuvels.",
+      "highlights": [
+        "Stadstour Ella",
+        "Ontspannen de rest van de dag"
+      ],
+      "location": {
+        "region": "Provincie Uva"
+      },
+      "images": [
+        {
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "Hotel in Ella"
     },
     {
-      "title": "Ella to Galle",
-      "description": "Daal af richting de zuidkust met een stop bij Ravana Falls en verken vervolgens het historische Galle Fort."
+      "title": "Van Ella naar Galle",
+      "description": "Daal af richting de zuidkust met een stop bij Ravana Falls en verken vervolgens het historische Galle Fort.",
+      "highlights": [
+        "Ravana waterval",
+        "Bezoek aan Galle Fort"
+      ],
+      "location": {
+        "region": "Zuidelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Ravana watervallen op weg naar de zuidkust",
+          "title": "Ravana watervallen"
+        }
+      ],
+      "accommodation": "Hotel in Galle",
+      "locations": [
+        "Ella",
+        "Ravana watervallen",
+        "Galle"
+      ]
     },
     {
-      "title": "Galle to Kalutara",
-      "description": "Bezoek een schildpaddenkwekerij en geniet van een boottocht in Bentota voordat u overnacht in Kalutara."
+      "title": "Galle naar Kalutara",
+      "description": "Bezoek een schildpaddenkwekerij en geniet van een boottocht in Bentota voordat u overnacht in Kalutara.",
+      "highlights": [
+        "Bezoek aan een schildpaddenkwekerij",
+        "Boottocht in Bentota"
+      ],
+      "location": {
+        "region": "Westelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Boottocht langs de zuidwestkust",
+          "title": "Boottocht in Bentota"
+        }
+      ],
+      "accommodation": "Hotel in Kalutara"
     },
     {
-      "title": "Kalutara to Luchthaven",
-      "description": "Een stadstour door Colombo volgens uw schema en vervolgens privé aflevering naar de luchthaven."
+      "title": "Van Kalutara naar Luchthaven",
+      "description": "Een stadstour door Colombo volgens uw schema en vervolgens privé aflevering naar de luchthaven.",
+      "highlights": [
+        "Stadstour Colombo",
+        "Afzetten op de luchthaven"
+      ],
+      "location": {
+        "region": "Westelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Colombo voor vertrek naar de luchthaven"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Luchthaven"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kan het reisschema worden aangepast?",
-      "answer": "Ja. We stemmen het tempo, de hotels en ervaringen to inclusief safariparken en maritieme activiteiten to af op uw voorkeuren."
+      "answer": "Ja. We stemmen het tempo, de hotels en ervaringen, inclusief safariparken en maritieme activiteiten, af op uw voorkeuren."
     },
     {
       "question": "Is het spotten van walvissen seizoensgebonden?",
       "answer": "Walvissen en dolfijnen spotten in Trincomalee is doorgaans het beste van mei tot oktober. Buiten het hoogseizoen raden we snorkelen, duiken of andere kustalternatieven aan."
+    }
+  ],
+  "route": [
+    {
+      "name": "Luchthaven"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Wildsafari tijdens een privéreis van twaalf dagen door Sri Lanka",
+    "title": "12 dagen Sri Lanka ontdekker"
+  },
+  "gallery": [
+    {
+      "alt": "Safari olifanten in een nationaal park in Sri Lanka",
+      "title": "Wilpattu en wildlife"
+    },
+    {
+      "alt": "Gasten bij de Sigiriya rots"
+    },
+    {
+      "alt": "Olifanten in een ecopark in de Culturele Driehoek",
+      "title": "Samenkomst van olifanten"
+    },
+    {
+      "alt": "Reizigers bij de grottempel van Dambulla"
+    },
+    {
+      "alt": "Gezin bij de Nine Arch Bridge in Ella"
+    },
+    {
+      "alt": "Bootsafari aan de zuidwestkust",
+      "title": "Boottocht in Bentota"
+    },
+    {
+      "alt": "Dorpstour in Sri Lanka",
+      "title": "Dorpstour"
+    },
+    {
+      "alt": "Gasten op ontdekking met een lokale gids",
+      "title": "Lokale momenten"
+    },
+    {
+      "alt": "Schildpaddenkwekerij aan de zuidwestkust",
+      "title": "Schildpaddenkwekerij"
+    }
+  ],
+  "location": {
+    "region": "Het hele eiland"
+  },
+  "images": [
+    {
+      "alt": "12 dagen Sri Lanka ontdekker",
+      "title": "12 dagen Sri Lanka ontdekker"
+    }
+  ],
+  "includes": [
+    "Privévoertuig met airconditioning",
+    "Professionele Engelstalige chauffeur",
+    "Verblijf en maaltijden van de chauffeur",
+    "Ophalen en terugbrengen",
+    "Brandstof en parkeerkosten",
+    "24 uursservice",
+    "Gratis flessenwater",
+    "4 sterrenhotel met halfpension"
+  ],
+  "excludes": [
+    "Toegangsprijzen",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Kan de reisroute worden aangepast?",
+      "answer": "Ja. We stemmen tempo, hotels en belevenissen af op uw wensen, inclusief safariparken en activiteiten op zee."
+    },
+    {
+      "question": "Is walvissen spotten seizoensgebonden?",
+      "answer": "Walvissen en dolfijnen spotten in Trincomalee is meestal het best van mei tot oktober. Buiten het hoogseizoen stellen we snorkelen, duiken of andere kustactiviteiten voor."
     }
   ]
 }

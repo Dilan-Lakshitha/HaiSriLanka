@@ -1,28 +1,28 @@
 {
   "title": "4-tägige Ceylon Flucht mit 4 STERNE Hotels und privatem Transport",
-  "seoTitle": "4-tägige Ceylon Flucht mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+  "seoTitle": "4-tägige Ceylon Flucht mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
   "metaDescription": "Private 4-tägige Sri Lanka Tour: Kandy, Ella, Yala Safari, Mirissa Walbeobachtung, Galle Fort und Bentota.",
-  "shortDescription": "Kandy, Ella, Yala und die Südküste in vier Tagen to 4 Sterne Hotels und ein privater Fahrer durchweg.",
-  "overview": "Eine kompakte viertägige Privatreise vom Hochland zur Südküste. Beginnen Sie mit der Kultur und dem Teeland von Kandy, fahren Sie mit dem malerischen Zug nach Ella und besuchen Sie dann die Tierwelt im Yala Nationalpark.\nIhr Abschluss folgt der Südküste to Mirissa für das Meer, Galle Fort für das Kulturerbe und Bentota für eine Bootssafari to bevor Sie zu Ihrem Hotel oder Flughafen zurückgebracht werden. Ideal, wenn Sie die klassischen Höhepunkte Sri Lankas ohne lange Reiseroute erleben möchten.",
-  "description": "Eine kompakte viertägige Privatreise vom Hochland zur Südküste. Beginnen Sie mit der Kultur und dem Teeland von Kandy, fahren Sie mit dem malerischen Zug nach Ella und besuchen Sie dann die Tierwelt im Yala Nationalpark.\nIhr Abschluss folgt der Südküste to Mirissa für das Meer, Galle Fort für das Kulturerbe und Bentota für eine Bootssafari to bevor Sie zu Ihrem Hotel oder Flughafen zurückgebracht werden. Ideal, wenn Sie die klassischen Höhepunkte Sri Lankas ohne lange Reiseroute erleben möchten.",
+  "shortDescription": "Kandy, Ella, Yala und die Südküste in vier Tagen, 4 Sterne Hotels und ein privater Fahrer durchweg.",
+  "overview": "Eine kompakte viertägige Privatreise vom Hochland zur Südküste. Beginnen Sie mit der Kultur und dem Teeland von Kandy, fahren Sie mit dem malerischen Zug nach Ella und besuchen Sie dann die Tierwelt im Yala Nationalpark.\nIhr Abschluss folgt der Südküste, Mirissa für das Meer, Galle Fort für das Kulturerbe und Bentota für eine Bootssafari, bevor Sie zu Ihrem Hotel oder Flughafen zurückgebracht werden. Ideal, wenn Sie die klassischen Höhepunkte Sri Lankas ohne lange Reiseroute erleben möchten.",
+  "description": "Eine kompakte viertägige Privatreise vom Hochland zur Südküste. Beginnen Sie mit der Kultur und dem Teeland von Kandy, fahren Sie mit dem malerischen Zug nach Ella und besuchen Sie dann die Tierwelt im Yala Nationalpark.\nIhr Abschluss folgt der Südküste, Mirissa für das Meer, Galle Fort für das Kulturerbe und Bentota für eine Bootssafari, bevor Sie zu Ihrem Hotel oder Flughafen zurückgebracht werden. Ideal, wenn Sie die klassischen Höhepunkte Sri Lankas ohne lange Reiseroute erleben möchten.",
   "duration": "4 Tage / 3 Nächte",
   "travelStyle": "Kultur",
   "highlights": [
     {
-      "title": "Pinnawala and Kandy evening",
-      "description": "A cultural first day toward the hills, with time for Pinnawala and a Kandy evening of lake views and a traditional dance show."
+      "title": "Pinnawala und Abend in Kandy",
+      "description": "Ein kultureller erster Tag Richtung Berge, mit Zeit für Pinnawala und einem Abend in Kandy mit Seeblick und traditioneller Tanzshow."
     },
     {
-      "title": "Temple of the Tooth and tea country",
-      "description": "Visit the sacred temple in Kandy, then climb into tea estates and highland scenery on the way toward Ella."
+      "title": "Zahntempel und Teeland",
+      "description": "Besuchen Sie den heiligen Tempel in Kandy und fahren Sie dann hinauf durch Teeplantagen und Hochlandlandschaften Richtung Ella."
     },
     {
-      "title": "Scenic train and Yala safari",
-      "description": "A hill country train window, Ravana Falls, and a jeep safari in Yala for leopards, elephants, and wild coast scrub."
+      "title": "Malerische Zugfahrt und Yala Safari",
+      "description": "Ein Zugfenster im Hochland, die Ravana Fälle und eine Jeepsafari in Yala mit Leoparden, Elefanten und wilder Küstenlandschaft."
     },
     {
-      "title": "South coast finale",
-      "description": "Mirissa whale watching, Galle Fort, a turtle hatchery, and Bentota before your hotel or airport drop."
+      "title": "Finale an der Südküste",
+      "description": "Walbeobachtung in Mirissa, Galle Fort, eine Schildkrötenstation und Bentota vor dem Transfer zum Hotel oder Flughafen."
     }
   ],
   "included": [
@@ -40,35 +40,191 @@
     "Mittagessen"
   ],
   "seo": {
-    "metaTitle": "4-tägige Ceylon Flucht mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+    "metaTitle": "4-tägige Ceylon Flucht mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
     "metaDescription": "Private 4-tägige Sri Lanka Tour: Kandy, Ella, Yala Safari, Mirissa Walbeobachtung, Galle Fort und Bentota."
   },
   "itinerary": [
     {
-      "title": "Flughafen / Hotel to Kandy",
-      "description": "Reisen Sie landeinwärts in Richtung Kandy mit klassischen kulturellen Stopps to Elefanten in Pinnawala, Düfte von Gewürzgärten, Ausblicke auf den See und ein Abend voller Kandyan Tänze."
+      "title": "Flughafen / Hotel → Kandy",
+      "description": "Reisen Sie landeinwärts in Richtung Kandy mit klassischen kulturellen Stopps, Elefanten in Pinnawala, Düfte von Gewürzgärten, Ausblicke auf den See und ein Abend voller Kandyan Tänze.",
+      "highlights": [
+        "Elefantenwaisenhaus Pinnawala",
+        "Gewürzgarten",
+        "Fahrt am oberen See",
+        "Kandy Kulturtanz",
+        "Edelsteinmuseum"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Gäste bei einem Elefantenerlebnis nahe Kandy"
+        }
+      ],
+      "accommodation": "Hotel in Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Morgens besuchen Sie den Tempel der Zahnreliquie und erkunden anschließend das Teeland mit einer Fabrikbesichtigung, bevor Sie sich in Ella niederlassen und eine gemütliche Stadtrundfahrt unternehmen."
+      "title": "Von Kandy nach Ella",
+      "description": "Morgens besuchen Sie den Tempel der Zahnreliquie und erkunden anschließend das Teeland mit einer Fabrikbesichtigung, bevor Sie sich in Ella niederlassen und eine gemütliche Stadtrundfahrt unternehmen.",
+      "highlights": [
+        "Tempel der Zahnreliquie",
+        "Besuch der Teefabrik",
+        "Stadtrundfahrt Ella"
+      ],
+      "location": {
+        "region": "Provinz Uva"
+      },
+      "images": [
+        {
+          "alt": "Familie an der Nine Arch Bridge in Ella"
+        }
+      ],
+      "accommodation": "Hotel in Ella",
+      "locations": [
+        "Kandy",
+        "Teeland",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Fahren Sie mit dem malerischen Zug durch die Hügel, machen Sie eine Pause an den Ravana Wasserfällen und fahren Sie dann weiter nach Yala für eine Nachmittags- oder Abendsafari im Nationalpark."
+      "title": "Von Ella nach Yala",
+      "description": "Fahren Sie mit dem malerischen Zug durch die Hügel, machen Sie eine Pause an den Ravana Wasserfällen und fahren Sie dann weiter nach Yala für eine Nachmittags- oder Abendsafari im Nationalpark.",
+      "highlights": [
+        "Zugfahrt",
+        "Ravana Fälle",
+        "Safari im Yala Nationalpark"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Elefantenherde vom Safarijeep aus in Yala"
+        }
+      ],
+      "accommodation": "Hotel in Yala / Tissamaharama",
+      "locations": [
+        "Ella",
+        "Ravana Fälle",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Bentota to Hotel / Flughafen",
-      "description": "Küstenfinale im Süden: Walbeobachtung oder Schnorcheln mit Walen oder Meeresschildkröten in Mirissa, Galle Fort, eine Schildkrötenbrutstätte und eine Bentota Bootssafari, bevor Sie zu Ihrem Hotel oder Flughafen gebracht werden."
+      "title": "Yala → Bentota → Hotel / Flughafen",
+      "description": "Küstenfinale im Süden: Walbeobachtung oder Schnorcheln mit Walen oder Meeresschildkröten in Mirissa, Galle Fort, eine Schildkrötenbrutstätte und eine Bentota Bootssafari, bevor Sie zu Ihrem Hotel oder Flughafen gebracht werden.",
+      "highlights": [
+        "Walbeobachtung in Mirissa / Schnorcheln mit Walen oder Meeresschildkröten",
+        "Galle Fort",
+        "Schildkrötenstation",
+        "Bootssafari in Bentota"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Bootssafari durch die Mangroven der Südküste",
+          "title": "Bootssafari in Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotel / Flughafen"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kann die Reiseroute individuell angepasst werden?",
-      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse to zum Beispiel Walbeobachtung gegen mehr Zeit am Strand to an Ihre Vorlieben an."
+      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse, zum Beispiel Walbeobachtung gegen mehr Zeit am Strand, an Ihre Vorlieben an."
     },
     {
       "question": "Ist Walbeobachtung saisonabhängig?",
       "answer": "Die Walbeobachtung in Mirissa ist in der Regel von November bis April am besten. Außerhalb der Hauptsaison empfehlen wir Schnorcheln mit Meeresschildkröten oder andere Alternativen an der Küste."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flughafen"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Hochland von Ella auf einer viertägigen privaten Sri Lanka Reise",
+    "title": "3 Nächte 4 Tage"
+  },
+  "gallery": [
+    {
+      "alt": "Kandy, die Kulturhauptstadt des Hochlands"
+    },
+    {
+      "alt": "Nine Arch Bridge und die Hügel von Ella"
+    },
+    {
+      "alt": "Wildtiersafari im Yala Nationalpark"
+    },
+    {
+      "alt": "Galle Fort an der Südküste"
+    },
+    {
+      "alt": "Strände der Südküste bei Bentota",
+      "title": "Südküste"
+    },
+    {
+      "alt": "Gäste baden einen Elefanten im Fluss",
+      "title": "Elefantenerlebnis"
+    },
+    {
+      "alt": "Elefantenherde vom Safarijeep aus",
+      "title": "Safari Elefanten"
+    },
+    {
+      "alt": "Gäste auf einer Mangroven Bootssafari",
+      "title": "Bootssafari"
+    },
+    {
+      "alt": "Familie besucht die Nine Arch Bridge in Ella"
+    }
+  ],
+  "location": {
+    "region": "Auf der ganzen Insel"
+  },
+  "images": [
+    {
+      "alt": "3 Nächte 4 Tage",
+      "title": "3 Nächte 4 Tage"
+    }
+  ],
+  "includes": [
+    "Klimatisierter Privatwagen",
+    "Englischsprachiger professioneller Fahrer",
+    "Unterkunft und Verpflegung des Fahrers",
+    "Abholung und Rücktransfer",
+    "Kraftstoff und Parkgebühren",
+    "Service rund um die Uhr",
+    "Kostenloses Flaschenwasser",
+    "4 Sterne Hotel mit Halbpension"
+  ],
+  "excludes": [
+    "Eintrittsgelder",
+    "Mittagessen"
+  ],
+  "faq": [
+    {
+      "question": "Kann die Reiseroute angepasst werden?",
+      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse an Ihre Wünsche an, zum Beispiel mehr Strandzeit statt Walbeobachtung."
+    },
+    {
+      "question": "Ist die Walbeobachtung saisonabhängig?",
+      "answer": "Walbeobachtung in Mirissa ist meist von November bis April am besten. Außerhalb der Hauptsaison empfehlen wir Schnorcheln mit Meeresschildkröten oder andere Alternativen an der Küste."
     }
   ]
 }

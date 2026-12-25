@@ -56,8 +56,82 @@
   "itinerary": [
     {
       "title": "Kandy: cultuur, tuinen, thee & olifanten",
-      "description": "Ochtendophaling, daarna een privéroute: Pinnawala of olifantenpark, specerijentuin, theeplantage en fabriek, botanische tuin Peradeniya, Tandtempel of Nelligala, en batik- en sariwerkplaats. ’s Avonds terug naar het hotel."
+      "description": "Ochtendophaling, daarna een privéroute: Pinnawala of olifantenpark, specerijentuin, theeplantage en fabriek, botanische tuin Peradeniya, Tandtempel of Nelligala, en batik- en sariwerkplaats. ’s Avonds terug naar het hotel.",
+      "highlights": [
+        "Tempel van de Tand of Nelligala tempel",
+        "Nationale Botanische Tuin van Peradeniya",
+        "Bezoek aan theeplantage en theefabriek",
+        "Olifantenweeshuis Pinnawala of activiteit in het olifantenpark",
+        "Ceylon ayurvedische kruiden en specerijentuin",
+        "Ceylon batik en sarifabriek"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Tempel van de Tandrelikwie in Kandy",
+          "title": "Tempel van de Tand"
+        }
+      ],
+      "optionalActivities": [
+        "Optioneel: Nelligala tempel in plaats van de Tempel van de Tand",
+        "Optioneel: activiteit in het olifantenpark in plaats van Pinnawala"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Kandy",
+    "Peradeniya",
+    "Pinnawala",
+    "Centrale Provincie"
+  ],
+  "heroImage": {
+    "alt": "Tempel van de Tandrelikwie in Kandy tijdens een privé dagtour",
+    "title": "Dagtour Kandy"
+  },
+  "gallery": [
+    {
+      "alt": "Ceremoniële processie bij de Tempel van de Tand in Kandy",
+      "title": "Tempel van de Tand"
+    },
+    {
+      "alt": "Tempel van de Heilige Tandrelikwie in Kandy, ’s nachts verlicht",
+      "title": "Tempel van de Tand bij nacht"
+    },
+    {
+      "alt": "Gasten bezoeken een theeplantage bij Kandy",
+      "title": "Theeplantage en theefabriek"
+    },
+    {
+      "alt": "Olifanten bij de rivier nabij Pinnawala",
+      "title": "Olifanten van Pinnawala"
+    },
+    {
+      "alt": "Gasten met olifanten in een park aan de rivier",
+      "title": "Activiteit in het olifantenpark"
+    }
+  ],
+  "location": {
+    "region": "Centrale Provincie"
+  },
+  "images": [
+    {
+      "alt": "Tempel van de Tandrelikwie in Kandy",
+      "title": "Dagtour Kandy"
+    }
+  ],
+  "includes": [
+    "Privévoertuig met airconditioning",
+    "Professionele Engelstalige chauffeur",
+    "Ophalen en terugbrengen",
+    "Brandstof en parkeerkosten",
+    "24 uursservice",
+    "Gratis flessenwater"
+  ],
+  "excludes": [
+    "Toegangsprijzen",
+    "Lunch"
+  ]
 }

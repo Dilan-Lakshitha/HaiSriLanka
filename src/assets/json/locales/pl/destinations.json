@@ -7,7 +7,31 @@
     "seo": {
       "metaTitle": "Przewodnik po Galle | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Zaplanuj wizytę w Galle, biorąc pod uwagę spacery po forcie Hai Sri Lanka, plaże, safari po namorzynach i wybrane wycieczki po południowym wybrzeżu."
-    }
+    },
+    "region": "Prowincja Południowa",
+    "highlights": [
+      "Mury fortu Galle i widok na latarnię",
+      "Butikowe uliczki i holenderskie kolonialne zaułki",
+      "Pobliskie plaże i safari łodzią po namorzynach",
+      "Łatwa wycieczka jednodniowa lub nadmorski przystanek na trasie"
+    ],
+    "images": [
+      {
+        "alt": "Wieża zegarowa fortu Galle i południowe wybrzeże"
+      },
+      {
+        "alt": "Krajobrazy południowego wybrzeża koło Galle",
+        "title": "Południowe wybrzeże"
+      },
+      {
+        "alt": "Goście na safari łodzią po namorzynach koło południowego wybrzeża",
+        "title": "Łódź w namorzynach"
+      },
+      {
+        "alt": "Goście zwiedzają z lokalnym przewodnikiem",
+        "title": "Lokalne chwile"
+      }
+    ]
   },
   {
     "slug": "sigiriya",
@@ -17,7 +41,31 @@
     "seo": {
       "metaTitle": "Przewodnik turystyczny po Sigiriya | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Odkryj Sigiriya podczas wycieczek po Hai Sri Lanka Lwia Skała, ogrodów, Dambulli i Trójkąta Kulturowego."
-    }
+    },
+    "region": "Prowincja Centralna",
+    "highlights": [
+      "Wejście na skalną twierdzę Sigiriya",
+      "Wodne ogrody i galerie fresków",
+      "Pobliska świątynia w jaskiniach Dambulla",
+      "Trójkąt Kulturowy w spokojnym tempie z prywatnymi przewodnikami"
+    ],
+    "images": [
+      {
+        "alt": "Skalna twierdza Sigiriya nad dżunglą"
+      },
+      {
+        "alt": "Goście przy skale Sigiriya",
+        "title": "Wrażenia z Sigiriyi"
+      },
+      {
+        "alt": "Podróżni przy świątyni w jaskiniach Dambulla",
+        "title": "Jaskinie Dambulla"
+      },
+      {
+        "alt": "Złota Świątynia w Dambulli",
+        "title": "Złota Świątynia"
+      }
+    ]
   },
   {
     "slug": "kandy",
@@ -27,7 +75,32 @@
     "seo": {
       "metaTitle": "Przewodnik po Kandy | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Odkryj Świątynię Zęba w Kandy i górską bramę podczas prywatnych wycieczek po Hai Sri Lance."
-    }
+    },
+    "region": "Prowincja Centralna",
+    "highlights": [
+      "Świątynia Świętego Zęba Buddy",
+      "Miejskie spacery nad jeziorem",
+      "Brama do krainy herbaty i Elli",
+      "Pokazy kulturalne i poranki na targu"
+    ],
+    "images": [
+      {
+        "alt": "Świątynia Świętego Zęba Buddy w Kandy",
+        "title": "Świątynia w Kandy"
+      },
+      {
+        "alt": "Ceremonialne słonie w pobliżu Świątyni Zęba",
+        "title": "Kultura Kandy"
+      },
+      {
+        "alt": "Goście zwiedzają Kandy z przewodnikiem",
+        "title": "Odkrywanie miasta"
+      },
+      {
+        "alt": "Kraina herbaty za Kandy",
+        "title": "Górskie drogi"
+      }
+    ]
   },
   {
     "slug": "yala",
@@ -37,7 +110,32 @@
     "seo": {
       "metaTitle": "Park Narodowy Yala | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Zaplanuj safari w Yala z prywatnymi jeepami Hai Sri Lanka Tours, dziką przyrodą i trasami południowo wschodniego wybrzeża."
-    }
+    },
+    "region": "Prowincja Południowa",
+    "highlights": [
+      "Prywatne safari jeepem o świcie",
+      "Siedlisko lampartów i słoni",
+      "Laguny i nadmorskie zarośla",
+      "Dobrze łączy się z pobytem na południowym wybrzeżu"
+    ],
+    "images": [
+      {
+        "alt": "Krajobraz safari w Parku Narodowym Yala",
+        "title": "Krajobraz Yala"
+      },
+      {
+        "alt": "Stado słoni widziane z jeepa safari",
+        "title": "Słonie na safari"
+      },
+      {
+        "alt": "Lampart odpoczywa na piaszczystej drodze",
+        "title": "Lampart w Yala"
+      },
+      {
+        "alt": "Słonie kąpiące się w rzece",
+        "title": "Słonie nad rzeką"
+      }
+    ]
   },
   {
     "slug": "ella",
@@ -47,7 +145,31 @@
     "seo": {
       "metaTitle": "Przewodnik turystyczny Elli | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Odwiedź Ellę z mostem Dziewięciu Łuków Hai Sri Lanka, krainą herbaty i prywatnymi wycieczkami po górach."
-    }
+    },
+    "region": "Prowincja Uva",
+    "highlights": [
+      "Punkty widokowe na Nine Arch Bridge",
+      "Spacery po plantacjach herbaty w chłodnym klimacie",
+      "Malownicze podróże pociągiem po wyżynach",
+      "Little Adam’s Peak i pobliskie wodospady"
+    ],
+    "images": [
+      {
+        "alt": "Nine Arch Bridge w herbacianej krainie Elli"
+      },
+      {
+        "alt": "Rodzina odwiedza Nine Arch Bridge w Elli",
+        "title": "Ella z gośćmi"
+      },
+      {
+        "alt": "Plantacje herbaty koło Elli",
+        "title": "Kraina herbaty"
+      },
+      {
+        "alt": "Nine Arch Bridge nad plantacjami herbaty",
+        "title": "Wyżyny Elli"
+      }
+    ]
   },
   {
     "slug": "colombo",
@@ -57,7 +179,27 @@
     "seo": {
       "metaTitle": "Przewodnik po Kolombo | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Odkryj Kolombo z kulturą miasta Hai Sri Lanka, wieczorami przybrzeżnymi i prywatnymi wycieczkami."
-    }
+    },
+    "region": "Prowincja Zachodnia",
+    "highlights": [
+      "Spacery po Galle Face i nadmorskim bulwarze",
+      "Miejskie świątynie, kościoły i targi",
+      "Idealne na noc przyjazdu lub wyjazdu",
+      "Najciekawsze miejsca miasta prywatnie i bez pośpiechu"
+    ],
+    "images": [
+      {
+        "alt": "Panorama i wybrzeże Kolombo"
+      },
+      {
+        "alt": "Goście zwiedzają miasto z przewodnikiem",
+        "title": "Chwile z przewodnikiem po mieście"
+      },
+      {
+        "alt": "Nadmorskie drogi na południe od Kolombo",
+        "title": "Dojazd wybrzeżem"
+      }
+    ]
   },
   {
     "slug": "anuradhapura",
@@ -67,7 +209,27 @@
     "seo": {
       "metaTitle": "Przewodnik turystyczny po Anuradhapurze | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Odkryj święte miasto Anuradhapura podczas prywatnych wycieczek po Hai Sri Lance w ramach trójkąta kulturowego."
-    }
+    },
+    "region": "Prowincja Północno Centralna",
+    "highlights": [
+      "Spacery po świętym mieście (UNESCO)",
+      "Słynne dagoby i ruiny klasztorów",
+      "Święte drzewo pielgrzymkowe Sri Maha Bodhi",
+      "Spokojne tempo w Trójkącie Kulturowym"
+    ],
+    "images": [
+      {
+        "alt": "Starożytne stupy w Anuradhapurze"
+      },
+      {
+        "alt": "Pobliskie dziedzictwo Trójkąta Kulturowego w Polonnaruwie",
+        "title": "Trójkąt Kulturowy"
+      },
+      {
+        "alt": "Wiejskie życie w pobliżu zabytkowych miasteczek",
+        "title": "Podróż przez wieś"
+      }
+    ]
   },
   {
     "slug": "polonnaruwa",
@@ -77,7 +239,27 @@
     "seo": {
       "metaTitle": "Przewodnik po Polonnaruwie | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Odwiedź Polonnaruwę ze średniowiecznymi ruinami Hai na Sri Lance i prywatnymi wycieczkami do Trójkąta Kulturowego."
-    }
+    },
+    "region": "Prowincja Północno Centralna",
+    "highlights": [
+      "Ruiny średniowiecznego miasta (UNESCO)",
+      "Skalne świątynie Gal Vihara",
+      "Spokojne zbiorniki i wiejskie krajobrazy",
+      "Idealne połączenie z Trójkątem Kulturowym"
+    ],
+    "images": [
+      {
+        "alt": "Starożytne ruiny Polonnaruwy"
+      },
+      {
+        "alt": "Historyczne krajobrazy Trójkąta Kulturowego",
+        "title": "Trójkąt Kulturowy"
+      },
+      {
+        "alt": "Sigiriya w zasięgu tras do Polonnaruwy",
+        "title": "Pobliska Sigiriya"
+      }
+    ]
   },
   {
     "slug": "arugam-bay",
@@ -87,7 +269,27 @@
     "seo": {
       "metaTitle": "Przewodnik turystyczny po zatoce Arugam | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Zaplanuj zatokę Arugam z surfowaniem na wschodnim wybrzeżu Hai na Sri Lance, lagunami i dłuższymi prywatnymi trasami."
-    }
+    },
+    "region": "Prowincja Wschodnia",
+    "highlights": [
+      "Plaże surfingowe i nadmorskie kawiarnie",
+      "Chwile na łodzi w lagunie",
+      "Sezonowe słońce na wschodnim wybrzeżu",
+      "Relaksująca odmiana po trasach zabytków"
+    ],
+    "images": [
+      {
+        "alt": "Plaża i surfingowe wybrzeże Arugam Bay"
+      },
+      {
+        "alt": "Czyste wody u wybrzeży Sri Lanki",
+        "title": "Nadmorskie światło"
+      },
+      {
+        "alt": "Nadmorskie krajobrazy wyspy",
+        "title": "Podróż wzdłuż wybrzeża"
+      }
+    ]
   },
   {
     "slug": "tea-country",
@@ -97,6 +299,31 @@
     "seo": {
       "metaTitle": "Przewodnik turystyczny po kraju herbaty | Miejsca docelowe | Hai Sri Lanka",
       "metaDescription": "Odkryj kraj herbaty na Sri Lance z Hai Sri Lanka Nuwara Eliya, plantacjami i prywatnymi wycieczkami po górach."
-    }
+    },
+    "region": "Prowincja Centralna",
+    "highlights": [
+      "Spacery po plantacjach herbaty i degustacje",
+      "Górskie miasteczka o chłodnym klimacie",
+      "Malownicze drogi w stronę Elli",
+      "Butikowe noclegi wśród wzgórz"
+    ],
+    "images": [
+      {
+        "alt": "Plantacje herbaty na wyżynach Sri Lanki",
+        "title": "Kraina herbaty"
+      },
+      {
+        "alt": "Górskie krajobrazy w drodze do Elli",
+        "title": "Mosty na wyżynach"
+      },
+      {
+        "alt": "Aktywna podróż przez zieleń Sri Lanki",
+        "title": "Przygoda na wyżynach"
+      },
+      {
+        "alt": "Rodzina na postoju w górach",
+        "title": "Wyżyny dla rodzin"
+      }
+    ]
   }
 ]

@@ -21,7 +21,7 @@
       </app-ui-container>
     </section>
 
-    <nav class="tour-list__cats" aria-label="Tour categories" appReveal>
+    <nav class="tour-list__cats" [attr.aria-label]="'ui.tourCategories' | transloco" appReveal>
       <app-ui-container>
         <div class="tour-list__catlist" role="tablist">
           <a

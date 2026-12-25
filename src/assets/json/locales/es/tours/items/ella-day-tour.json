@@ -48,7 +48,31 @@
   "itinerary": [
     {
       "title": "Tierras altas de Ella y Elephant Transit Home",
-      "description": "Recogida por la mañana y viaje a Ella. Puente Nine Arch, caminata a Little Adam's Peak, cataratas Ravana Ella y Elephant Transit Home cerca de Udawalawe (entrada no incluida). Regreso al hotel por la noche."
+      "description": "Recogida por la mañana y viaje a Ella. Puente Nine Arch, caminata a Little Adam's Peak, cataratas Ravana Ella y Elephant Transit Home cerca de Udawalawe (entrada no incluida). Regreso al hotel por la noche.",
+      "highlights": [
+        "Nine Arch Bridge, paseo por el viaducto y parada para fotos",
+        "Little Adam’s Peak, caminata suave y vistas desde la cima",
+        "Cascadas de Ravana, parada junto a la carretera",
+        "Elephant Transit Home, visita a la alimentación de crías cerca de Udawalawe (entradas aparte)"
+      ],
+      "location": {
+        "region": "Provincia de Uva"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge sobre la región del té de Ella"
+        }
+      ],
+      "locations": [
+        "Nine Arch Bridge",
+        "Little Adam’s Peak",
+        "Cascadas de Ravana en Ella",
+        "Elephant Transit Home"
+      ],
+      "optionalActivities": [
+        "Opcional: tirolina Flying Ravana (actividad no incluida)",
+        "Opcional: más tiempo en miradores del té o una parada en un café de Ella"
+      ]
     }
   ],
   "faqs": [
@@ -66,7 +90,83 @@
     },
     {
       "question": "¿Cómo se calculan los precios?",
-      "answer": "Las tarifas son para vehículo privado y guía: 1 viajero 240 $, 2 viajeros 330 $, 3 viajeros 420 $, 4 viajeros 510 $, 5 viajeros 600 $ y 6 viajeros 690 $ en total. La reserva online cubre 1 to 6 huéspedes; para 7 o más, elija 7+ o escríbanos por WhatsApp."
+      "answer": "Las tarifas son para vehículo privado y guía: 1 viajero 240 $, 2 viajeros 330 $, 3 viajeros 420 $, 4 viajeros 510 $, 5 viajeros 600 $ y 6 viajeros 690 $ en total. La reserva online cubre 1 a 6 huéspedes; para 7 o más, elija 7+ o escríbanos por WhatsApp."
+    }
+  ],
+  "destinations": [
+    "Ella",
+    "Nine Arch Bridge",
+    "Udawalawe",
+    "Provincia de Uva"
+  ],
+  "route": [
+    {},
+    {
+      "name": "Little Adam’s Peak"
+    },
+    {
+      "name": "Cascadas de Ravana en Ella"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Nine Arch Bridge en Ella en un tour privado de un día",
+    "title": "Excursión de un día a Ella"
+  },
+  "gallery": [
+    {
+      "alt": "Familia visitando el Nine Arch Bridge en Ella"
+    },
+    {
+      "alt": "Nine Arch Bridge sobre las plantaciones de té",
+      "title": "Tierras altas de Ella"
+    },
+    {
+      "alt": "Cascadas de Ravana cerca de Ella",
+      "title": "Cascadas de Ravana en Ella"
+    },
+    {
+      "alt": "Plantaciones de té cerca de Ella",
+      "title": "Región del té"
+    },
+    {
+      "alt": "Viajeros en el mirador de las cascadas de Ravana en la excursión a Ella",
+      "title": "Cascadas de Ravana con viajeros"
+    },
+    {
+      "alt": "Tirolina Flying Ravana sobre las colinas de Ella",
+      "title": "Tirolina Flying Ravana"
+    }
+  ],
+  "location": {
+    "region": "Provincia de Uva"
+  },
+  "images": [
+    {
+      "alt": "Excursión a Ella, Nine Arch Bridge",
+      "title": "Excursión de un día a Ella"
+    }
+  ],
+  "includes": [
+    "Vehículo privado con aire acondicionado",
+    "Conductor profesional de habla inglesa",
+    "Recogida y traslado de regreso",
+    "Combustible y aparcamiento",
+    "Servicio las 24 horas",
+    "Agua embotellada gratuita"
+  ],
+  "excludes": [
+    "Entradas",
+    "Almuerzo"
+  ],
+  "faq": [
+    {
+      "question": "¿Es un tour privado?",
+      "answer": "Sí. La excursión a Ella es privada para su grupo, con vehículo propio y conductor guía."
+    },
+    {
+      "question": "¿Está incluida la entrada al Elephant Transit Home?",
+      "answer": "No. Las entradas al ETH se pagan allí y no están incluidas en el precio del tour."
     }
   ]
 }

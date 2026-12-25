@@ -54,7 +54,7 @@
       <button
         type="button"
         class="hero__arrow hero__arrow--prev"
-        aria-label="Previous image"
+        [attr.aria-label]="'ui.previousImage' | transloco"
         (click)="prev()"
       >
         <span aria-hidden="true">‹</span>
@@ -62,13 +62,13 @@
       <button
         type="button"
         class="hero__arrow hero__arrow--next"
-        aria-label="Next image"
+        [attr.aria-label]="'ui.nextImage' | transloco"
         (click)="next()"
       >
         <span aria-hidden="true">›</span>
       </button>
 
-      <div class="hero__dots" role="tablist" aria-label="Hero images">
+      <div class="hero__dots" role="tablist" [attr.aria-label]="'ui.heroImages' | transloco">
         @for (slide of slides(); track slide.src; let i = $index) {
           <button
             type="button"

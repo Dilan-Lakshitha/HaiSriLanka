@@ -39,11 +39,13 @@ import {
   tourIncluded,
   tourRelatedSlugs,
 } from '../../../core/models/tour.model';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-tour-detail-page',
   standalone: true,
   imports: [
+    TranslocoPipe,
     AsyncPipe,
     UiContainerComponent,
     LightboxComponent,

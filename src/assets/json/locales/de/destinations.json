@@ -5,9 +5,33 @@
     "shortDescription": "Festungsstadt an der Südküste Sri Lankas, die zum UNESCO Weltkulturerbe gehört.",
     "description": "Spazieren Sie durch Stadtmauern aus der niederländischen Zeit, Boutique Straßen und das Licht des Ozeans in einer der stimmungsvollsten Küstenstädte Asiens. Galle verbindet historische Spaziergänge mit Strandabenden und Mangroven Bootssafaris in der Nähe und eignet sich ideal als Tagesausflug von Colombo aus oder als sanfte Landung auf mehrtägigen Routen.",
     "seo": {
-      "metaTitle": "Galle Reiseführer | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Galle Reiseführer | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Planen Sie Ihren Besuch in Galle mit Festungswanderungen, Stränden, Mangrovensafaris und kuratierten Touren an der Südküste von Hai Sri Lanka."
-    }
+    },
+    "region": "Südprovinz",
+    "highlights": [
+      "Wälle des Galle Fort und Blick auf den Leuchtturm",
+      "Boutiquestraßen und holländische Kolonialgassen",
+      "Strände und Mangroven Bootssafaris in der Nähe",
+      "Leichte Tagestour oder Küstenstopp auf einer Rundreise"
+    ],
+    "images": [
+      {
+        "alt": "Uhrturm des Galle Fort und die Südküste"
+      },
+      {
+        "alt": "Landschaft an der Südküste bei Galle",
+        "title": "Südküste"
+      },
+      {
+        "alt": "Gäste auf einer Mangroven Bootssafari nahe der Südküste",
+        "title": "Mangrovenboot"
+      },
+      {
+        "alt": "Gäste unterwegs mit einem einheimischen Guide",
+        "title": "Momente vor Ort"
+      }
+    ]
   },
   {
     "slug": "sigiriya",
@@ -15,9 +39,33 @@
     "shortDescription": "Die Löwenfelsenfestung und das Symbol des Kulturdreiecks.",
     "description": "Erklimmen Sie die alte Felsenfestung und genießen Sie Fresken, Spiegelwandgeschichten und Dschungelblicke über das Kulturdreieck. Kombinieren Sie Sigiriya einen ganzen Tag lang mit den Höhlentempeln von Dambulla oder verweilen Sie auf einer mehrtägigen Route mit Sonnenuntergängen in Pidurangala und Aufenthalten auf dem Land.",
     "seo": {
-      "metaTitle": "Sigiriya Reiseführer | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Sigiriya Reiseführer | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Entdecken Sie Sigiriya mit Reisen zum Löwenfelsen, den Gärten, Dambulla und dem Kulturdreieck von Hai Sri Lanka Tours."
-    }
+    },
+    "region": "Zentralprovinz",
+    "highlights": [
+      "Aufstieg zur Felsenfestung Sigiriya",
+      "Wassergärten und Freskengalerien",
+      "Dambulla Höhlentempel in der Nähe",
+      "Kulturdreieck in Ruhe mit privaten Guides"
+    ],
+    "images": [
+      {
+        "alt": "Felsenfestung Sigiriya über dem Dschungel"
+      },
+      {
+        "alt": "Gäste nahe dem Sigiriya Felsen",
+        "title": "Erlebnis Sigiriya"
+      },
+      {
+        "alt": "Reisende am Dambulla Höhlentempel",
+        "title": "Höhlen von Dambulla"
+      },
+      {
+        "alt": "Goldener Tempel in Dambulla",
+        "title": "Goldener Tempel"
+      }
+    ]
   },
   {
     "slug": "kandy",
@@ -25,9 +73,34 @@
     "shortDescription": "Heilige Stadt am See und Tor zum Hochland.",
     "description": "Der Zahntempel, ruhige Seerundfahrten und die kühle Bergluft machen Kandy zum kulturellen Herzen der Insel. Von hier aus münden Hochlandzüge und Teelandstraßen in Richtung Ella, was Kandy zu einem natürlichen Mittelpunkt auf klassischen Ceylon Reiserouten macht.",
     "seo": {
-      "metaTitle": "Kandy Reiseführer | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Kandy Reiseführer | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Erkunden Sie den Zahntempel von Kandy und das Hochlandtor mit privaten Touren durch Hai Sri Lanka."
-    }
+    },
+    "region": "Zentralprovinz",
+    "highlights": [
+      "Tempel der heiligen Zahnreliquie",
+      "Stadtspaziergänge am See",
+      "Tor zum Teeland und nach Ella",
+      "Kulturshows und Marktvormittage"
+    ],
+    "images": [
+      {
+        "alt": "Tempel der heiligen Zahnreliquie in Kandy",
+        "title": "Tempel in Kandy"
+      },
+      {
+        "alt": "Zeremonielle Elefanten nahe dem Zahntempel",
+        "title": "Kultur in Kandy"
+      },
+      {
+        "alt": "Gäste erkunden Kandy mit einem Guide",
+        "title": "Stadterkundung"
+      },
+      {
+        "alt": "Teeland hinter Kandy",
+        "title": "Straßen im Hochland"
+      }
+    ]
   },
   {
     "slug": "yala",
@@ -35,9 +108,34 @@
     "shortDescription": "Ikonisches Safariland im Südosten Sri Lankas.",
     "description": "Pirschfahrten im Morgengrauen durch Buschwälder und Lagunen, Leoparden, Elefanten und Küstenlichter. Yala belohnt frühe Starts und das Tempo im privaten Jeep, um dann auf längeren Inselrouten zu südlichen Strandnächten überzugehen.",
     "seo": {
-      "metaTitle": "Yala Nationalpark | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Yala Nationalpark | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Planen Sie Yala Safari Erlebnisse mit privaten Jeeps, Wildtieren und Südostküstenrouten von Hai Sri Lanka Tours."
-    }
+    },
+    "region": "Südprovinz",
+    "highlights": [
+      "Private Jeepsafaris im ersten Licht",
+      "Lebensraum von Leoparden und Elefanten",
+      "Lagunen und Buschlandschaften an der Küste",
+      "Passt gut zu Aufenthalten an der Südküste"
+    ],
+    "images": [
+      {
+        "alt": "Safarilandschaft im Yala Nationalpark",
+        "title": "Landschaft in Yala"
+      },
+      {
+        "alt": "Elefantenherde vom Safarijeep aus",
+        "title": "Safari Elefanten"
+      },
+      {
+        "alt": "Leopard ruht auf einem sandigen Weg",
+        "title": "Leopard in Yala"
+      },
+      {
+        "alt": "Elefanten beim Baden in einem Fluss",
+        "title": "Elefanten am Fluss"
+      }
+    ]
   },
   {
     "slug": "ella",
@@ -45,9 +143,33 @@
     "shortDescription": "Hochland Teeland, Nine Arch Bridge und kühle Morgen.",
     "description": "Ella ist das sanfte Herz der nebligen Teehänge des Hügellandes Sri Lankas, der berühmten Neun Bogen Brücke und kurzer Spaziergänge mit atemberaubender Aussicht. Reisen Sie mit dem malerischen Zug oder einem Privatfahrzeug an und genießen Sie Wasserfälle, Cafés und gemütliche Abende im Hochland.",
     "seo": {
-      "metaTitle": "Ella Reiseführer | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Ella Reiseführer | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Besuchen Sie Ella mit Hai Sri Lankas Neun Bogen Brücke, dem Teeland und privaten Hochlandtouren."
-    }
+    },
+    "region": "Provinz Uva",
+    "highlights": [
+      "Aussichtspunkte an der Nine Arch Bridge",
+      "Spaziergänge durch Teeplantagen im kühlen Klima",
+      "Malerische Zugreisen im Hochland",
+      "Little Adam’s Peak und Wasserfälle in der Nähe"
+    ],
+    "images": [
+      {
+        "alt": "Nine Arch Bridge im Teeland von Ella"
+      },
+      {
+        "alt": "Familie besucht die Nine Arch Bridge in Ella",
+        "title": "Ella mit Gästen"
+      },
+      {
+        "alt": "Teeplantagen bei Ella",
+        "title": "Teeland"
+      },
+      {
+        "alt": "Nine Arch Bridge über Teeplantagen",
+        "title": "Hochland von Ella"
+      }
+    ]
   },
   {
     "slug": "colombo",
@@ -55,9 +177,29 @@
     "shortDescription": "Torstadt der Märkte, Tempel und der Lichter des Küstenboulevards.",
     "description": "Colombo gibt den Ton an für die Ankunft in Galle. Face Brise, Tempel und Kirchen in einem Raster und modernes Essen neben Kolonialfassaden. Nutzen Sie es als sanften ersten Abend, als Tag voller Stadtkultur oder als ruhigen Abschluss vor dem Heimflug.",
     "seo": {
-      "metaTitle": "Colombo Reiseführer | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Colombo Reiseführer | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Entdecken Sie Colombo mit der Stadtkultur von Hai Sri Lanka, Küstenabenden und privaten Ankunftstouren."
-    }
+    },
+    "region": "Westprovinz",
+    "highlights": [
+      "Spaziergänge am Galle Face und Ozeanboulevard",
+      "Stadttempel, Kirchen und Märkte",
+      "Ideal für die Ankunfts oder Abreisenacht",
+      "Private Stadthighlights ohne Eile"
+    ],
+    "images": [
+      {
+        "alt": "Skyline und Küste von Colombo"
+      },
+      {
+        "alt": "Gäste erkunden die Stadt mit einem Guide",
+        "title": "Momente mit dem Stadtführer"
+      },
+      {
+        "alt": "Küstenstraßen südlich von Colombo",
+        "title": "Anfahrt entlang der Küste"
+      }
+    ]
   },
   {
     "slug": "anuradhapura",
@@ -65,9 +207,29 @@
     "shortDescription": "Alte Hauptstädte, Dagobas und heiliger Bodhi Schatten.",
     "description": "Anuradhapura lädt zu entspannteren Kulturtagen mit riesigen Dagobas, Klosterruinen und dem heiligen Sri Maha Bodhi ein. Radeln oder fahren Sie mit privaten Reiseführern zwischen den Orten und fahren Sie dann tiefer in das Kulturdreieck hinein nach Sigiriya und Polonnaruwa.",
     "seo": {
-      "metaTitle": "Anuradhapura Reiseführer | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Anuradhapura Reiseführer | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Erkunden Sie Anuradhapuras heilige Stadt mit privaten Touren im Kulturdreieck von Hai Sri Lanka."
-    }
+    },
+    "region": "Nordzentralprovinz",
+    "highlights": [
+      "Spaziergänge durch die heilige Stadt (UNESCO)",
+      "Ikonische Dagobas und Klosterruinen",
+      "Heiliger Pilgerbaum Sri Maha Bodhi",
+      "Ruhiges Tempo im Kulturdreieck"
+    ],
+    "images": [
+      {
+        "alt": "Antike Stupas in Anuradhapura"
+      },
+      {
+        "alt": "Kulturerbe des Kulturdreiecks in Polonnaruwa ganz in der Nähe",
+        "title": "Kulturdreieck"
+      },
+      {
+        "alt": "Dorfleben auf dem Land nahe historischer Orte",
+        "title": "Unterwegs auf dem Land"
+      }
+    ]
   },
   {
     "slug": "polonnaruwa",
@@ -75,9 +237,29 @@
     "shortDescription": "Mittelalterliche Ruinen, Felsentempel und stille Panzer.",
     "description": "Polonnaruwas mittelalterliche Hauptstadt lockt mit Radtouren und privaten Führungen zwischen Steinpalästen, Buddha Statuen und den Ufern von Stauseen. Kombinieren Sie es mit Sigiriya oder Anuradhapura für eine Kulturdreieck Sequenz, die nie überstürzt wirkt.",
     "seo": {
-      "metaTitle": "Polonnaruwa Reiseführer | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Polonnaruwa Reiseführer | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Besuchen Sie Polonnaruwa mit den mittelalterlichen Ruinen von Hai Sri Lanka und privaten Touren im Kulturdreieck."
-    }
+    },
+    "region": "Nordzentralprovinz",
+    "highlights": [
+      "Mittelalterliche Ruinenstadt (UNESCO)",
+      "Felsentempel Gal Vihara",
+      "Ruhige Stauseen und Landschaft",
+      "Ideal kombinierbar mit dem Kulturdreieck"
+    ],
+    "images": [
+      {
+        "alt": "Antike Ruinen von Polonnaruwa"
+      },
+      {
+        "alt": "Historische Landschaften des Kulturdreiecks",
+        "title": "Kulturdreieck"
+      },
+      {
+        "alt": "Sigiriya in Reichweite der Routen nach Polonnaruwa",
+        "title": "Sigiriya in der Nähe"
+      }
+    ]
   },
   {
     "slug": "arugam-bay",
@@ -85,9 +267,29 @@
     "shortDescription": "Surferstadt an der Ostküste mit Sonnenuntergängen in der Lagune.",
     "description": "Arugam Bay bietet einfachere Energie Surfpausen an der Ostküste, Lagunenleben und lange goldene Abende. Am besten in der Saison, eignet es sich hervorragend als Abschluss oder als freistehender Aufenthalt, wenn Sie weit über den Süden hinaus aufs Meer hinaus wollen.",
     "seo": {
-      "metaTitle": "Reiseführer für Arugam Bay | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Reiseführer für Arugam Bay | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Planen Sie Arugam Bay mit Surfen an der Ostküste von Hai Sri Lanka, Lagunen und längeren privaten Reiserouten."
-    }
+    },
+    "region": "Ostprovinz",
+    "highlights": [
+      "Surfstrände und Cafés an der Küste",
+      "Momente im Boot auf der Lagune",
+      "Saisonale Sonne an der Ostküste",
+      "Entspannter Kontrast zu den Kulturrouten"
+    ],
+    "images": [
+      {
+        "alt": "Strand und Surfküste von Arugam Bay"
+      },
+      {
+        "alt": "Klares Küstenwasser an der Küste Sri Lankas",
+        "title": "Küstenlicht"
+      },
+      {
+        "alt": "Küstenlandschaft der Insel",
+        "title": "Reisen entlang der Küste"
+      }
+    ]
   },
   {
     "slug": "tea-country",
@@ -95,8 +297,33 @@
     "shortDescription": "Nuwara Eliya Hügel, Nebel und Plantagenmorgen.",
     "description": "Das Teeland erstreckt sich durch Nuwara Eliya und Hügellandschaften, wo grüne Wellen auf kühle Luft treffen. Fabrikbesuche, Gartenspaziergänge und klassische Kolonialstädte verleihen den Hochlandrouten zwischen Kandy und Ella eine besondere Note.",
     "seo": {
-      "metaTitle": "Teeland Reiseführer | Reiseziele | Hallo Sri Lanka",
+      "metaTitle": "Teeland Reiseführer | Reiseziele | Hai Sri Lanka",
       "metaDescription": "Erkunden Sie Sri Lankas Teeland mit Hai Sri Lanka Nuwara Eliya, Plantagen und privaten Hochlandtouren."
-    }
+    },
+    "region": "Zentralprovinz",
+    "highlights": [
+      "Spaziergänge durch Teeplantagen und Verkostungen",
+      "Hochlandorte mit kühlem Klima",
+      "Malerische Straßen Richtung Ella",
+      "Boutique Unterkünfte in den Bergen"
+    ],
+    "images": [
+      {
+        "alt": "Teeplantagen im Hochland Sri Lankas",
+        "title": "Teeland"
+      },
+      {
+        "alt": "Hochlandlandschaft Richtung Ella",
+        "title": "Brücken im Hochland"
+      },
+      {
+        "alt": "Aktiv unterwegs durch Sri Lankas Grün",
+        "title": "Abenteuer im Hochland"
+      },
+      {
+        "alt": "Familie genießt einen Halt im Hochland",
+        "title": "Hochland für Familien"
+      }
+    ]
   }
 ]

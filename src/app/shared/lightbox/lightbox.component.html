@@ -10,20 +10,20 @@
       type="button"
       class="lightbox__close"
       (click)="$event.stopPropagation(); close()"
-      aria-label="Close gallery"
+      [attr.aria-label]="'ui.closeGallery' | transloco"
     >
-      Close
+      {{ 'ui.close' | transloco }}
     </button>
 
     <p class="lightbox__count" (click)="$event.stopPropagation()">
-      {{ images().length }} photos · {{ index() + 1 }} / {{ images().length }}
+      {{ images().length }} {{ 'ui.photos' | transloco }} · {{ index() + 1 }} / {{ images().length }}
     </p>
 
     <button
       type="button"
       class="lightbox__nav lightbox__nav--prev"
       (click)="$event.stopPropagation(); prev()"
-      aria-label="Previous photo"
+      [attr.aria-label]="'ui.previousPhoto' | transloco"
     >
       ‹
     </button>
@@ -42,7 +42,7 @@
       type="button"
       class="lightbox__nav lightbox__nav--next"
       (click)="$event.stopPropagation(); next()"
-      aria-label="Next photo"
+      [attr.aria-label]="'ui.nextPhoto' | transloco"
     >
       ›
     </button>
@@ -50,7 +50,7 @@
     <ul
       class="lightbox__thumbs"
       role="list"
-      aria-label="All gallery photos"
+      [attr.aria-label]="'ui.allPhotos' | transloco"
       (click)="$event.stopPropagation()"
     >
       @for (thumb of images(); track thumb.src; let i = $index) {

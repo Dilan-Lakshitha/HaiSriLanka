@@ -2,11 +2,12 @@ import { ChangeDetectionStrategy, Component, input, signal } from '@angular/core
 import { NgOptimizedImage } from '@angular/common';
 import type { ItineraryDay } from '../../../../../core/models/tour.model';
 import { RevealDirective } from '../../../../../core/directives/reveal.directive';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-tour-itinerary',
   standalone: true,
-  imports: [NgOptimizedImage, RevealDirective],
+  imports: [TranslocoPipe, NgOptimizedImage, RevealDirective],
   templateUrl: './tour-itinerary.component.html',
   styleUrl: './tour-itinerary.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

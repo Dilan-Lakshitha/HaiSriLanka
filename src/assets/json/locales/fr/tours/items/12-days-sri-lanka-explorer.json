@@ -9,20 +9,20 @@
   "travelStyle": "Faune",
   "highlights": [
     {
-      "title": "Wilpattu and dry zone safaris",
-      "description": "Wild lakes at Wilpattu, then Minneriya or Kaudulla for elephants in the Cultural Triangle."
+      "title": "Safaris à Wilpattu et dans la zone sèche",
+      "description": "Les lacs sauvages de Wilpattu, puis Minneriya ou Kaudulla pour les éléphants du Triangle culturel."
     },
     {
-      "title": "Sigiriya, Pidurangala and Trincomalee",
-      "description": "Rock fortresses then the east coast for dolphins, whales, and marine days."
+      "title": "Sigiriya, Pidurangala et Trincomalee",
+      "description": "Forteresses rocheuses puis la côte est pour les dauphins, les baleines et les journées en mer."
     },
     {
-      "title": "Kandy culture and highland tea",
-      "description": "The Temple of the Tooth, lake city, and a slow climb into Nuwara Eliya and Ella."
+      "title": "Culture de Kandy et thé des hautes terres",
+      "description": "Le temple de la Dent, la ville du lac et une montée tranquille vers Nuwara Eliya et Ella."
     },
     {
-      "title": "Ella, Galle Fort and Bentota",
-      "description": "Hill viewpoints, then the south coast, fort walls, turtles, and a beach close before Colombo."
+      "title": "Ella, fort de Galle et Bentota",
+      "description": "Points de vue dans les collines, puis la côte sud, les remparts, les tortues et une fin à la plage avant Colombo."
     }
   ],
   "included": [
@@ -45,52 +45,232 @@
   },
   "itinerary": [
     {
-      "title": "Aéroport / Hôtel to Wilpattu",
-      "description": "Voyagez vers le nord jusqu'à Wilpattu pour un safari dans l'un des parcs nationaux les plus anciens et les plus sauvages du Sri Lanka, puis passez la nuit près de Wilpattu ou d'Anuradhapura."
+      "title": "Aéroport / Hôtel → Wilpattu",
+      "description": "Voyagez vers le nord jusqu'à Wilpattu pour un safari dans l'un des parcs nationaux les plus anciens et les plus sauvages du Sri Lanka, puis passez la nuit près de Wilpattu ou d'Anuradhapura.",
+      "highlights": [
+        "Safari au parc national de Wilpattu"
+      ],
+      "location": {
+        "region": "Province du Nord Ouest"
+      },
+      "images": [
+        {
+          "alt": "Safari animalier au Sri Lanka"
+        }
+      ],
+      "accommodation": "Hôtel à Wilpattu / Anuradhapura",
+      "locations": [
+        "Aéroport / hôtel",
+        "Wilpattu"
+      ]
     },
     {
-      "title": "Wilpattu to Sigiriya",
-      "description": "Continuez vers Sigiriya pour escalader le Rocher du Lion, profitez d'une visite du village et détendez vous avec un massage ayurvédique."
+      "title": "De Wilpattu à Sigiriya",
+      "description": "Continuez vers Sigiriya pour escalader le Rocher du Lion, profitez d'une visite du village et détendez vous avec un massage ayurvédique.",
+      "highlights": [
+        "Visite de la forteresse rocheuse de Sigiriya",
+        "Visite du village",
+        "Massage ayurvédique"
+      ],
+      "location": {
+        "region": "Province du Centre"
+      },
+      "images": [
+        {
+          "alt": "Voyageurs près du rocher de Sigiriya"
+        }
+      ],
+      "accommodation": "Hôtel à Sigiriya"
     },
     {
       "title": "Sigirîya",
-      "description": "Grimpez Pidurangala pour admirer le lever du soleil ou une vue panoramique, puis un safari à dos d'éléphant à Minneriya, Kaudulla ou Hurulu Eco Park."
+      "description": "Grimpez Pidurangala pour admirer le lever du soleil ou une vue panoramique, puis un safari à dos d'éléphant à Minneriya, Kaudulla ou Hurulu Eco Park.",
+      "highlights": [
+        "Visite du rocher de Pidurangala",
+        "Safari à Minneriya / Kaudulla / parc écologique"
+      ],
+      "location": {
+        "region": "Province du Centre"
+      },
+      "images": [
+        {
+          "alt": "Éléphants dans un parc écologique du Triangle culturel"
+        }
+      ],
+      "accommodation": "Hôtel à Sigiriya"
     },
     {
-      "title": "Sigiriya to Trincomalee",
-      "description": "Traversez la côte est pour découvrir le temple hindou de Koneswaram et les points de vue de Lover's Leap au dessus de l'océan Indien."
+      "title": "De Sigiriya à Trincomalee",
+      "description": "Traversez la côte est pour découvrir le temple hindou de Koneswaram et les points de vue de Lover's Leap au dessus de l'océan Indien.",
+      "highlights": [
+        "Temple hindou de Koneswaram",
+        "Lover’s Leap"
+      ],
+      "location": {
+        "region": "Province de l’Est"
+      },
+      "images": [
+        {
+          "alt": "Côte est près de Trincomalee"
+        }
+      ],
+      "accommodation": "Hôtel à Trincomalee"
     },
     {
       "title": "Trincomalee",
-      "description": "Une journée complète sur la côte est pour l'observation des dauphins et des baleines, la plongée sous marine et le snorkeling dans des eaux claires."
+      "description": "Une journée complète sur la côte est pour l'observation des dauphins et des baleines, la plongée sous marine et le snorkeling dans des eaux claires.",
+      "highlights": [
+        "Observation des dauphins et des baleines",
+        "Plongée sous marine",
+        "Snorkeling"
+      ],
+      "location": {
+        "region": "Province de l’Est"
+      },
+      "images": [
+        {
+          "alt": "Eaux côtières de Trincomalee pour l’observation des baleines et la plongée",
+          "title": "Activités sur la côte est"
+        }
+      ],
+      "accommodation": "Hôtel à Trincomalee"
     },
     {
-      "title": "Trincomalee to Kandy",
-      "description": "Retournez vers l'intérieur des terres via le temple de la grotte de Dambulla et le jardin d'épices de Matale, puis un musée de pierres précieuses, Upper Lake Drive et une danse culturelle de Kandyan."
+      "title": "De Trincomalee à Kandy",
+      "description": "Retournez vers l'intérieur des terres via le temple de la grotte de Dambulla et le jardin d'épices de Matale, puis un musée de pierres précieuses, Upper Lake Drive et une danse culturelle de Kandyan.",
+      "highlights": [
+        "Visite du temple rupestre de Dambulla",
+        "Visite du jardin d’épices de Matale",
+        "Musée des pierres précieuses",
+        "Route du lac supérieur",
+        "Danse culturelle kandyenne"
+      ],
+      "location": {
+        "region": "Province du Centre"
+      },
+      "images": [
+        {
+          "alt": "Voyageurs au temple rupestre de Dambulla"
+        }
+      ],
+      "accommodation": "Hôtel à Kandy"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Matinée au Temple de la Relique de la Dent, puis montée dans les collines de thé avec la tour Ambuluwawa, visite d'une plantation et d'une usine et visite de la ville de Nuwara Eliya."
+      "title": "De Kandy à Nuwara Eliya",
+      "description": "Matinée au Temple de la Relique de la Dent, puis montée dans les collines de thé avec la tour Ambuluwawa, visite d'une plantation et d'une usine et visite de la ville de Nuwara Eliya.",
+      "highlights": [
+        "Visite du temple de la Relique de la Dent",
+        "Ambuluwawa Tower",
+        "Visite d’une plantation et d’une fabrique de thé",
+        "Visite de la ville"
+      ],
+      "location": {
+        "region": "Province du Centre"
+      },
+      "images": [
+        {
+          "alt": "Plantations de thé près de Nuwara Eliya",
+          "title": "Pays du thé"
+        }
+      ],
+      "accommodation": "Hôtel à Nuwara Eliya"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Randonnée matinale dans le parc national de Horton Plains, puis continuation vers Ella en train panoramique à travers les collines."
+      "title": "De Nuwara Eliya à Ella",
+      "description": "Randonnée matinale dans le parc national de Horton Plains, puis continuation vers Ella en train panoramique à travers les collines.",
+      "highlights": [
+        "Randonnée au parc national de Horton Plains",
+        "Trajet en train"
+      ],
+      "location": {
+        "region": "Province d’Uva"
+      },
+      "images": [
+        {
+          "alt": "Famille profitant des hautes terres d’Ella"
+        }
+      ],
+      "accommodation": "Hôtel à Ella"
     },
     {
       "title": "Ella",
-      "description": "Une journée détendue à Ella : visite de la ville le matin, puis temps libre pour vous détendre dans les collines."
+      "description": "Une journée détendue à Ella : visite de la ville le matin, puis temps libre pour vous détendre dans les collines.",
+      "highlights": [
+        "Visite d’Ella",
+        "Détente le reste de la journée"
+      ],
+      "location": {
+        "region": "Province d’Uva"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge à Ella",
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "Hôtel à Ella"
     },
     {
-      "title": "Ella to Galle",
-      "description": "Descendez vers la côte sud avec un arrêt aux chutes Ravana, puis explorez le fort historique de Galle."
+      "title": "D’Ella à Galle",
+      "description": "Descendez vers la côte sud avec un arrêt aux chutes Ravana, puis explorez le fort historique de Galle.",
+      "highlights": [
+        "Cascade de Ravana",
+        "Visite du fort de Galle"
+      ],
+      "location": {
+        "region": "Province du Sud"
+      },
+      "images": [
+        {
+          "alt": "Chutes de Ravana sur la route de la côte sud",
+          "title": "Chutes de Ravana"
+        }
+      ],
+      "accommodation": "Hôtel à Galle",
+      "locations": [
+        "Ella",
+        "Chutes de Ravana",
+        "Galle"
+      ]
     },
     {
       "title": "Galle Kalutara",
-      "description": "Visitez une écloserie de tortues et profitez d'une promenade en bateau Bentota avant de passer la nuit à Kalutara."
+      "description": "Visitez une écloserie de tortues et profitez d'une promenade en bateau Bentota avant de passer la nuit à Kalutara.",
+      "highlights": [
+        "Visite d’une écloserie de tortues",
+        "Promenade en bateau à Bentota"
+      ],
+      "location": {
+        "region": "Province de l’Ouest"
+      },
+      "images": [
+        {
+          "alt": "Balade en bateau sur la côte sud ouest",
+          "title": "Balade en bateau à Bentota"
+        }
+      ],
+      "accommodation": "Hôtel à Kalutara"
     },
     {
-      "title": "Kalutara to Aéroport",
-      "description": "Une visite de la ville de Colombo programmée selon votre emploi du temps, puis un retour privé à l'aéroport."
+      "title": "De Kalutara à Aéroport",
+      "description": "Une visite de la ville de Colombo programmée selon votre emploi du temps, puis un retour privé à l'aéroport.",
+      "highlights": [
+        "Visite de Colombo",
+        "Dépose à l’aéroport"
+      ],
+      "location": {
+        "region": "Province de l’Ouest"
+      },
+      "images": [
+        {
+          "alt": "Colombo avant le départ à l’aéroport"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Aéroport"
+      ]
     }
   ],
   "faqs": [
@@ -101,6 +281,91 @@
     {
       "question": "L’observation des baleines est elle saisonnière ?",
       "answer": "L'observation des baleines et des dauphins à Trincomalee est généralement meilleure de mai à octobre. En dehors de la haute saison, nous suggérons la plongée en apnée, la plongée ou d'autres alternatives côtières."
+    }
+  ],
+  "route": [
+    {
+      "name": "Aéroport"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Safari animalier lors d’un circuit privé de douze jours au Sri Lanka",
+    "title": "12 jours explorateur du Sri Lanka"
+  },
+  "gallery": [
+    {
+      "alt": "Éléphants en safari dans un parc national du Sri Lanka",
+      "title": "Wilpattu et faune"
+    },
+    {
+      "alt": "Voyageurs près du rocher de Sigiriya"
+    },
+    {
+      "alt": "Éléphants dans un parc écologique du Triangle culturel",
+      "title": "Rassemblement d’éléphants"
+    },
+    {
+      "alt": "Voyageurs au temple rupestre de Dambulla"
+    },
+    {
+      "alt": "Famille au Nine Arch Bridge à Ella"
+    },
+    {
+      "alt": "Safari en bateau sur la côte sud ouest",
+      "title": "Balade en bateau à Bentota"
+    },
+    {
+      "alt": "Visite d’un village au Sri Lanka",
+      "title": "Visite du village"
+    },
+    {
+      "alt": "Voyageurs en exploration avec un guide local",
+      "title": "Moments locaux"
+    },
+    {
+      "alt": "Écloserie de tortues sur la côte sud ouest",
+      "title": "Écloserie de tortues"
+    }
+  ],
+  "location": {
+    "region": "Toute l’île"
+  },
+  "images": [
+    {
+      "alt": "12 jours explorateur du Sri Lanka",
+      "title": "12 jours explorateur du Sri Lanka"
+    }
+  ],
+  "includes": [
+    "Véhicule privé climatisé",
+    "Chauffeur professionnel anglophone",
+    "Hébergement et repas du chauffeur",
+    "Prise en charge et dépose",
+    "Carburant et frais de stationnement",
+    "Service 24 h/24",
+    "Eau en bouteille offerte",
+    "Hôtel 4 étoiles en demi pension"
+  ],
+  "excludes": [
+    "Droits d’entrée",
+    "Déjeuner"
+  ],
+  "faq": [
+    {
+      "question": "L’itinéraire peut il être personnalisé ?",
+      "answer": "Oui. Nous adaptons le rythme, les hôtels et les expériences à vos envies, y compris les parcs de safari et les activités en mer."
+    },
+    {
+      "question": "L’observation des baleines est elle saisonnière ?",
+      "answer": "L’observation des baleines et des dauphins à Trincomalee est généralement idéale de mai à octobre. Hors saison, nous proposons le snorkeling, la plongée ou d’autres activités côtières."
     }
   ]
 }

@@ -48,7 +48,31 @@
   "itinerary": [
     {
       "title": "Ellas högländer och Elephant Transit Home",
-      "description": "Morgonhämtning och resa mot Ella. Nine Arch Bridge, vandring Little Adam's Peak, Ravana Ella fallen och Elephant Transit Home nära Udawalawe (entré ingår inte). Åter till hotellet på kvällen."
+      "description": "Morgonhämtning och resa mot Ella. Nine Arch Bridge, vandring Little Adam's Peak, Ravana Ella fallen och Elephant Transit Home nära Udawalawe (entré ingår inte). Åter till hotellet på kvällen.",
+      "highlights": [
+        "Nine Arch Bridge, promenad på viadukten och fotostopp",
+        "Little Adam’s Peak, lätt vandring och utsikt från toppen",
+        "Ravanafallen, paus vid vattenfallet längs vägen",
+        "Elephant Transit Home, besök vid utfodringen av elefantungar nära Udawalawe (biljetter tillkommer)"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge över teodlingarna i Ella"
+        }
+      ],
+      "locations": [
+        "Nine Arch Bridge",
+        "Little Adam’s Peak",
+        "Ravanafallen i Ella",
+        "Elephant Transit Home"
+      ],
+      "optionalActivities": [
+        "Valfritt: Flying Ravana linbana (aktivitetsavgift ingår inte)",
+        "Valfritt: mer tid vid utsiktsplatser över teodlingarna eller en kafépaus i Ella"
+      ]
     }
   ],
   "faqs": [
@@ -66,7 +90,83 @@
     },
     {
       "question": "Hur räknas priserna?",
-      "answer": "Priserna gäller privat fordon och guide: 1 resenär 240 $, 2 resenärer 330 $, 3 resenärer 420 $, 4 resenärer 510 $, 5 resenärer 600 $ och 6 resenärer 690 $ totalt. Onlinebokning gäller 1 to 6 gäster; för 7 eller fler väljer ni 7+ eller WhatsApp:ar oss."
+      "answer": "Priserna gäller privat fordon och guide: 1 resenär 240 $, 2 resenärer 330 $, 3 resenärer 420 $, 4 resenärer 510 $, 5 resenärer 600 $ och 6 resenärer 690 $ totalt. Onlinebokning gäller 1 till 6 gäster; för 7 eller fler väljer ni 7+ eller WhatsApp:ar oss."
+    }
+  ],
+  "destinations": [
+    "Ella",
+    "Nine Arch Bridge",
+    "Udawalawe",
+    "Uvaprovinsen"
+  ],
+  "route": [
+    {},
+    {
+      "name": "Little Adam’s Peak"
+    },
+    {
+      "name": "Ravanafallen i Ella"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Nine Arch Bridge i Ella på en privat dagstur",
+    "title": "Dagstur till Ella"
+  },
+  "gallery": [
+    {
+      "alt": "Familj som besöker Nine Arch Bridge i Ella"
+    },
+    {
+      "alt": "Nine Arch Bridge över teplantagerna",
+      "title": "Höglandet kring Ella"
+    },
+    {
+      "alt": "Ravanafallen nära Ella",
+      "title": "Ravanafallen i Ella"
+    },
+    {
+      "alt": "Teplantager nära Ella",
+      "title": "Teodlingarna"
+    },
+    {
+      "alt": "Gäster vid utsiktsplatsen vid Ravanafallen på dagsturen till Ella",
+      "title": "Ravanafallen med gäster"
+    },
+    {
+      "alt": "Flying Ravana linbana över bergen kring Ella",
+      "title": "Flying Ravana linbana"
+    }
+  ],
+  "location": {
+    "region": "Uvaprovinsen"
+  },
+  "images": [
+    {
+      "alt": "Dagstur till Ella, Nine Arch Bridge",
+      "title": "Dagstur till Ella"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Är det här en privat tur?",
+      "answer": "Ja. Dagsturen till Ella är privat för ditt sällskap, med eget fordon och förare som guidar."
+    },
+    {
+      "question": "Ingår inträdet till Elephant Transit Home?",
+      "answer": "Nej. Biljetter till ETH betalas på plats och ingår inte i turpriset."
     }
   ]
 }

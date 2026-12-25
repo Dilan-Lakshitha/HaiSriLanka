@@ -21,7 +21,7 @@
       "description": "En lugn tur genom mangrovekanaler, med chans till vattenfåglar och annan flodfauna."
     },
     {
-      "title": "Tsunami Memorial",
+      "title": "Tsunamiminnesmärket",
       "description": "Stopp vid memorialet för att lära er om tsunamin 2004 och dess påverkan på Sri Lanka."
     },
     {
@@ -48,13 +48,112 @@
   "itinerary": [
     {
       "title": "Sydkusten: sköldpaddor, Bentota, memorial och Galle Fort",
-      "description": "Morgonhämtning och resa söderut. Sköldpaddsstation, båt på Bentota, Tsunami Memorial och UNESCO Galle Dutch Fort före återresa på kvällen."
+      "description": "Morgonhämtning och resa söderut. Sköldpaddsstation, båt på Bentota, Tsunami Memorial och UNESCO Galle Dutch Fort före återresa på kvällen.",
+      "highlights": [
+        "Sköldpaddskläckeri, besök om bevarande och sköldpaddsarter",
+        "Båttur på Bentotafloden, mangrove och djurliv",
+        "Tsunamiminnesmärket, historien om tsunamin 2004",
+        "Holländska fortet i Galle, UNESCO vallar och havsutsikt"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Klocktornet och vallarna i Galle Fort",
+          "title": "Klocktornet i Galle Fort"
+        }
+      ],
+      "locations": [
+        "Sköldpaddskläckeri",
+        "Bentotafloden",
+        "Tsunamiminnesmärket",
+        "Galle Dutch Fort"
+      ],
+      "optionalActivities": [
+        "Valfritt: kafépaus i Galle Fort eller mer tid på vallarna"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Är detta en privat rundtur?",
       "answer": "Ja. Alla Hai Sri Lanka dagsturer är privata för din grupp."
+    }
+  ],
+  "destinations": [
+    "Galle",
+    "Galle Fort",
+    "Bentota",
+    "Södra provinsen"
+  ],
+  "route": [
+    {
+      "name": "Sköldpaddskläckeri"
+    },
+    {
+      "name": "Bentotafloden"
+    },
+    {
+      "name": "Tsunamiminnesmärket"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Klocktornet och vallarna i Galle Fort på en privat dagstur",
+    "title": "Dagstur till Galle"
+  },
+  "gallery": [
+    {
+      "alt": "Historiskt klocktorn i sten i Galle Fort med besökare på vallarna",
+      "title": "Klocktornet i Galle Fort"
+    },
+    {
+      "alt": "Gäster vid fyren i Galle på det holländska fortets vallar i solnedgången",
+      "title": "Fyren i Galle"
+    },
+    {
+      "alt": "Interiören i Holländska reformerta kyrkan i Galle Fort",
+      "title": "Holländska reformerta kyrkan"
+    },
+    {
+      "alt": "Historiska holländska gravstenar i Groote Kerk i Galle Fort",
+      "title": "Gravstenar vid Holländska kyrkan"
+    },
+    {
+      "alt": "Havssköldpaddor på ett kläckeri på sydkusten",
+      "title": "Sköldpaddskläckeri"
+    },
+    {
+      "alt": "Båttur genom sydkustens mangrove",
+      "title": "Båttur på Bentotafloden"
+    }
+  ],
+  "location": {
+    "region": "Södra provinsen"
+  },
+  "images": [
+    {
+      "alt": "Klocktornet och vallarna i Galle Fort",
+      "title": "Dagstur till Galle"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Är det här en privat tur?",
+      "answer": "Ja. Alla dagsturer med Hai Sri Lanka är privata för ditt sällskap."
     }
   ]
 }

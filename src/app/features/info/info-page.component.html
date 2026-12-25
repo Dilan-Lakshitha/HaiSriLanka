@@ -3,7 +3,7 @@
     <div class="info-page__hero-media" aria-hidden="true">
       <img
         [ngSrc]="hero().src"
-        [alt]="hero().alt"
+        [alt]="hero().alt | transloco"
         [width]="hero().width || 1600"
         [height]="hero().height || 900"
         priority

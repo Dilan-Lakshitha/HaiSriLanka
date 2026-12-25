@@ -24,7 +24,7 @@
                 variant="primary"
                 [routerLink]="['/', vm.lang, 'sri-lanka-tours']"
               >
-                View tours
+                {{ 'ui.viewTours' | transloco }}
               </a>
               <a
                 appUiButton
@@ -32,7 +32,7 @@
                 class="dest-detail__ghost"
                 [routerLink]="['/', vm.lang, 'contact']"
               >
-                Plan this stop
+                {{ 'ui.planThisStop' | transloco }}
               </a>
             </div>
           </div>
@@ -42,7 +42,7 @@
       <div class="dest-detail__body">
         <app-ui-container>
           <div class="dest-detail__story" appReveal>
-            <p class="dest-detail__label">About {{ destination.title }}</p>
+            <p class="dest-detail__label">{{ 'ui.aboutPlace' | transloco: { name: destination.title } }}</p>
             <p class="dest-detail__description">{{ destination.description }}</p>
 
             @if (destination.highlights?.length) {
@@ -63,15 +63,14 @@
 
           <div class="dest-detail__panel" appReveal>
             <div>
-              <p class="dest-detail__label">Travel with us</p>
-              <h2>Build {{ destination.title }} into your private journey</h2>
+              <p class="dest-detail__label">{{ 'ui.travelWithUs' | transloco }}</p>
+              <h2>{{ 'ui.buildPlace' | transloco: { name: destination.title } }}</h2>
               <p>
-                Day tours and multi-day itineraries can centre here or weave
-                {{ destination.title }} into a wider island route.
+                {{ 'ui.placeCtaBody' | transloco: { name: destination.title } }}
               </p>
             </div>
             <a appUiButton variant="primary" [routerLink]="['/', vm.lang, 'contact']">
-              Contact our planners
+              {{ 'ui.contactPlanners' | transloco }}
             </a>
           </div>
         </app-ui-container>
@@ -91,10 +90,10 @@
   } @else {
     <section class="dest-detail__missing">
       <app-ui-container>
-        <h1>Destination not found</h1>
-        <p>This place isn’t in our guide yet browse all destinations instead.</p>
+        <h1>{{ 'ui.destinationNotFound' | transloco }}</h1>
+        <p>{{ 'ui.destinationNotFoundBody' | transloco }}</p>
         <a appUiButton variant="primary" [routerLink]="['/', vm.lang, 'destinations']">
-          Back to destinations
+          {{ 'ui.backToDestinations' | transloco }}
         </a>
       </app-ui-container>
     </section>

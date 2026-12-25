@@ -6,8 +6,32 @@
     "description": "Muoviti all'alba attraverso la macchia, la laguna e le praterie con una jeep privata e una guida che sa quando aspettare. Da Yala ai circuiti dei parchi più ampi, le giornate dei safari sono scandite da avvistamenti mai frenetici nel caos dei convogli, per poi passare alle notti della costa meridionale su itinerari più lunghi.",
     "seo": {
       "metaTitle": "Safari nella fauna selvatica nello Sri Lanka | Esperienze | Hai Sri Lanka",
-      "metaDescription": "Safari privati ​​nella fauna selvatica con safari Hai Sri Lanka Yala, elefanti e mattine al parco con attenzione."
-    }
+      "metaDescription": "Safari privati nella fauna selvatica con safari Hai Sri Lanka Yala, elefanti e mattine al parco con attenzione."
+    },
+    "highlights": [
+      "Safari privati in jeep alle prime luci",
+      "Habitat di leopardi ed elefanti nei parchi del sud",
+      "Ritmo tranquillo con esperti tracciatori",
+      "Si abbina perfettamente a un soggiorno sulla costa sud"
+    ],
+    "images": [
+      {
+        "alt": "Branco di elefanti visto da una jeep da safari",
+        "title": "Elefanti in safari"
+      },
+      {
+        "alt": "Leopardo che riposa su una pista sabbiosa",
+        "title": "Avvistamento del leopardo"
+      },
+      {
+        "alt": "Elefanti che fanno il bagno in un fiume",
+        "title": "Elefanti al fiume"
+      },
+      {
+        "alt": "Paesaggio del Parco Nazionale di Yala",
+        "title": "Paesaggio di Yala"
+      }
+    ]
   },
   {
     "slug": "elephant-encounters",
@@ -17,7 +41,31 @@
     "seo": {
       "metaTitle": "Esperienze con gli elefanti in Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Pianifica incontri etici con gli elefanti con i bagni di Hai Sri Lanka, le passeggiate nella foresta e i momenti di fauna selvatica del Triangolo Culturale."
-    }
+    },
+    "highlights": [
+      "Bagni nel fiume con le guide",
+      "Passeggiate in elefante nella foresta vicino a Sigiriya",
+      "Solo partner etici che mettono al primo posto il benessere animale",
+      "Indimenticabile per famiglie e coppie"
+    ],
+    "images": [
+      {
+        "alt": "Ospiti che fanno il bagno a un elefante nel fiume",
+        "title": "Bagno degli elefanti"
+      },
+      {
+        "alt": "Coppia in groppa a un elefante nella foresta",
+        "title": "Passeggiata nella foresta"
+      },
+      {
+        "alt": "Ospiti in groppa a un elefante vicino a Sigiriya",
+        "title": "Elefanti di Sigiriya"
+      },
+      {
+        "alt": "Elefanti che attraversano una città dello Sri Lanka",
+        "title": "Elefanti in città"
+      }
+    ]
   },
   {
     "slug": "temple-heritage",
@@ -26,8 +74,32 @@
     "description": "Entra nell'architettura spirituale dello Sri Lanka, nelle grotte dipinte di Dambulla, nel Tempio del Dente di Kandy e nelle antiche capitali del Triangolo Culturale. Le guide private mantengono chiara l'etichetta del tempio e camminano senza fretta in modo che l'atmosfera rimanga intatta.",
     "seo": {
       "metaTitle": "Esperienze nei templi e nel patrimonio | Hai Sri Lanka",
-      "metaDescription": "Esplora i templi e il patrimonio dello Sri Lanka con i tour privati ​​di Hai Sri Lanka Dambulla, Kandy e Triangolo Culturale."
-    }
+      "metaDescription": "Esplora i templi e il patrimonio dello Sri Lanka con i tour privati di Hai Sri Lanka Dambulla, Kandy e Triangolo Culturale."
+    },
+    "highlights": [
+      "Tempio rupestre di Dambulla e Tempio d’oro",
+      "Tempio del Dente a Kandy",
+      "Città sacre del Triangolo Culturale",
+      "Padroni di casa locali per galateo e racconti"
+    ],
+    "images": [
+      {
+        "alt": "Viaggiatori al tempio rupestre di Dambulla",
+        "title": "Grotte di Dambulla"
+      },
+      {
+        "alt": "Tempio d’oro a Dambulla",
+        "title": "Tempio d’oro"
+      },
+      {
+        "alt": "Elefanti cerimoniali presso il Tempio del Dente",
+        "title": "Cultura di Kandy"
+      },
+      {
+        "alt": "Complesso templare a Kandy",
+        "title": "Templi di Kandy"
+      }
+    ]
   },
   {
     "slug": "mangrove-boat-safaris",
@@ -36,8 +108,32 @@
     "description": "Scivola nei tunnel di mangrovie su una barca privata con uccelli in alto, acqua ferma sotto lo scafo e un ritmo costiero più lento. Perfetto come mezza giornata accanto alle passeggiate al Forte di Galle o per un'avventura dolce sulle rotte del sud.",
     "seo": {
       "metaTitle": "Safari in barca nelle mangrovie | Esperienze | Hai Sri Lanka",
-      "metaDescription": "Safari privati ​​in barca sulle mangrovie con canali tranquilli di Hai Sri Lanka, fauna selvatica e giornate sulla costa di Galle."
-    }
+      "metaDescription": "Safari privati in barca sulle mangrovie con canali tranquilli di Hai Sri Lanka, fauna selvatica e giornate sulla costa di Galle."
+    },
+    "highlights": [
+      "Canali privati tra le mangrovie",
+      "Avifauna e paesaggi lagunari",
+      "Abbinamento ideale con le escursioni a Galle",
+      "Avventura dolce per tutte le età"
+    ],
+    "images": [
+      {
+        "alt": "Ospiti in un safari in barca tra le mangrovie",
+        "title": "Barca tra le mangrovie"
+      },
+      {
+        "alt": "Costa sud vicino a Galle",
+        "title": "Costa sud"
+      },
+      {
+        "alt": "Paesaggi della costa meridionale",
+        "title": "Luce costiera"
+      },
+      {
+        "alt": "Ospiti che si godono una giornata sulla costa con la guida",
+        "title": "Giornate sulla costa"
+      }
+    ]
   },
   {
     "slug": "tuk-tuk-adventures",
@@ -47,7 +143,31 @@
     "seo": {
       "metaTitle": "Avventure in tuk tuk nello Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Avventure private in tuk tuk con le corsie locali di Hai Sri Lanka, fermate flessibili in città e viaggi all'aria aperta."
-    }
+    },
+    "highlights": [
+      "Giri all’aria aperta in città e paesi",
+      "Quartieri locali fotogenici",
+      "Soste flessibili con la vostra guida",
+      "Un ottimo modo per rompere il ghiaccio in ogni escursione"
+    ],
+    "images": [
+      {
+        "alt": "Ospiti e guida sorridenti in un tuk tuk",
+        "title": "Giro in tuk tuk"
+      },
+      {
+        "alt": "Scorci di Colombo per i giri in tuk tuk",
+        "title": "Giri in città"
+      },
+      {
+        "alt": "Strade di Kandy e lungolago",
+        "title": "Giri a Kandy"
+      },
+      {
+        "alt": "Forte di Galle e strade costiere",
+        "title": "Vicoli di Galle"
+      }
+    ]
   },
   {
     "slug": "highland-scenic",
@@ -57,7 +177,30 @@
     "seo": {
       "metaTitle": "Esperienze ferroviarie nelle Highland e panoramiche | Hai Sri Lanka",
       "metaDescription": "Scopri Ella e la regione del tè con il ponte a nove archi di Hai Sri Lanka, i treni degli altopiani e i percorsi montani privati."
-    }
+    },
+    "highlights": [
+      "Belvedere sul Nine Arch Bridge",
+      "Passeggiate tra le piantagioni di tè e degustazioni",
+      "Tratti ferroviari panoramici sugli altopiani",
+      "Soggiorni boutique dal clima fresco"
+    ],
+    "images": [
+      {
+        "alt": "Famiglia al Nine Arch Bridge di Ella"
+      },
+      {
+        "alt": "Nine Arch Bridge nella regione del tè di Ella",
+        "title": "Altopiano di Ella"
+      },
+      {
+        "alt": "Piantagioni di tè sugli altopiani",
+        "title": "Regione del tè"
+      },
+      {
+        "alt": "Nine Arch Bridge sopra le piantagioni di tè",
+        "title": "Paesaggi d’altura"
+      }
+    ]
   },
   {
     "slug": "village-life",
@@ -67,7 +210,31 @@
     "seo": {
       "metaTitle": "Esperienze di vita di villaggio in Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Sperimenta la vita del villaggio dello Sri Lanka con i giri in trattore Hai Sri Lanka, gli host locali e l'ospitalità in campagna."
-    }
+    },
+    "highlights": [
+      "Giri in trattore nel villaggio e in campagna",
+      "Pasti locali e famiglie ospitanti",
+      "Risaie e fotografia rurale",
+      "Ritmo autentico lontano dalla folla"
+    ],
+    "images": [
+      {
+        "alt": "Famiglia in giro in trattore nel villaggio",
+        "title": "Trattore del villaggio"
+      },
+      {
+        "alt": "Ospiti che gustano noci di cocco reali con un padrone di casa locale",
+        "title": "Ospitalità locale"
+      },
+      {
+        "alt": "Famiglia che esplora sentieri rurali",
+        "title": "Sentieri di campagna"
+      },
+      {
+        "alt": "Campagna storica vicino ai villaggi del Triangolo Culturale",
+        "title": "Campagna storica"
+      }
+    ]
   },
   {
     "slug": "cycling-trails",
@@ -77,6 +244,30 @@
     "seo": {
       "metaTitle": "Percorsi ciclabili nello Sri Lanka | Esperienze | Hai Sri Lanka",
       "metaDescription": "Pedala nella campagna dello Sri Lanka con i sentieri guidati di Hai Sri Lanka, il ritmo adatto alle famiglie e le strade panoramiche degli altopiani."
-    }
+    },
+    "highlights": [
+      "Sentieri guidati nel verde",
+      "Ritmo adatto alle famiglie",
+      "Campagna pittoresca e strade sotto la volta degli alberi",
+      "Equilibrio attivo negli itinerari di lusso"
+    ],
+    "images": [
+      {
+        "alt": "Famiglia in bici su un sentiero tropicale",
+        "title": "Bici in famiglia"
+      },
+      {
+        "alt": "Ospiti durante un tour in bicicletta",
+        "title": "Tour in bicicletta"
+      },
+      {
+        "alt": "Paesaggi d’altura per giornate attive",
+        "title": "Altopiani attivi"
+      },
+      {
+        "alt": "Paesaggi rurali lungo i percorsi in bicicletta",
+        "title": "Percorsi rurali"
+      }
+    ]
   }
 ]

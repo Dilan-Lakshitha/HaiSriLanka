@@ -48,7 +48,31 @@
   "itinerary": [
     {
       "title": "Hooglanden van Ella & Elephant Transit Home",
-      "description": "Ochtendophalen en rit naar Ella. Nine Arch Bridge, wandeling Little Adam's Peak, Ravana Ella waterval en Elephant Transit Home bij Udawalawe (toegang niet inbegrepen). Terugkeer naar het hotel in de avond."
+      "description": "Ochtendophalen en rit naar Ella. Nine Arch Bridge, wandeling Little Adam's Peak, Ravana Ella waterval en Elephant Transit Home bij Udawalawe (toegang niet inbegrepen). Terugkeer naar het hotel in de avond.",
+      "highlights": [
+        "Nine Arch Bridge, wandeling over het viaduct en fotostop",
+        "Little Adam’s Peak, rustige wandeling en uitzicht vanaf de top",
+        "Ravana watervallen, korte stop langs de weg",
+        "Elephant Transit Home, bezoek aan het voederen van jonge olifanten bij Udawalawe (tickets extra)"
+      ],
+      "location": {
+        "region": "Provincie Uva"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge boven het theeland van Ella"
+        }
+      ],
+      "locations": [
+        "Nine Arch Bridge",
+        "Little Adam’s Peak",
+        "Ravana watervallen in Ella",
+        "Elephant Transit Home"
+      ],
+      "optionalActivities": [
+        "Optioneel: Flying Ravana zipline (activiteit niet inbegrepen)",
+        "Optioneel: extra tijd bij uitkijkpunten over de thee of een koffiestop in Ella"
+      ]
     }
   ],
   "faqs": [
@@ -66,7 +90,83 @@
     },
     {
       "question": "Hoe worden de prijzen berekend?",
-      "answer": "Tarieven gelden voor privévoertuig en gids: 1 reiziger $240, 2 reizigers $330, 3 reizigers $420, 4 reizigers $510, 5 reizigers $600 en 6 reizigers $690 in totaal. Online boeken geldt voor 1 to 6 gasten; voor 7 of meer kiest u 7+ of WhatsApp ons."
+      "answer": "Tarieven gelden voor privévoertuig en gids: 1 reiziger $240, 2 reizigers $330, 3 reizigers $420, 4 reizigers $510, 5 reizigers $600 en 6 reizigers $690 in totaal. Online boeken geldt voor 1 tot 6 gasten; voor 7 of meer kiest u 7+ of WhatsApp ons."
+    }
+  ],
+  "destinations": [
+    "Ella",
+    "Nine Arch Bridge",
+    "Udawalawe",
+    "Provincie Uva"
+  ],
+  "route": [
+    {},
+    {
+      "name": "Little Adam’s Peak"
+    },
+    {
+      "name": "Ravana watervallen in Ella"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Nine Arch Bridge in Ella tijdens een privé dagtour",
+    "title": "Dagtour Ella"
+  },
+  "gallery": [
+    {
+      "alt": "Gezin bezoekt de Nine Arch Bridge in Ella"
+    },
+    {
+      "alt": "Nine Arch Bridge boven theeplantages",
+      "title": "Heuvelland van Ella"
+    },
+    {
+      "alt": "Ravana watervallen bij Ella",
+      "title": "Ravana watervallen in Ella"
+    },
+    {
+      "alt": "Theeplantages bij Ella",
+      "title": "Theeland"
+    },
+    {
+      "alt": "Gasten bij het uitkijkpunt van de Ravana watervallen tijdens de dagtour Ella",
+      "title": "Ravana watervallen met gasten"
+    },
+    {
+      "alt": "Flying Ravana zipline boven het heuvelland van Ella",
+      "title": "Flying Ravana tokkelbaan"
+    }
+  ],
+  "location": {
+    "region": "Provincie Uva"
+  },
+  "images": [
+    {
+      "alt": "Dagtour Ella, Nine Arch Bridge",
+      "title": "Dagtour Ella"
+    }
+  ],
+  "includes": [
+    "Privévoertuig met airconditioning",
+    "Professionele Engelstalige chauffeur",
+    "Ophalen en terugbrengen",
+    "Brandstof en parkeerkosten",
+    "24 uursservice",
+    "Gratis flessenwater"
+  ],
+  "excludes": [
+    "Toegangsprijzen",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Is dit een privétour?",
+      "answer": "Ja. De dagtour naar Ella is privé voor uw groep, met eigen voertuig en chauffeur gids."
+    },
+    {
+      "question": "Is de toegang tot het Elephant Transit Home inbegrepen?",
+      "answer": "Nee. ETH tickets betaalt u ter plaatse en zijn niet bij de tourprijs inbegrepen."
     }
   ]
 }

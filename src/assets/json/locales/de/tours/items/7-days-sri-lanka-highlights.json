@@ -1,8 +1,8 @@
 {
   "title": "7-tägige Sri Lanka Highlights mit 4 STERNE Hotels und privatem Transport",
-  "seoTitle": "7-tägige Sri Lanka Highlights mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+  "seoTitle": "7-tägige Sri Lanka Highlights mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
   "metaDescription": "Private 7-tägige Sri Lanka Tour: Sigiriya, Pidurangala, Kandy, Nuwara Eliya, Ella Zug, Yala Safari, Walbeobachtung in Mirissa, Galle Fort und Bentota.",
-  "shortDescription": "Von Sigiriya nach Yala in sieben Tagen to Kultur, Teehügel, Safari und Südküste mit 4 Sterne Hotels und privatem Fahrer.",
+  "shortDescription": "Von Sigiriya nach Yala in sieben Tagen, Kultur, Teehügel, Safari und Südküste mit 4 Sterne Hotels und privatem Fahrer.",
   "overview": "Eine siebentägige Privatreise vom Kulturdreieck an die Südküste. Besteigen Sie Pidurangala, machen Sie eine Dorfrundfahrt und entspannen Sie mit Ayurveda, dann Sigiriya Löwenfelsen und eine Elefantensafari in Minneriya, Kaudulla oder Hurulu Eco Park.\nWeiter über Dambulla und Kandy ins Teeland, Horton Plains und den Ella Zug, dann eine Jeepsafari im Yala Nationalpark. Zum Abschluss Walbeobachtung oder Schnorcheln in Mirissa, Galle Fort, eine Schildkrötenstation und eine Bootstour in Bentota vor dem Transfer zum Hotel oder Flughafen.",
   "description": "Eine siebentägige Privatreise vom Kulturdreieck an die Südküste. Besteigen Sie Pidurangala, machen Sie eine Dorfrundfahrt und entspannen Sie mit Ayurveda, dann Sigiriya Löwenfelsen und eine Elefantensafari in Minneriya, Kaudulla oder Hurulu Eco Park.\nWeiter über Dambulla und Kandy ins Teeland, Horton Plains und den Ella Zug, dann eine Jeepsafari im Yala Nationalpark. Zum Abschluss Walbeobachtung oder Schnorcheln in Mirissa, Galle Fort, eine Schildkrötenstation und eine Bootstour in Bentota vor dem Transfer zum Hotel oder Flughafen.",
   "duration": "7 Tage / 6 Nächte",
@@ -40,47 +40,255 @@
     "Mittagessen"
   ],
   "seo": {
-    "metaTitle": "7-tägige Sri Lanka Highlights mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+    "metaTitle": "7-tägige Sri Lanka Highlights mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
     "metaDescription": "Private 7-tägige Sri Lanka Tour: Sigiriya, Pidurangala, Kandy, Nuwara Eliya, Ella Zug, Yala Safari, Walbeobachtung in Mirissa, Galle Fort und Bentota."
   },
   "itinerary": [
     {
-      "title": "Flughafen / Hotel to Sigiriya",
-      "description": "Reisen Sie landeinwärts nach Sigiriya. Besteigen Sie Pidurangala, machen Sie eine Dorfrundfahrt und entspannen Sie mit einer Ayurveda Massage vor der Übernachtung in Sigiriya."
+      "title": "Flughafen / Hotel → Sigiriya",
+      "description": "Reisen Sie landeinwärts nach Sigiriya. Besteigen Sie Pidurangala, machen Sie eine Dorfrundfahrt und entspannen Sie mit einer Ayurveda Massage vor der Übernachtung in Sigiriya.",
+      "highlights": [
+        "Besteigung des Pidurangala Felsens",
+        "Dorftour",
+        "Ayurveda Massage"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Gäste nahe dem Sigiriya Felsen"
+        }
+      ],
+      "accommodation": "Hotel in Sigiriya",
+      "locations": [
+        "Flughafen / Hotel",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya",
-      "description": "Besteigen Sie den Sigiriya Löwenfelsen, danach eine Jeepsafari in Minneriya, Kaudulla oder Hurulu Eco Park. Übernachtung im selben Hotel."
+      "description": "Besteigen Sie den Sigiriya Löwenfelsen, danach eine Jeepsafari in Minneriya, Kaudulla oder Hurulu Eco Park. Übernachtung im selben Hotel.",
+      "highlights": [
+        "Besteigung des Sigiriya Felsens",
+        "Safari in Minneriya / Kaudulla / Hurulu Ökopark"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Elefanten in einem Ökopark im Kulturdreieck"
+        }
+      ],
+      "accommodation": "Hotel in Sigiriya"
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Verlassen Sie das Dreieck über den Dambulla Höhlentempel und den Gewürzgarten von Matale, dann Upper Lake Drive, Edelsteinmuseum, kandyanischer Kulturtanz und der Tempel der Zahnreliquie."
+      "title": "Von Sigiriya nach Kandy",
+      "description": "Verlassen Sie das Dreieck über den Dambulla Höhlentempel und den Gewürzgarten von Matale, dann Upper Lake Drive, Edelsteinmuseum, kandyanischer Kulturtanz und der Tempel der Zahnreliquie.",
+      "highlights": [
+        "Dambulla Höhlentempel",
+        "Gewürzgarten Matale",
+        "Fahrt am oberen See",
+        "Edelsteinmuseum",
+        "Kandy Kulturtanz",
+        "Tempel der Zahnreliquie"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Reisende am Dambulla Höhlentempel"
+        }
+      ],
+      "accommodation": "Hotel in Kandy"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Aufstieg in die Teehügel mit Ambuluwawa Turm, Besuch einer Teeplantage und Fabrik sowie einer Stadtrundfahrt in Nuwara Eliya."
+      "title": "Von Kandy nach Nuwara Eliya",
+      "description": "Aufstieg in die Teehügel mit Ambuluwawa Turm, Besuch einer Teeplantage und Fabrik sowie einer Stadtrundfahrt in Nuwara Eliya.",
+      "highlights": [
+        "Ambuluwawa Tower",
+        "Teeplantage und Teefabrik",
+        "Stadtrundfahrt"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Besuch von Teeplantage und Teefabrik",
+          "title": "Teeplantage"
+        }
+      ],
+      "accommodation": "Hotel in Nuwara Eliya"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Frühe Wanderung im Horton Plains Nationalpark, dann Weiterfahrt nach Ella mit dem malerischen Zug durch die Hügel."
+      "title": "Von Nuwara Eliya nach Ella",
+      "description": "Frühe Wanderung im Horton Plains Nationalpark, dann Weiterfahrt nach Ella mit dem malerischen Zug durch die Hügel.",
+      "highlights": [
+        "Wanderung im Horton Plains Nationalpark (früher Morgen)",
+        "Zugfahrt"
+      ],
+      "location": {
+        "region": "Provinz Uva"
+      },
+      "images": [
+        {
+          "alt": "Familie genießt das Hochland von Ella"
+        }
+      ],
+      "accommodation": "Hotel in Ella"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Abstieg in die Ebene mit Stopp an den Ravana Wasserfällen, danach eine Safari im Yala Nationalpark."
+      "title": "Von Ella nach Yala",
+      "description": "Abstieg in die Ebene mit Stopp an den Ravana Wasserfällen, danach eine Safari im Yala Nationalpark.",
+      "highlights": [
+        "Ravana Wasserfall",
+        "Safari im Yala Nationalpark"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Jeepsafari im Yala Nationalpark"
+        }
+      ],
+      "accommodation": "Hotel in Yala",
+      "locations": [
+        "Ella",
+        "Ravana Fälle",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Flughafen / Hotel",
-      "description": "Küstenfinale im Süden: Walbeobachtung oder Schnorcheln mit Walen oder Meeresschildkröten in Mirissa, Galle Fort, Bootstour in Bentota und Schildkrötenstation vor dem Transfer zum Flughafen oder Hotel."
+      "title": "Yala → Flughafen / Hotel",
+      "description": "Küstenfinale im Süden: Walbeobachtung oder Schnorcheln mit Walen oder Meeresschildkröten in Mirissa, Galle Fort, Bootstour in Bentota und Schildkrötenstation vor dem Transfer zum Flughafen oder Hotel.",
+      "highlights": [
+        "Walbeobachtung in Mirissa oder Schnorcheln mit Walen oder Meeresschildkröten",
+        "Galle Fort",
+        "Bootsfahrt in Bentota",
+        "Schildkrötenstation"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Bootssafari durch die Mangroven der Südküste",
+          "title": "Bootsfahrt in Bentota"
+        }
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kann die Reiseroute individuell angepasst werden?",
-      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse to zum Beispiel Ayurveda Zeit oder Safari Zeiten to an Ihre Vorlieben an."
+      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse, zum Beispiel Ayurveda Zeit oder Safari Zeiten, an Ihre Vorlieben an."
     },
     {
       "question": "Ist Walbeobachtung saisonabhängig?",
       "answer": "Die Walbeobachtung in Mirissa ist in der Regel von November bis April am besten. Außerhalb der Hauptsaison empfehlen wir Schnorcheln mit Meeresschildkröten oder andere Alternativen an der Küste."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flughafen"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Highlights Sri Lankas auf einer siebentägigen Privatreise",
+    "title": "7 Tage Sri Lanka Highlights"
+  },
+  "gallery": [
+    {
+      "alt": "Gäste auf einer Mangroven Bootssafari in Sri Lanka",
+      "title": "Mangroven Bootssafari"
+    },
+    {
+      "alt": "Reisende mit Guide am Dambulla Höhlentempel",
+      "title": "Dambulla Höhlentempel"
+    },
+    {
+      "alt": "Reisende am Goldenen Tempel in Dambulla",
+      "title": "Goldener Tempel Dambulla"
+    },
+    {
+      "alt": "Familie besucht die Nine Arch Bridge in Ella"
+    },
+    {
+      "alt": "Familie bei einer Traktorfahrt durchs Dorf in Sri Lanka",
+      "title": "Traktorfahrt im Dorf"
+    },
+    {
+      "alt": "Familie beim Radfahren auf einem tropischen Weg in Sri Lanka",
+      "title": "Radabenteuer"
+    },
+    {
+      "alt": "Gäste und Guide lächeln im Tuk Tuk",
+      "title": "Tuk Tuk Momente"
+    },
+    {
+      "alt": "Gäste baden einen Elefanten im Fluss",
+      "title": "Elefantenbaden"
+    },
+    {
+      "alt": "Gäste reiten auf einem Elefanten nahe dem Sigiriya Felsen",
+      "title": "Elefantenerlebnis in Sigiriya"
+    },
+    {
+      "alt": "Elefantenherde vom Safarijeep aus",
+      "title": "Safari Elefanten"
+    },
+    {
+      "alt": "Elefanten beim Baden in einem Fluss in Sri Lanka",
+      "title": "Elefanten am Fluss"
+    },
+    {
+      "alt": "Elefanten ziehen durch eine Stadt in Sri Lanka",
+      "title": "Elefantenprozession"
+    }
+  ],
+  "location": {
+    "region": "Auf der ganzen Insel"
+  },
+  "images": [
+    {
+      "alt": "7 Tage Sri Lanka Highlights",
+      "title": "7 Tage Sri Lanka Highlights"
+    }
+  ],
+  "includes": [
+    "Klimatisierter Privatwagen",
+    "Englischsprachiger professioneller Fahrer",
+    "Unterkunft und Verpflegung des Fahrers",
+    "Abholung und Rücktransfer",
+    "Kraftstoff und Parkgebühren",
+    "Service rund um die Uhr",
+    "Kostenloses Flaschenwasser",
+    "4 Sterne Hotel mit Halbpension"
+  ],
+  "excludes": [
+    "Eintrittsgelder",
+    "Mittagessen"
+  ],
+  "faq": [
+    {
+      "question": "Kann die Reiseroute angepasst werden?",
+      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse an Ihre Wünsche an, zum Beispiel Zeit für Ayurveda oder den Zeitpunkt der Safari."
+    },
+    {
+      "question": "Ist die Walbeobachtung saisonabhängig?",
+      "answer": "Walbeobachtung in Mirissa ist meist von November bis April am besten. Außerhalb der Hauptsaison empfehlen wir Schnorcheln mit Meeresschildkröten oder andere Alternativen an der Küste."
     }
   ]
 }

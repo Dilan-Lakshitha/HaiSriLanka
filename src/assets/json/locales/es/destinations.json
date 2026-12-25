@@ -7,7 +7,31 @@
     "seo": {
       "metaTitle": "Guía de viaje de Galle | Destinos | hai sri lanka",
       "metaDescription": "Planifique su visita a Galle con paseos por el fuerte Hai Sri Lanka, playas, safaris por manglares y recorridos seleccionados por la costa sur."
-    }
+    },
+    "region": "Provincia del Sur",
+    "highlights": [
+      "Murallas del fuerte de Galle y vistas al faro",
+      "Calles de tiendas y callejones coloniales holandeses",
+      "Playas cercanas y safaris en barco por los manglares",
+      "Excursión sencilla de un día o parada costera en un circuito"
+    ],
+    "images": [
+      {
+        "alt": "Torre del reloj del fuerte de Galle y la costa sur"
+      },
+      {
+        "alt": "Paisajes de la costa sur cerca de Galle",
+        "title": "Costa sur"
+      },
+      {
+        "alt": "Viajeros en un safari en barco por los manglares cerca de la costa sur",
+        "title": "Barca por los manglares"
+      },
+      {
+        "alt": "Viajeros explorando con un guía local",
+        "title": "Momentos locales"
+      }
+    ]
   },
   {
     "slug": "sigiriya",
@@ -17,7 +41,31 @@
     "seo": {
       "metaTitle": "Guía de viaje de Sigiriya | Destinos | hai sri lanka",
       "metaDescription": "Descubra Sigiriya con Hai Sri Lanka Tours Lion Rock, jardines, Dambulla y viajes al Triángulo Cultural."
-    }
+    },
+    "region": "Provincia Central",
+    "highlights": [
+      "Subida a la fortaleza rocosa de Sigiriya",
+      "Jardines acuáticos y galerías de frescos",
+      "Templo de la cueva de Dambulla cercano",
+      "El Triángulo Cultural a su ritmo con guías privados"
+    ],
+    "images": [
+      {
+        "alt": "Fortaleza rocosa de Sigiriya sobre la selva"
+      },
+      {
+        "alt": "Viajeros cerca de la roca de Sigiriya",
+        "title": "Experiencia en Sigiriya"
+      },
+      {
+        "alt": "Viajeros en el templo de la cueva de Dambulla",
+        "title": "Cuevas de Dambulla"
+      },
+      {
+        "alt": "Templo Dorado en Dambulla",
+        "title": "Templo Dorado"
+      }
+    ]
   },
   {
     "slug": "kandy",
@@ -27,7 +75,32 @@
     "seo": {
       "metaTitle": "Guía de viaje de Kandy | Destinos | hai sri lanka",
       "metaDescription": "Explore el Templo del Diente de Kandy y la puerta de entrada a las tierras altas con los tours privados de Hai Sri Lanka."
-    }
+    },
+    "region": "Provincia Central",
+    "highlights": [
+      "Templo de la Reliquia del Diente Sagrado",
+      "Paseos urbanos junto al lago",
+      "Puerta de entrada a la región del té y a Ella",
+      "Espectáculos culturales y mañanas de mercado"
+    ],
+    "images": [
+      {
+        "alt": "Templo de la Reliquia del Diente Sagrado en Kandy",
+        "title": "Templo de Kandy"
+      },
+      {
+        "alt": "Elefantes ceremoniales cerca del Templo del Diente",
+        "title": "Cultura de Kandy"
+      },
+      {
+        "alt": "Viajeros explorando Kandy con un guía",
+        "title": "Exploración de la ciudad"
+      },
+      {
+        "alt": "Región del té más allá de Kandy",
+        "title": "Carreteras de las tierras altas"
+      }
+    ]
   },
   {
     "slug": "yala",
@@ -37,7 +110,32 @@
     "seo": {
       "metaTitle": "Parque Nacional Yala | Destinos | hai sri lanka",
       "metaDescription": "Planifique experiencias de safari en Yala con los jeeps privados, la vida silvestre y las rutas de la costa sureste de Hai Sri Lanka Tours."
-    }
+    },
+    "region": "Provincia del Sur",
+    "highlights": [
+      "Safaris privados en jeep al amanecer",
+      "Hábitat de leopardos y elefantes",
+      "Lagunas y paisajes de matorral costero",
+      "Combina bien con estancias en la costa sur"
+    ],
+    "images": [
+      {
+        "alt": "Paisaje de safari en el Parque Nacional de Yala",
+        "title": "Paisaje de Yala"
+      },
+      {
+        "alt": "Manada de elefantes vista desde un jeep de safari",
+        "title": "Elefantes de safari"
+      },
+      {
+        "alt": "Leopardo descansando en un camino de arena",
+        "title": "Leopardo de Yala"
+      },
+      {
+        "alt": "Elefantes bañándose en un río",
+        "title": "Elefantes en el río"
+      }
+    ]
   },
   {
     "slug": "ella",
@@ -47,7 +145,31 @@
     "seo": {
       "metaTitle": "Guía de viaje de Ella | Destinos | hai sri lanka",
       "metaDescription": "Visite Ella con el puente de nueve arcos Hai Sri Lanka, la región del té y los recorridos privados por las tierras altas."
-    }
+    },
+    "region": "Provincia de Uva",
+    "highlights": [
+      "Miradores del Nine Arch Bridge",
+      "Paseos por plantaciones de té en clima fresco",
+      "Viajes en tren panorámicos por las tierras altas",
+      "Little Adam’s Peak y cascadas cercanas"
+    ],
+    "images": [
+      {
+        "alt": "Nine Arch Bridge en la región del té de Ella"
+      },
+      {
+        "alt": "Familia visitando el Nine Arch Bridge en Ella",
+        "title": "Ella con viajeros"
+      },
+      {
+        "alt": "Plantaciones de té cerca de Ella",
+        "title": "Región del té"
+      },
+      {
+        "alt": "Nine Arch Bridge sobre las plantaciones de té",
+        "title": "Tierras altas de Ella"
+      }
+    ]
   },
   {
     "slug": "colombo",
@@ -57,7 +179,27 @@
     "seo": {
       "metaTitle": "Guía de viaje de Colombo | Destinos | hai sri lanka",
       "metaDescription": "Descubra Colombo con la cultura de la ciudad de Hai Sri Lanka, veladas costeras y recorridos privados de llegada."
-    }
+    },
+    "region": "Provincia Occidental",
+    "highlights": [
+      "Paseos por Galle Face y el bulevar oceánico",
+      "Templos, iglesias y mercados de la ciudad",
+      "Ideal para la noche de llegada o salida",
+      "Lo mejor de la ciudad en privado y sin prisas"
+    ],
+    "images": [
+      {
+        "alt": "Horizonte y costa de Colombo"
+      },
+      {
+        "alt": "Viajeros explorando la ciudad con un guía",
+        "title": "Momentos con el guía urbano"
+      },
+      {
+        "alt": "Carreteras costeras al sur de Colombo",
+        "title": "Llegadas por la costa"
+      }
+    ]
   },
   {
     "slug": "anuradhapura",
@@ -67,7 +209,27 @@
     "seo": {
       "metaTitle": "Guía de viaje de Anuradhapura | Destinos | hai sri lanka",
       "metaDescription": "Explore la ciudad sagrada de Anuradhapura con los tours privados del Triángulo Cultural de Hai Sri Lanka."
-    }
+    },
+    "region": "Provincia Centro Norte",
+    "highlights": [
+      "Paseos por la ciudad sagrada (UNESCO)",
+      "Dagobas icónicas y ruinas de monasterios",
+      "Árbol sagrado de peregrinación Sri Maha Bodhi",
+      "Ritmo tranquilo en el Triángulo Cultural"
+    ],
+    "images": [
+      {
+        "alt": "Estupas antiguas en Anuradhapura"
+      },
+      {
+        "alt": "Patrimonio cercano del Triángulo Cultural en Polonnaruwa",
+        "title": "Triángulo Cultural"
+      },
+      {
+        "alt": "Vida rural en aldeas cerca de pueblos históricos",
+        "title": "Viaje por el campo"
+      }
+    ]
   },
   {
     "slug": "polonnaruwa",
@@ -77,7 +239,27 @@
     "seo": {
       "metaTitle": "Guía de viaje de Polonnaruwa | Destinos | hai sri lanka",
       "metaDescription": "Visite Polonnaruwa con las ruinas medievales de Hai Sri Lanka y los tours privados del Triángulo Cultural."
-    }
+    },
+    "region": "Provincia Centro Norte",
+    "highlights": [
+      "Ruinas de la ciudad medieval (UNESCO)",
+      "Templos en la roca de Gal Vihara",
+      "Embalses tranquilos y paisajes rurales",
+      "Combinación ideal con el Triángulo Cultural"
+    ],
+    "images": [
+      {
+        "alt": "Ruinas antiguas de Polonnaruwa"
+      },
+      {
+        "alt": "Paisajes históricos del Triángulo Cultural",
+        "title": "Triángulo Cultural"
+      },
+      {
+        "alt": "Sigiriya cerca de las rutas a Polonnaruwa",
+        "title": "Sigiriya cercana"
+      }
+    ]
   },
   {
     "slug": "arugam-bay",
@@ -87,7 +269,27 @@
     "seo": {
       "metaTitle": "Guía de viaje de la bahía de Arugam | Destinos | hai sri lanka",
       "metaDescription": "Planifique la bahía de Arugam con las olas, las lagunas y los itinerarios privados más largos de la costa este de Hai Sri Lanka."
-    }
+    },
+    "region": "Provincia Oriental",
+    "highlights": [
+      "Playas de surf y cafés costeros",
+      "Momentos en barca por la laguna",
+      "Sol de temporada en la costa este",
+      "Un contraste relajado frente a las rutas culturales"
+    ],
+    "images": [
+      {
+        "alt": "Playa y costa surfera de Arugam Bay"
+      },
+      {
+        "alt": "Aguas cristalinas en la costa de Sri Lanka",
+        "title": "Luz costera"
+      },
+      {
+        "alt": "Paisajes costeros de la isla",
+        "title": "Viaje por la costa"
+      }
+    ]
   },
   {
     "slug": "tea-country",
@@ -97,6 +299,31 @@
     "seo": {
       "metaTitle": "Guía de viaje del país del té | Destinos | hai sri lanka",
       "metaDescription": "Explore el país del té de Sri Lanka con Hai Sri Lanka Nuwara Eliya, plantaciones y recorridos privados por las tierras altas."
-    }
+    },
+    "region": "Provincia Central",
+    "highlights": [
+      "Paseos por plantaciones de té y catas",
+      "Pueblos de montaña de clima fresco",
+      "Carreteras panorámicas hacia Ella",
+      "Alojamientos boutique entre colinas"
+    ],
+    "images": [
+      {
+        "alt": "Plantaciones de té en las tierras altas de Sri Lanka",
+        "title": "Región del té"
+      },
+      {
+        "alt": "Paisajes de las tierras altas hacia Ella",
+        "title": "Puentes de las tierras altas"
+      },
+      {
+        "alt": "Viaje activo por el verde de Sri Lanka",
+        "title": "Aventura en las tierras altas"
+      },
+      {
+        "alt": "Familia disfrutando de una parada en las tierras altas",
+        "title": "Tierras altas en familia"
+      }
+    ]
   }
 ]

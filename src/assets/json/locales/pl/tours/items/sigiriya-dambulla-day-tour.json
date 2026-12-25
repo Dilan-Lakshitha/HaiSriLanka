@@ -39,7 +39,7 @@
   ],
   "excluded": [
     "Bilety wstępu",
-    "Lunch"
+    "Obiad"
   ],
   "seo": {
     "metaTitle": "Sigiriya i Dambulla | Lwia Skała, jaskinie i Habarana | Hai Sri Lanka",
@@ -48,8 +48,75 @@
   "itinerary": [
     {
       "title": "Sigiriya, Dambulla i Habarana",
-      "description": "Poranny odbiór i prywatny dzień: Lwia Skała Sigiriya, Świątynia Jaskiń w Dambulli i Złoty Budda, safari wioski w Habaranie i safari słoni w eko parku. Wieczorem powrót do hotelu."
+      "description": "Poranny odbiór i prywatny dzień: Lwia Skała Sigiriya, Świątynia Jaskiń w Dambulli i Złoty Budda, safari wioski w Habaranie i safari słoni w eko parku. Wieczorem powrót do hotelu.",
+      "highlights": [
+        "Lwia Skała w Sigiriyi, wejście do twierdzy",
+        "Świątynia w jaskiniach Dambulla i Złoty Budda",
+        "Wiejskie safari w Habaranie",
+        "Safari ze słoniami w ekoparku w Habaranie"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Podróżni przy Złotej Świątyni w Dambulli"
+        }
+      ],
+      "optionalActivities": [
+        "Opcjonalnie: więcej czasu w wodnych ogrodach Sigiriyi lub przerwa na kawę w Habaranie"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Sigiriya",
+    "Dambulla",
+    "Habarana",
+    "Prowincja Centralna"
+  ],
+  "heroImage": {
+    "alt": "Twierdza na Lwiej Skale w Sigiriyi podczas wycieczki po Trójkącie Kulturowym",
+    "title": "Jednodniowa wycieczka do Sigiriyi"
+  },
+  "gallery": [
+    {
+      "alt": "Twierdza na Lwiej Skale w Sigiriyi nad dżunglą"
+    },
+    {
+      "alt": "Goście przy Złotej Świątyni w Dambulli i ogromnym posągu Buddy",
+      "title": "Świątynia w jaskiniach Dambulla i Złoty Budda"
+    },
+    {
+      "alt": "Podróżni z przewodnikiem przy świątyni w jaskiniach Dambulla",
+      "title": "Świątynia w jaskiniach Dambulla"
+    },
+    {
+      "alt": "Wiejskie safari w Habaranie tradycyjnym wozem zaprzężonym w woły",
+      "title": "Wiejskie safari w Habaranie"
+    },
+    {
+      "alt": "Dzikie słonie podczas safari w ekoparku w Habaranie"
+    }
+  ],
+  "location": {
+    "region": "Prowincja Centralna"
+  },
+  "images": [
+    {
+      "title": "Jednodniowa wycieczka do Sigiriyi i Dambulli"
+    }
+  ],
+  "includes": [
+    "Prywatny klimatyzowany samochód",
+    "Profesjonalny kierowca mówiący po angielsku",
+    "Odbiór i odwiezienie",
+    "Paliwo i opłaty parkingowe",
+    "Obsługa całodobowa",
+    "Darmowa woda butelkowana"
+  ],
+  "excludes": [
+    "Opłaty za wstęp",
+    "Obiad"
+  ]
 }

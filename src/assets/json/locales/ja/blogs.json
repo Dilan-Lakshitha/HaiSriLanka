@@ -7,7 +7,12 @@
     "seo": {
       "metaTitle": "スリランカ旅行のベストシーズン | 旅行ガイド | Hai Sri Lanka",
       "metaDescription": "Hai Sri Lanka Tours が地域別に解説するスリランカ旅行のベストシーズン。モンスーン、ビーチ、高原、野生動物。"
-    }
+    },
+    "images": [
+      {
+        "alt": "季節ごとの旅行計画に役立つスリランカの熱帯の海岸線"
+      }
+    ]
   },
   {
     "slug": "what-to-pack-for-sri-lanka",
@@ -17,7 +22,12 @@
     "seo": {
       "metaTitle": "スリランカ旅行の持ち物 | Hai Sri Lanka",
       "metaDescription": "スリランカの寺院、高原、サファリ、ビーチ旅行に必要な持ち物。"
-    }
+    },
+    "images": [
+      {
+        "alt": "スリランカ旅行の必需品"
+      }
+    ]
   },
   {
     "slug": "why-private-tours-matter",
@@ -27,7 +37,12 @@
     "seo": {
       "metaTitle": "スリランカでプライベートツアーが大切な理由 | Hai Sri Lanka",
       "metaDescription": "スリランカのプライベートツアーが、より良いペース、プライバシー、柔軟性をもたらす理由。"
-    }
+    },
+    "images": [
+      {
+        "alt": "絶景のスリランカを巡るプライベート旅行"
+      }
+    ]
   },
   {
     "slug": "ella-nine-arch-bridge-guide",
@@ -37,7 +52,12 @@
     "seo": {
       "metaTitle": "エッラとナインアーチ橋ガイド | ジャーナル | Hai Sri Lanka",
       "metaDescription": "Hai Sri Lanka とエッラ、ナインアーチ橋への旅を計画。高原のペース、紅茶の里、プライベートルートのヒント。"
-    }
+    },
+    "images": [
+      {
+        "alt": "エッラの茶の産地にあるナインアーチ橋"
+      }
+    ]
   },
   {
     "slug": "yala-safari-tips-private-jeep",
@@ -47,7 +67,12 @@
     "seo": {
       "metaTitle": "ヤーラ・サファリのヒント | 専用ジープガイド | Hai Sri Lanka",
       "metaDescription": "Hai Sri Lanka による、専用ジープで楽しむヤーラ・サファリの実用ヒント。ペース、持ち物、野生動物へのマナー。"
-    }
+    },
+    "images": [
+      {
+        "alt": "ヤーラ国立公園の野生の風景"
+      }
+    ]
   },
   {
     "slug": "temple-etiquette-sri-lanka",
@@ -57,6 +82,11 @@
     "seo": {
       "metaTitle": "スリランカの寺院マナー | ジャーナル | Hai Sri Lanka",
       "metaDescription": "スリランカの寺院マナーを丁寧に解説。服装、写真撮影、聖地を訪れる際の落ち着いたペース。"
-    }
+    },
+    "images": [
+      {
+        "alt": "スリランカ・キャンディの寺院建築"
+      }
+    ]
   }
 ]

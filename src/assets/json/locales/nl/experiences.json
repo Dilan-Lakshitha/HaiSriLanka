@@ -7,7 +7,31 @@
     "seo": {
       "metaTitle": "Wildsafari's in Sri Lanka | Ervaringen | Hoi Sri Lanka",
       "metaDescription": "Privé wildsafari's met Hai Sri Lanka Yala gamedrives, olifanten en parkochtenden met een rustig tempo."
-    }
+    },
+    "highlights": [
+      "Privé jeepsafari’s bij het eerste licht",
+      "Leefgebied van luipaarden en olifanten in de zuidelijke parken",
+      "Rustig tempo met ervaren spoorzoekers",
+      "Combineert naadloos met verblijven aan de zuidkust"
+    ],
+    "images": [
+      {
+        "alt": "Olifantenkudde gezien vanuit een safarijeep",
+        "title": "Safari olifanten"
+      },
+      {
+        "alt": "Luipaard rust op een zandpad",
+        "title": "Luipaard gespot"
+      },
+      {
+        "alt": "Olifanten die baden in een rivier",
+        "title": "Olifanten bij de rivier"
+      },
+      {
+        "alt": "Landschap in het Yala National Park",
+        "title": "Landschap in Yala"
+      }
+    ]
   },
   {
     "slug": "elephant-encounters",
@@ -17,7 +41,31 @@
     "seo": {
       "metaTitle": "Olifantenervaringen in Sri Lanka | Hoi Sri Lanka",
       "metaDescription": "Plan ethische ontmoetingen met olifanten met baden in Hai Sri Lanka, bosritten en natuurmomenten in de Culturele Driehoek."
-    }
+    },
+    "highlights": [
+      "Baden in de rivier met gidsen",
+      "Olifantenritten in het bos bij Sigiriya",
+      "Alleen ethische partners waar dierenwelzijn voorop staat",
+      "Onvergetelijk voor gezinnen en stellen"
+    ],
+    "images": [
+      {
+        "alt": "Gasten wassen een olifant in de rivier",
+        "title": "Olifanten wassen"
+      },
+      {
+        "alt": "Stel tijdens een olifantenrit in het bos",
+        "title": "Rit door het bos"
+      },
+      {
+        "alt": "Gasten rijden op een olifant bij Sigiriya",
+        "title": "Olifanten van Sigiriya"
+      },
+      {
+        "alt": "Olifanten die door een stadje in Sri Lanka lopen",
+        "title": "Olifanten in de stad"
+      }
+    ]
   },
   {
     "slug": "temple-heritage",
@@ -27,7 +75,31 @@
     "seo": {
       "metaTitle": "Tempel- en erfgoedervaringen | Hoi Sri Lanka",
       "metaDescription": "Ontdek de tempels en het erfgoed van Sri Lanka met privérondleidingen Hai Sri Lanka Dambulla, Kandy en Cultural Triangle."
-    }
+    },
+    "highlights": [
+      "Grottempel van Dambulla en Gouden Tempel",
+      "Tempel van de Tand in Kandy",
+      "Heilige steden van de Culturele Driehoek",
+      "Lokale gastheren voor etiquette en verhalen"
+    ],
+    "images": [
+      {
+        "alt": "Reizigers bij de grottempel van Dambulla",
+        "title": "Grotten van Dambulla"
+      },
+      {
+        "alt": "Gouden Tempel in Dambulla",
+        "title": "Gouden Tempel"
+      },
+      {
+        "alt": "Ceremoniële olifanten bij de Tempel van de Tand",
+        "title": "Cultuur in Kandy"
+      },
+      {
+        "alt": "Tempelcomplex in Kandy",
+        "title": "Tempels in Kandy"
+      }
+    ]
   },
   {
     "slug": "mangrove-boat-safaris",
@@ -37,7 +109,31 @@
     "seo": {
       "metaTitle": "Mangrovebootsafari's | Ervaringen | Hoi Sri Lanka",
       "metaDescription": "Privémangrovebootsafari's met rustige kanalen van Hai Sri Lanka, wilde dieren en dagen aan de kust van Galle."
-    }
+    },
+    "highlights": [
+      "Privé kanalen door de mangroven",
+      "Vogels en lagunelandschap",
+      "Ideale combinatie met dagtours naar Galle",
+      "Rustig avontuur voor alle leeftijden"
+    ],
+    "images": [
+      {
+        "alt": "Gasten tijdens een bootsafari door de mangroven",
+        "title": "Mangroveboot"
+      },
+      {
+        "alt": "Zuidkust bij Galle",
+        "title": "Zuidkust"
+      },
+      {
+        "alt": "Landschap aan de zuidkust",
+        "title": "Kustlicht"
+      },
+      {
+        "alt": "Gasten genieten van een dag aan de kust met hun gids",
+        "title": "Dagen aan de kust"
+      }
+    ]
   },
   {
     "slug": "tuk-tuk-adventures",
@@ -47,7 +143,31 @@
     "seo": {
       "metaTitle": "Tuk Tuk avonturen in Sri Lanka | Hoi Sri Lanka",
       "metaDescription": "Privé tuk tuk avonturen met lokale rijstroken in Hai Sri Lanka, flexibele stadsstops en reizen in de open lucht."
-    }
+    },
+    "highlights": [
+      "Rondritten in de open lucht door steden en dorpen",
+      "Fotogenieke wijken",
+      "Flexibele stops met uw gids",
+      "Een leuke start van elke dagtour"
+    ],
+    "images": [
+      {
+        "alt": "Gasten en gids lachen in een tuktuk",
+        "title": "Tuktukrit"
+      },
+      {
+        "alt": "Stadsgezichten van Colombo voor tuktuk rondes",
+        "title": "Stadsrondes"
+      },
+      {
+        "alt": "Straten van Kandy en wegen langs het meer",
+        "title": "Ritten in Kandy"
+      },
+      {
+        "alt": "Galle Fort en kustwegen",
+        "title": "Straatjes van Galle"
+      }
+    ]
   },
   {
     "slug": "highland-scenic",
@@ -57,7 +177,30 @@
     "seo": {
       "metaTitle": "Highland & Scenic Rail ervaringen | Hoi Sri Lanka",
       "metaDescription": "Ontdek Ella en het theeland met de Negenbogenbrug van Hai Sri Lanka, hooglandtreinen en privébergroutes."
-    }
+    },
+    "highlights": [
+      "Uitkijkpunten bij de Nine Arch Bridge",
+      "Wandelingen door theeplantages en proeverijen",
+      "Schilderachtige treintrajecten in het hoogland",
+      "Boutique verblijven in een koel klimaat"
+    ],
+    "images": [
+      {
+        "alt": "Gezin bij de Nine Arch Bridge in Ella"
+      },
+      {
+        "alt": "Nine Arch Bridge in het theeland van Ella",
+        "title": "Heuvelland van Ella"
+      },
+      {
+        "alt": "Theeplantages in het hoogland",
+        "title": "Theeland"
+      },
+      {
+        "alt": "Nine Arch Bridge boven theeplantages",
+        "title": "Hooglandlandschap"
+      }
+    ]
   },
   {
     "slug": "village-life",
@@ -67,7 +210,31 @@
     "seo": {
       "metaTitle": "Dorpslevenservaringen in Sri Lanka | Hoi Sri Lanka",
       "metaDescription": "Ervaar het Sri Lankaanse dorpsleven met Hai Sri Lanka tractorritten, lokale gastheren en gastvrijheid op het platteland."
-    }
+    },
+    "highlights": [
+      "Tractorritten door het dorp en het platteland",
+      "Lokale maaltijden en gastgezinnen",
+      "Rijstvelden en landelijke fotografie",
+      "Authentiek tempo weg van de drukte"
+    ],
+    "images": [
+      {
+        "alt": "Gezin tijdens een tractorrit door het dorp",
+        "title": "Dorpstractor"
+      },
+      {
+        "alt": "Gasten genieten van koningskokosnoten met een lokale gastheer",
+        "title": "Lokale gastvrijheid"
+      },
+      {
+        "alt": "Gezin verkent landelijke paden",
+        "title": "Paden op het platteland"
+      },
+      {
+        "alt": "Historisch platteland bij de dorpen van de Culturele Driehoek",
+        "title": "Historisch platteland"
+      }
+    ]
   },
   {
     "slug": "cycling-trails",
@@ -77,6 +244,30 @@
     "seo": {
       "metaTitle": "Fietsroutes in Sri Lanka | Ervaringen | Hoi Sri Lanka",
       "metaDescription": "Fiets door het platteland van Sri Lanka met begeleide routes van Hai Sri Lanka, een gezinsvriendelijk tempo en schilderachtige hooglandwegen."
-    }
+    },
+    "highlights": [
+      "Begeleide paden door het groen",
+      "Gezinsvriendelijk tempo naar keuze",
+      "Schilderachtig platteland en wegen onder het bladerdak",
+      "Actieve balans tijdens luxereizen"
+    ],
+    "images": [
+      {
+        "alt": "Gezin fietst over een tropisch pad",
+        "title": "Fietsen met het gezin"
+      },
+      {
+        "alt": "Gasten tijdens een fietstocht",
+        "title": "Fietstocht"
+      },
+      {
+        "alt": "Hooglandlandschap voor actieve dagen",
+        "title": "Actief heuvelland"
+      },
+      {
+        "alt": "Landelijke landschappen langs de fietsroutes",
+        "title": "Landelijke routes"
+      }
+    ]
   }
 ]

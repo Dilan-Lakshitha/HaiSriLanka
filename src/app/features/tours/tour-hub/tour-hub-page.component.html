@@ -21,9 +21,9 @@
       </app-ui-container>
     </section>
 
-    <section class="tour-hub__tabs" appReveal aria-label="Tour categories">
+    <section class="tour-hub__tabs" appReveal [attr.aria-label]="'ui.tourCategories' | transloco">
       <app-ui-container>
-        <div class="tour-hub__tablist" role="tablist" aria-label="Multi-day or day tours">
+        <div class="tour-hub__tablist" role="tablist" [attr.aria-label]="'ui.tourLength' | transloco">
           <button
             type="button"
             role="tab"
@@ -52,7 +52,7 @@
 
         <div class="tour-hub__panel-head">
           <div>
-            <h2>{{ vm.listLabel }}</h2>
+            <h2>{{ vm.listLabel | transloco }}</h2>
             <p class="tour-hub__panel-meta">{{ 'common.toursReady' | transloco: { count: vm.activeTours.length } }}</p>
           </div>
           <a

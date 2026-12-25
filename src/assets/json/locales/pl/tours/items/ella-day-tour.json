@@ -48,7 +48,31 @@
   "itinerary": [
     {
       "title": "Wyżyny Elli i Elephant Transit Home",
-      "description": "Poranny odbiór i przejazd do Elli. Most Nine Arch, wędrówka Little Adam's Peak, wodospad Ravana Ella i Elephant Transit Home koło Udawalawe (wstęp nie jest wliczony). Powrót do hotelu wieczorem."
+      "description": "Poranny odbiór i przejazd do Elli. Most Nine Arch, wędrówka Little Adam's Peak, wodospad Ravana Ella i Elephant Transit Home koło Udawalawe (wstęp nie jest wliczony). Powrót do hotelu wieczorem.",
+      "highlights": [
+        "Nine Arch Bridge, spacer po wiadukcie i postój na zdjęcia",
+        "Little Adam’s Peak, łagodna wędrówka i widoki ze szczytu",
+        "Wodospad Ravana, przystanek przy drodze",
+        "Elephant Transit Home, karmienie słoniątek koło Udawalawe (bilety dodatkowo płatne)"
+      ],
+      "location": {
+        "region": "Prowincja Uva"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge nad herbacianą krainą Elli"
+        }
+      ],
+      "locations": [
+        "Nine Arch Bridge",
+        "Little Adam’s Peak",
+        "Wodospad Ravana w Elli",
+        "Elephant Transit Home"
+      ],
+      "optionalActivities": [
+        "Opcjonalnie: tyrolka Flying Ravana (opłata niewliczona)",
+        "Opcjonalnie: więcej czasu w punktach widokowych nad herbacianymi polami lub kawa w Elli"
+      ]
     }
   ],
   "faqs": [
@@ -66,7 +90,83 @@
     },
     {
       "question": "Jak liczone są ceny?",
-      "answer": "Stawki dotyczą prywatnego pojazdu i przewodnika: 1 osoba 240 $, 2 osoby 330 $, 3 osoby 420 $, 4 osoby 510 $, 5 osób 600 $ i 6 osób 690 $ łącznie. Rezerwacja online obejmuje 1 to 6 gości; dla 7 lub więcej wybierzcie 7+ albo napiszcie na WhatsApp."
+      "answer": "Stawki dotyczą prywatnego pojazdu i przewodnika: 1 osoba 240 $, 2 osoby 330 $, 3 osoby 420 $, 4 osoby 510 $, 5 osób 600 $ i 6 osób 690 $ łącznie. Rezerwacja online obejmuje od 1 do 6 gości; dla 7 lub więcej wybierzcie 7+ albo napiszcie na WhatsApp."
+    }
+  ],
+  "destinations": [
+    "Ella",
+    "Nine Arch Bridge",
+    "Udawalawe",
+    "Prowincja Uva"
+  ],
+  "route": [
+    {},
+    {
+      "name": "Little Adam’s Peak"
+    },
+    {
+      "name": "Wodospad Ravana w Elli"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Nine Arch Bridge w Elli podczas prywatnej wycieczki",
+    "title": "Jednodniowa wycieczka do Elli"
+  },
+  "gallery": [
+    {
+      "alt": "Rodzina odwiedza Nine Arch Bridge w Elli"
+    },
+    {
+      "alt": "Nine Arch Bridge nad plantacjami herbaty",
+      "title": "Wyżyny Elli"
+    },
+    {
+      "alt": "Wodospad Ravana koło Elli",
+      "title": "Wodospad Ravana w Elli"
+    },
+    {
+      "alt": "Plantacje herbaty koło Elli",
+      "title": "Kraina herbaty"
+    },
+    {
+      "alt": "Goście przy punkcie widokowym wodospadu Ravana podczas wycieczki do Elli",
+      "title": "Wodospad Ravana z gośćmi"
+    },
+    {
+      "alt": "Tyrolka Flying Ravana nad wzgórzami Elli",
+      "title": "Tyrolka Flying Ravana"
+    }
+  ],
+  "location": {
+    "region": "Prowincja Uva"
+  },
+  "images": [
+    {
+      "alt": "Wycieczka do Elli, Nine Arch Bridge",
+      "title": "Jednodniowa wycieczka do Elli"
+    }
+  ],
+  "includes": [
+    "Prywatny klimatyzowany samochód",
+    "Profesjonalny kierowca mówiący po angielsku",
+    "Odbiór i odwiezienie",
+    "Paliwo i opłaty parkingowe",
+    "Obsługa całodobowa",
+    "Darmowa woda butelkowana"
+  ],
+  "excludes": [
+    "Opłaty za wstęp",
+    "Obiad"
+  ],
+  "faq": [
+    {
+      "question": "Czy to prywatna wycieczka?",
+      "answer": "Tak. Wycieczka do Elli jest prywatna dla Twojej grupy, z własnym autem i kierowcą przewodnikiem."
+    },
+    {
+      "question": "Czy wstęp do Elephant Transit Home jest wliczony?",
+      "answer": "Nie. Bilety do ETH opłaca się na miejscu i nie są wliczone w cenę wycieczki."
     }
   ]
 }

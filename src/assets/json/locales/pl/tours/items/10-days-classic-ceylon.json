@@ -9,20 +9,20 @@
   "travelStyle": "Dzika przyroda",
   "highlights": [
     {
-      "title": "Sigiriya and Pidurangala climbs",
-      "description": "Two classic Cultural Triangle ascents with time for village life and optional Ayurveda."
+      "title": "Wejścia na Sigiriyę i Pidurangalę",
+      "description": "Dwa klasyczne wejścia w Trójkącie Kulturowym z czasem na życie wioski i opcjonalną ajurwedą."
     },
     {
-      "title": "Elephant safari in the dry zone",
-      "description": "Minneriya, Kaudulla, or Hurulu, seasonal herds on a private jeep outing."
+      "title": "Safari ze słoniami w strefie suchej",
+      "description": "Minneriya, Kaudulla lub Hurulu, sezonowe stada podczas prywatnej wyprawy jeepem."
     },
     {
-      "title": "Tea country, Horton Plains and Ella train",
-      "description": "Cool climate trekking, estate landscapes, and one of Sri Lanka’s most loved rail windows."
+      "title": "Kraina herbaty, Horton Plains i pociąg do Elli",
+      "description": "Trekking w chłodnym klimacie, krajobrazy plantacji i jeden z najbardziej lubianych odcinków kolejowych Sri Lanki."
     },
     {
-      "title": "Yala, Mirissa whales and Galle Fort",
-      "description": "Safari, whale watching, and Dutch ramparts before Kalutara and your final drop."
+      "title": "Yala, wieloryby z Mirissy i fort Galle",
+      "description": "Safari, obserwacja wielorybów i holenderskie mury przed Kalutarą i ostatnim transferem."
     }
   ],
   "included": [
@@ -45,50 +45,204 @@
   },
   "itinerary": [
     {
-      "title": "Lotnisko/Hotel to Sigiriya",
-      "description": "Udaj się w głąb lądu do Sigiriya, wejdź na Lwią Skałę i wybierz się na wycieczkę po wiosce, zanim zatrzymasz się na noc."
+      "title": "Lotnisko/Hotel → Sigiriya",
+      "description": "Udaj się w głąb lądu do Sigiriya, wejdź na Lwią Skałę i wybierz się na wycieczkę po wiosce, zanim zatrzymasz się na noc.",
+      "highlights": [
+        "Wejście na skałę Sigiriya",
+        "Wycieczka po wiosce"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Goście przy skale Sigiriya"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock lub podobny (HB)",
+      "locations": [
+        "Lotnisko / hotel",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigirija",
-      "description": "Widoki wschodu słońca z Pidurangala, safari na słoniach w Minneriya, Kaudulla lub Hurulu Eco Park i opcjonalny masaż ajurwedyjski."
+      "description": "Widoki wschodu słońca z Pidurangala, safari na słoniach w Minneriya, Kaudulla lub Hurulu Eco Park i opcjonalny masaż ajurwedyjski.",
+      "highlights": [
+        "Wejście na skałę Pidurangala",
+        "Wizyta w Minneriya / Kaudulla / ekoparku Hurulu",
+        "Masaż ajurwedyjski"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Słonie w ekoparku w Trójkącie Kulturowym"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock lub podobny (HB)"
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Opuść Trójkąt przez świątynię w jaskini Dambulla, zatrzymaj się w ogrodzie przypraw i muzeum klejnotów, a następnie wieczorem weź udział w tańcu kulturalnym Kandyan."
+      "title": "Sigiriya → Kandy",
+      "description": "Opuść Trójkąt przez świątynię w jaskini Dambulla, zatrzymaj się w ogrodzie przypraw i muzeum klejnotów, a następnie wieczorem weź udział w tańcu kulturalnym Kandyan.",
+      "highlights": [
+        "Świątynia w jaskiniach Dambulla",
+        "Ogród przypraw",
+        "Muzeum kamieni szlachetnych",
+        "Kandyjski taniec kulturowy"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Podróżni przy świątyni w jaskiniach Dambulla"
+        }
+      ],
+      "accommodation": "Hotel Topaz lub podobny (HB)"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Poranek w Świątyni Reliktu Zęba, następnie wspinaczka w kierunku wzgórz herbacianych z Wieżą Ambuluwawa, wizyta na plantacji i fabryce oraz wycieczka po mieście Nuwara Eliya."
+      "title": "Kandy → Nuwara Eliya",
+      "description": "Poranek w Świątyni Reliktu Zęba, następnie wspinaczka w kierunku wzgórz herbacianych z Wieżą Ambuluwawa, wizyta na plantacji i fabryce oraz wycieczka po mieście Nuwara Eliya.",
+      "highlights": [
+        "Świątynia Relikwii Zęba",
+        "Ambuluwawa Tower",
+        "Plantacja i fabryka herbaty",
+        "Zwiedzanie miasta"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Plantacje herbaty koło Nuwara Eliya",
+          "title": "Kraina herbaty"
+        }
+      ],
+      "accommodation": "Oakray Summer Hill Breeze lub podobny (HB)"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Wczesna wędrówka po Parku Narodowym Horton Plains, następnie kontynuacja malowniczego pociągu przez wzgórza do Ella."
+      "title": "Nuwara Eliya → Ella",
+      "description": "Wczesna wędrówka po Parku Narodowym Horton Plains, następnie kontynuacja malowniczego pociągu przez wzgórza do Ella.",
+      "highlights": [
+        "Trekking w Parku Narodowym Horton Plains",
+        "Podróż pociągiem"
+      ],
+      "location": {
+        "region": "Prowincja Uva"
+      },
+      "images": [
+        {
+          "alt": "Rodzina na wyżynach Elli"
+        }
+      ],
+      "accommodation": "La Ella Breeze lub podobny (HB)"
     },
     {
       "title": "Ela",
-      "description": "Relaksujący dzień w Elli, rano lekka wycieczka po mieście, potem czas wolny na odpoczynek na wzgórzach."
+      "description": "Relaksujący dzień w Elli, rano lekka wycieczka po mieście, potem czas wolny na odpoczynek na wzgórzach.",
+      "highlights": [
+        "Zwiedzanie miasta",
+        "Relaks do końca dnia"
+      ],
+      "location": {
+        "region": "Prowincja Uva"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge w Elli",
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze lub podobny (HB)"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Zejdź w stronę równin z postojem przy wodospadzie Ravana, a następnie popołudniowe lub wieczorne safari w Parku Narodowym Yala."
+      "title": "Ella → Yala",
+      "description": "Zejdź w stronę równin z postojem przy wodospadzie Ravana, a następnie popołudniowe lub wieczorne safari w Parku Narodowym Yala.",
+      "highlights": [
+        "Wodospad Ravana",
+        "Safari w Parku Narodowym Yala"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Safari przyrodnicze w Parku Narodowym Yala"
+        }
+      ],
+      "accommodation": "Chaarya Resort and Spa lub podobny (HB)",
+      "locations": [
+        "Ella",
+        "Wodospad Ravana",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Mirisa",
-      "description": "Dzień na wybrzeżu w Mirissa, obserwowanie wielorybów, snorkeling z wielorybami lub żółwiami morskimi, spływy kajakowe i czas na plaży."
+      "title": "Yala → Mirisa",
+      "description": "Dzień na wybrzeżu w Mirissa, obserwowanie wielorybów, snorkeling z wielorybami lub żółwiami morskimi, spływy kajakowe i czas na plaży.",
+      "highlights": [
+        "Obserwacja wielorybów w Mirissie",
+        "Snorkeling z wielorybami lub żółwiami morskimi",
+        "Kajaki",
+        "Relaks na plaży"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Plaże południowego wybrzeża koło Mirissy"
+        }
+      ],
+      "accommodation": "Mandara Resort lub podobny (HB)"
     },
     {
-      "title": "Mirissa to Galle to Kalutara",
-      "description": "Odkryj Fort Galle, odwiedź wylęgarnię żółwi i wybierz się na rejs łodzią Bentota przed noclegiem w Kalutara."
+      "title": "Z Mirissy do Galle i dalej do Kalutary",
+      "description": "Odkryj Fort Galle, odwiedź wylęgarnię żółwi i wybierz się na rejs łodzią Bentota przed noclegiem w Kalutara.",
+      "highlights": [
+        "Galle Fort",
+        "Wylęgarnia żółwi",
+        "Rejs łodzią w Bentocie"
+      ],
+      "location": {
+        "region": "Prowincja Zachodnia"
+      },
+      "images": [
+        {
+          "alt": "Rejs łodzią wzdłuż południowo zachodniego wybrzeża",
+          "title": "Rejs łodzią w Bentocie"
+        }
+      ],
+      "accommodation": "Kamili Beach Hotel lub podobny (HB)"
     },
     {
       "title": "Kalutara",
-      "description": "Wycieczka po Kolombo zgodna z harmonogramem, a następnie prywatny transport na lotnisko lub do hotelu."
+      "description": "Wycieczka po Kolombo zgodna z harmonogramem, a następnie prywatny transport na lotnisko lub do hotelu.",
+      "highlights": [
+        "Zwiedzanie Kolombo",
+        "Transfer na lotnisko / do hotelu"
+      ],
+      "location": {
+        "region": "Prowincja Zachodnia"
+      },
+      "images": [
+        {
+          "alt": "Kolombo przed wyjazdem na lotnisko"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Lotnisko / hotel"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Czy hotele oferują opcję niepełnego wyżywienia?",
-      "answer": "Tak. Noclegi obejmują opcję HB (niepełne wyżywienie) to śniadanie i kolacja wliczone w cenę to w wymienionych hotelach lub podobnych."
+      "answer": "Tak. Noclegi obejmują opcję HB (niepełne wyżywienie): śniadanie i kolacja wliczone w cenę, w wymienionych hotelach lub podobnych."
     },
     {
       "question": "Czy obserwowanie wielorybów jest sezonowe?",
@@ -97,6 +251,98 @@
     {
       "question": "Czy plan podróży można dostosować?",
       "answer": "Tak. Dostosowujemy tempo, hotele i doświadczenia do Twoich preferencji."
+    }
+  ],
+  "route": [
+    {
+      "name": "Lotnisko"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Klasyczne krajobrazy Cejlonu podczas dziesięciodniowej prywatnej wycieczki",
+    "title": "10 dni klasyczny Cejlon"
+  },
+  "gallery": [
+    {
+      "alt": "Goście przy skale Sigiriya"
+    },
+    {
+      "alt": "Podróżni z przewodnikiem przy świątyni w jaskiniach Dambulla",
+      "title": "Świątynia w jaskiniach Dambulla"
+    },
+    {
+      "alt": "Plantacje herbaty na wyżynach",
+      "title": "Kraina herbaty"
+    },
+    {
+      "alt": "Rodzina odwiedza Nine Arch Bridge w Elli"
+    },
+    {
+      "alt": "Stado słoni widziane z jeepa safari"
+    },
+    {
+      "alt": "Plaże południowego wybrzeża koło Mirissy",
+      "title": "Wybrzeże Mirissy"
+    },
+    {
+      "alt": "Goście na safari łodzią po namorzynach",
+      "title": "Safari łodzią"
+    },
+    {
+      "alt": "Rodzina podczas przejażdżki traktorem po wiosce na Sri Lance",
+      "title": "Wycieczka po wiosce"
+    },
+    {
+      "alt": "Słonie kąpiące się w rzece na Sri Lance",
+      "title": "Słonie nad rzeką"
+    },
+    {
+      "alt": "Fort Galle na południowym wybrzeżu"
+    }
+  ],
+  "location": {
+    "region": "Cała wyspa"
+  },
+  "images": [
+    {
+      "alt": "10 dni klasyczny Cejlon",
+      "title": "10 dni klasyczny Cejlon"
+    }
+  ],
+  "includes": [
+    "Prywatny klimatyzowany samochód",
+    "Profesjonalny kierowca mówiący po angielsku",
+    "Nocleg i wyżywienie kierowcy",
+    "Odbiór i odwiezienie",
+    "Paliwo i opłaty parkingowe",
+    "Obsługa całodobowa",
+    "Darmowa woda butelkowana",
+    "Hotel 4 gwiazdkowy z dwoma posiłkami dziennie"
+  ],
+  "excludes": [
+    "Opłaty za wstęp",
+    "Obiad"
+  ],
+  "faq": [
+    {
+      "question": "Czy hotele są z dwoma posiłkami dziennie?",
+      "answer": "Tak. Noclegi są z dwoma posiłkami (HB), śniadaniem i kolacją, w wymienionych lub podobnych hotelach."
+    },
+    {
+      "question": "Czy obserwacja wielorybów zależy od sezonu?",
+      "answer": "Obserwacja wielorybów w Mirissie jest zwykle najlepsza od listopada do kwietnia. Poza sezonem proponujemy snorkeling z żółwiami morskimi lub inne atrakcje na wybrzeżu."
+    },
+    {
+      "question": "Czy można dostosować plan podróży?",
+      "answer": "Tak. Dopasowujemy tempo, hotele i atrakcje do Twoich preferencji."
     }
   ]
 }

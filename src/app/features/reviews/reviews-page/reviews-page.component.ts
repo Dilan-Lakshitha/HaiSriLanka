@@ -16,10 +16,11 @@ import { BreadcrumbComponent } from '../../../shared/components/breadcrumb/bread
 import { ElfsightReviewsComponent } from '../../../shared/components/elfsight-reviews/elfsight-reviews.component';
 import { UiButtonComponent } from '../../../shared/ui/button/ui-button.component';
 import { UiContainerComponent } from '../../../shared/ui/container/ui-container.component';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 const HERO_IMAGE: ImageAsset = {
   src: '/assets/images/hero/carousel-king-coconut.png',
-  alt: 'Guests enjoying a Sri Lanka journey with Hai Sri Lanka',
+  alt: 'ui.altReviews',
   title: 'Guest experiences',
   width: 1920,
   height: 1080,
@@ -29,6 +30,7 @@ const HERO_IMAGE: ImageAsset = {
   selector: 'app-reviews-page',
   standalone: true,
   imports: [
+    TranslocoPipe,
     AsyncPipe,
     NgOptimizedImage,
     RouterLink,

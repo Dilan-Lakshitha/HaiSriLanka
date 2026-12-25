@@ -7,7 +7,12 @@
     "seo": {
       "metaTitle": "Mejor época para visitar Sri Lanka | Guía de viaje | hai sri lanka",
       "metaDescription": "Conozca cuál es el mejor momento para visitar Sri Lanka según la región, los monzones, las playas, las tierras altas y la vida silvestre de Hai Sri Lanka Tours."
-    }
+    },
+    "images": [
+      {
+        "alt": "Costa tropical de Sri Lanka para planificar según la temporada"
+      }
+    ]
   },
   {
     "slug": "what-to-pack-for-sri-lanka",
@@ -17,7 +22,12 @@
     "seo": {
       "metaTitle": "Qué empacar para Sri Lanka | hai sri lanka",
       "metaDescription": "Empacar elementos esenciales para templos, tierras altas, safaris y viajes a la playa en Sri Lanka."
-    }
+    },
+    "images": [
+      {
+        "alt": "Lo esencial para un viaje a Sri Lanka"
+      }
+    ]
   },
   {
     "slug": "why-private-tours-matter",
@@ -27,7 +37,12 @@
     "seo": {
       "metaTitle": "Por qué son importantes los tours privados en Sri Lanka | hai sri lanka",
       "metaDescription": "Descubra por qué los tours privados en Sri Lanka ofrecen mejor ritmo, privacidad y flexibilidad."
-    }
+    },
+    "images": [
+      {
+        "alt": "Viaje privado por la Sri Lanka más pintoresca"
+      }
+    ]
   },
   {
     "slug": "ella-nine-arch-bridge-guide",
@@ -37,7 +52,12 @@
     "seo": {
       "metaTitle": "Guía del puente Ella y Nueve Arcos | Diario | hai sri lanka",
       "metaDescription": "Planifique Ella y el Puente de los Nueve Arcos con el ritmo de las tierras altas de Hai Sri Lanka, la región del té y consejos sobre rutas privadas."
-    }
+    },
+    "images": [
+      {
+        "alt": "Nine Arch Bridge en la región del té de Ella"
+      }
+    ]
   },
   {
     "slug": "yala-safari-tips-private-jeep",
@@ -47,7 +67,12 @@
     "seo": {
       "metaTitle": "Consejos para el safari de Yala | Guía privado en jeep | hai sri lanka",
       "metaDescription": "Consejos prácticos del safari de Yala para mañanas privadas en jeep, paseo, embalaje y etiqueta de vida silvestre desde Hai Sri Lanka."
-    }
+    },
+    "images": [
+      {
+        "alt": "Paisaje salvaje del Parque Nacional de Yala"
+      }
+    ]
   },
   {
     "slug": "temple-etiquette-sri-lanka",
@@ -57,6 +82,11 @@
     "seo": {
       "metaTitle": "Etiqueta del templo en Sri Lanka | Diario | hai sri lanka",
       "metaDescription": "Una guía respetuosa sobre la etiqueta del templo en Sri Lanka, la fotografía y el ritmo tranquilo para las visitas a lugares sagrados."
-    }
+    },
+    "images": [
+      {
+        "alt": "Arquitectura de templos en Kandy, Sri Lanka"
+      }
+    ]
   }
 ]

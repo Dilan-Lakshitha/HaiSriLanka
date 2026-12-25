@@ -26,19 +26,19 @@ export type InfoPageKind = 'about' | 'privacy' | 'terms';
 const HERO: Record<InfoPageKind, ImageAsset> = {
   about: {
     src: '/assets/images/hero/carousel-guest-moments.webp',
-    alt: 'Guests traveling in Sri Lanka with Hai Sri Lanka Tours',
+    alt: 'ui.altAbout',
     width: 1920,
     height: 1080,
   },
   privacy: {
     src: '/assets/images/destinations/colombo.webp',
-    alt: 'Colombo waterfront, Sri Lanka',
+    alt: 'ui.altPrivacy',
     width: 1600,
     height: 900,
   },
   terms: {
     src: '/assets/images/destinations/galle.webp',
-    alt: 'Galle Fort coastline, Sri Lanka',
+    alt: 'ui.altTerms',
     width: 1400,
     height: 1050,
   },

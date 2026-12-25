@@ -10,19 +10,19 @@
   "highlights": [
     {
       "title": "Sigiriya or Pidurangala",
-      "description": "Climb Lion Rock or the quieter Pidurangala ridge, with village life or an elephant safari option in the Cultural Triangle."
+      "description": "Wejdź na Lwią Skałę lub spokojniejszy grzbiet Pidurangala, z życiem wioski lub safari ze słoniami w Trójkącie Kulturowym."
     },
     {
-      "title": "Dambulla, spice and Kandy culture",
-      "description": "Cave temples, a spice garden stop, and a Kandyan cultural evening as you travel into the hill capital."
+      "title": "Dambulla, przyprawy i kultura Kandy",
+      "description": "Świątynie w jaskiniach, przystanek w ogrodzie przypraw i wieczór kultury kandyjskiej w drodze do stolicy wzgórz."
     },
     {
-      "title": "Temple of the Tooth, tea and Ella",
-      "description": "Sacred Kandy, tea country roads, and arrival in Ella’s cool highlands."
+      "title": "Świątynia Zęba, herbata i Ella",
+      "description": "Święte Kandy, drogi przez krainę herbaty i przyjazd do chłodnych wyżyn Elli."
     },
     {
-      "title": "Train, Yala and the south coast",
-      "description": "A scenic rail segment, Yala safari, then Mirissa, Galle Fort, and Bentota to close the circuit."
+      "title": "Pociąg, Yala i południowe wybrzeże",
+      "description": "Malowniczy odcinek kolejowy, safari w Yala, a na koniec Mirissa, fort Galle i Bentota."
     }
   ],
   "included": [
@@ -45,24 +45,116 @@
   },
   "itinerary": [
     {
-      "title": "BIA / Hotel to Sigiriya",
-      "description": "Udaj się w głąb lądu do Sigiriya na wycieczkę po wiosce lub safari na słoniach w Minneriya, Kaudulla lub Hurulu Eco Park, a także Pidurangala lub Lion Rock."
+      "title": "Lotnisko BIA / hotel do Sigiriyi",
+      "description": "Udaj się w głąb lądu do Sigiriya na wycieczkę po wiosce lub safari na słoniach w Minneriya, Kaudulla lub Hurulu Eco Park, a także Pidurangala lub Lion Rock.",
+      "highlights": [
+        "Wycieczka po wiosce lub safari w Minneriya / Kaudulla / ekoparku",
+        "Skała Pidurangala / Lwia Skała"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Goście przy skale Sigiriya"
+        }
+      ],
+      "accommodation": "Hotel w Sigiriyi",
+      "locations": [
+        "Lotnisko BIA / hotel",
+        "Sigiriya"
+      ]
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Opuść Trójkąt przez Świątynię Jaskini Dambulla i Ogród Przypraw Matale, następnie odwiedź muzeum klejnotów i wieczorem weź udział w tańcu kulturalnym Kandyan."
+      "title": "Sigiriya → Kandy",
+      "description": "Opuść Trójkąt przez Świątynię Jaskini Dambulla i Ogród Przypraw Matale, następnie odwiedź muzeum klejnotów i wieczorem weź udział w tańcu kulturalnym Kandyan.",
+      "highlights": [
+        "Zwiedzanie świątyni w jaskiniach Dambulla",
+        "Ogród przypraw w Matale",
+        "Muzeum kamieni szlachetnych",
+        "Taniec kulturowy w Kandy"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Podróżni przy świątyni w jaskiniach Dambulla"
+        }
+      ],
+      "accommodation": "Hotel w Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Rano w Świątyni Reliktu Zęba, następnie udaj się do krainy herbaty, aby odwiedzić plantację i fabrykę przed wycieczką po mieście Ella."
+      "title": "Kandy → Ella",
+      "description": "Rano w Świątyni Reliktu Zęba, następnie udaj się do krainy herbaty, aby odwiedzić plantację i fabrykę przed wycieczką po mieście Ella.",
+      "highlights": [
+        "Świątynia Relikwii Zęba",
+        "Wizyta na plantacji i w fabryce herbaty",
+        "Zwiedzanie Elli"
+      ],
+      "location": {
+        "region": "Prowincja Uva"
+      },
+      "images": [
+        {
+          "alt": "Rodzina przy Nine Arch Bridge w Elli"
+        }
+      ],
+      "accommodation": "Hotel w Elli",
+      "locations": [
+        "Kandy",
+        "Kraina herbaty",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Przejedź malowniczym pociągiem przez wzgórza, zatrzymaj się przy wodospadzie Ravana, a następnie jedź do Yala na safari w parku narodowym."
+      "title": "Ella → Yala",
+      "description": "Przejedź malowniczym pociągiem przez wzgórza, zatrzymaj się przy wodospadzie Ravana, a następnie jedź do Yala na safari w parku narodowym.",
+      "highlights": [
+        "Podróż pociągiem",
+        "Wodospad Ravana",
+        "Safari w Parku Narodowym Yala"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Safari przyrodnicze w Parku Narodowym Yala"
+        }
+      ],
+      "accommodation": "Hotel w Yala",
+      "locations": [
+        "Ella",
+        "Wodospad Ravana",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Wysiadaj",
-      "description": "Finał na wybrzeżu z obserwacją delfinów i wielorybów Mirissy, fortem w Galle Dutch, wylęgarnią żółwi i safari łodzią Bentota przed transferem do hotelu lub na lotnisko."
+      "title": "Yala → Wysiadaj",
+      "description": "Finał na wybrzeżu z obserwacją delfinów i wielorybów Mirissy, fortem w Galle Dutch, wylęgarnią żółwi i safari łodzią Bentota przed transferem do hotelu lub na lotnisko.",
+      "highlights": [
+        "Obserwacja delfinów i wielorybów w Mirissie",
+        "Galle Dutch Fort",
+        "Wylęgarnia żółwi",
+        "Safari łodzią w Bentocie",
+        "Transfer do hotelu / na lotnisko"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Safari łodzią wzdłuż południowego wybrzeża",
+          "title": "Safari łodzią w Bentocie"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotel / lotnisko"
+      ]
     }
   ],
   "faqs": [
@@ -73,6 +165,87 @@
     {
       "question": "Czy obserwowanie wielorybów jest sezonowe?",
       "answer": "Obserwowanie delfinów i wielorybów w Mirissa jest zazwyczaj najlepsze od listopada do kwietnia. Poza sezonem sugerujemy inne nadmorskie alternatywy."
+    }
+  ],
+  "route": [
+    {
+      "name": "Lotnisko"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Skała Sigiriya podczas pięciodniowej prywatnej podróży po Sri Lance",
+    "title": "4 noce 5 dni"
+  },
+  "gallery": [
+    {},
+    {
+      "alt": "Podróżni przy świątyni w jaskiniach Dambulla w drodze do Kandy"
+    },
+    {
+      "alt": "Rodzina przy Nine Arch Bridge w Elli"
+    },
+    {
+      "alt": "Safari przyrodnicze w Parku Narodowym Yala"
+    },
+    {
+      "alt": "Safari łodzią na południowym wybrzeżu koło Galle i Bentoty",
+      "title": "Południowe wybrzeże"
+    },
+    {
+      "alt": "Goście kąpią słonia w rzece",
+      "title": "Spotkanie ze słoniami"
+    },
+    {
+      "alt": "Słonie kąpiące się w rzece na Sri Lance",
+      "title": "Słonie nad rzeką"
+    },
+    {
+      "alt": "Rodzina podczas przejażdżki traktorem po wiosce na Sri Lance",
+      "title": "Wycieczka po wiosce"
+    },
+    {
+      "alt": "Goście i przewodnik uśmiechnięci w tuk tuku",
+      "title": "Chwile w tuk tuku"
+    }
+  ],
+  "location": {
+    "region": "Cała wyspa"
+  },
+  "images": [
+    {
+      "alt": "4 noce 5 dni",
+      "title": "4 noce 5 dni"
+    }
+  ],
+  "includes": [
+    "Prywatny klimatyzowany samochód",
+    "Profesjonalny kierowca mówiący po angielsku",
+    "Nocleg i wyżywienie kierowcy",
+    "Odbiór i odwiezienie",
+    "Paliwo i opłaty parkingowe",
+    "Obsługa całodobowa",
+    "Darmowa woda butelkowana",
+    "Hotel 4 gwiazdkowy z dwoma posiłkami dziennie"
+  ],
+  "excludes": [
+    "Opłaty za wstęp",
+    "Obiad"
+  ],
+  "faq": [
+    {
+      "question": "Czy można dostosować plan podróży?",
+      "answer": "Tak. Dopasowujemy tempo, hotele i atrakcje do Twoich preferencji, na przykład wybór między wycieczką po wiosce a safari ze słoniami pierwszego dnia."
+    },
+    {
+      "question": "Czy obserwacja wielorybów zależy od sezonu?",
+      "answer": "Obserwacja delfinów i wielorybów w Mirissie jest zwykle najlepsza od listopada do kwietnia. Poza sezonem proponujemy inne atrakcje na wybrzeżu."
     }
   ]
 }

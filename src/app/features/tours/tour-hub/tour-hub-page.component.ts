@@ -82,7 +82,7 @@ export class TourHubPageComponent implements OnInit {
         lang,
         detailPath: tab === 'day' ? 'day-tour' : 'multi-day-tour',
         listPath: tab === 'day' ? 'day-tours' : 'multi-day-tours',
-        listLabel: tab === 'day' ? 'Day Tours' : 'Multi-Day Tours',
+        listLabel: tab === 'day' ? 'nav.dayTours' : 'nav.multiDayTours',
       };
     }),
     tap((vm) => this.applySeo(vm)),

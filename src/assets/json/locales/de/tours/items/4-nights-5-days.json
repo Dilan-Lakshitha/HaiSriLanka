@@ -1,28 +1,28 @@
 {
   "title": "5-tägiges Dreieck zur Küste mit 4 STERNE Hotels und privatem Transport",
-  "seoTitle": "5-tägiges Dreieck zur Küste mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+  "seoTitle": "5-tägiges Dreieck zur Küste mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
   "metaDescription": "Private 5-tägige Sri Lanka Tour: Sigiriya, Kandy, Ella, Yala Safari, Mirissa Walbeobachtung, Galle Fort und Bentota.",
-  "shortDescription": "Von Sigiriya nach Mirissa in fünf Tagen to Kultur, Teehügel, Safari und Küste mit 4 Sterne Hotels und privatem Transport.",
-  "overview": "Eine fünftägige Privatreise von Sigiriya und dem Kulturdreieck über Kandy und Ella nach Yala. Erklimmen Sie den Löwenfelsen oder Pidurangala, genießen Sie Dorf- oder Elefantensafaris und reisen Sie ins Teeland und in die Hügel.\nBeenden Sie Ihren Ausflug an der Südküste mit der Beobachtung von Delfinen und Walen in Mirissa, dem Galle Dutch Fort, einer Schildkrötenaufzuchtstation und einer Bentota Bootssafari vor Ihrem Hotel- oder Flughafentransfer to eine ausgewogene Mischung aus Kultur, Tierwelt und Küste.",
-  "description": "Eine fünftägige Privatreise von Sigiriya und dem Kulturdreieck über Kandy und Ella nach Yala. Erklimmen Sie den Löwenfelsen oder Pidurangala, genießen Sie Dorf- oder Elefantensafaris und reisen Sie ins Teeland und in die Hügel.\nBeenden Sie Ihren Ausflug an der Südküste mit der Beobachtung von Delfinen und Walen in Mirissa, dem Galle Dutch Fort, einer Schildkrötenaufzuchtstation und einer Bentota Bootssafari vor Ihrem Hotel- oder Flughafentransfer to eine ausgewogene Mischung aus Kultur, Tierwelt und Küste.",
+  "shortDescription": "Von Sigiriya nach Mirissa in fünf Tagen, Kultur, Teehügel, Safari und Küste mit 4 Sterne Hotels und privatem Transport.",
+  "overview": "Eine fünftägige Privatreise von Sigiriya und dem Kulturdreieck über Kandy und Ella nach Yala. Erklimmen Sie den Löwenfelsen oder Pidurangala, genießen Sie Dorf- oder Elefantensafaris und reisen Sie ins Teeland und in die Hügel.\nBeenden Sie Ihren Ausflug an der Südküste mit der Beobachtung von Delfinen und Walen in Mirissa, dem Galle Dutch Fort, einer Schildkrötenaufzuchtstation und einer Bentota Bootssafari vor Ihrem Hotel- oder Flughafentransfer, eine ausgewogene Mischung aus Kultur, Tierwelt und Küste.",
+  "description": "Eine fünftägige Privatreise von Sigiriya und dem Kulturdreieck über Kandy und Ella nach Yala. Erklimmen Sie den Löwenfelsen oder Pidurangala, genießen Sie Dorf- oder Elefantensafaris und reisen Sie ins Teeland und in die Hügel.\nBeenden Sie Ihren Ausflug an der Südküste mit der Beobachtung von Delfinen und Walen in Mirissa, dem Galle Dutch Fort, einer Schildkrötenaufzuchtstation und einer Bentota Bootssafari vor Ihrem Hotel- oder Flughafentransfer, eine ausgewogene Mischung aus Kultur, Tierwelt und Küste.",
   "duration": "5 Tage / 4 Nächte",
   "travelStyle": "Kultur",
   "highlights": [
     {
       "title": "Sigiriya or Pidurangala",
-      "description": "Climb Lion Rock or the quieter Pidurangala ridge, with village life or an elephant safari option in the Cultural Triangle."
+      "description": "Besteigen Sie den Löwenfelsen oder den ruhigeren Pidurangala Grat, mit Dorfleben oder einer Elefantensafari im Kulturdreieck."
     },
     {
-      "title": "Dambulla, spice and Kandy culture",
-      "description": "Cave temples, a spice garden stop, and a Kandyan cultural evening as you travel into the hill capital."
+      "title": "Dambulla, Gewürze und Kultur in Kandy",
+      "description": "Höhlentempel, ein Halt im Gewürzgarten und ein Kandy Kulturabend auf dem Weg in die Hauptstadt des Berglands."
     },
     {
-      "title": "Temple of the Tooth, tea and Ella",
-      "description": "Sacred Kandy, tea country roads, and arrival in Ella’s cool highlands."
+      "title": "Zahntempel, Tee und Ella",
+      "description": "Das heilige Kandy, Straßen durch das Teeland und Ankunft im kühlen Hochland von Ella."
     },
     {
-      "title": "Train, Yala and the south coast",
-      "description": "A scenic rail segment, Yala safari, then Mirissa, Galle Fort, and Bentota to close the circuit."
+      "title": "Zug, Yala und die Südküste",
+      "description": "Eine malerische Zugstrecke, Yala Safari, dann Mirissa, Galle Fort und Bentota als Abschluss der Rundreise."
     }
   ],
   "included": [
@@ -40,39 +40,212 @@
     "Mittagessen"
   ],
   "seo": {
-    "metaTitle": "5-tägiges Dreieck zur Küste mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+    "metaTitle": "5-tägiges Dreieck zur Küste mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
     "metaDescription": "Private 5-tägige Sri Lanka Tour: Sigiriya, Kandy, Ella, Yala Safari, Mirissa Walbeobachtung, Galle Fort und Bentota."
   },
   "itinerary": [
     {
-      "title": "BIA / Hotel to Sigiriya",
-      "description": "Reisen Sie landeinwärts nach Sigiriya für eine Dorfrundfahrt oder Elefantensafari in Minneriya, Kaudulla oder dem Hurulu Eco Park sowie in Pidurangala oder Lion Rock."
+      "title": "Flughafen BIA / Hotel nach Sigiriya",
+      "description": "Reisen Sie landeinwärts nach Sigiriya für eine Dorfrundfahrt oder Elefantensafari in Minneriya, Kaudulla oder dem Hurulu Eco Park sowie in Pidurangala oder Lion Rock.",
+      "highlights": [
+        "Dorftour oder Safari in Minneriya / Kaudulla / Ökopark",
+        "Pidurangala Felsen / Löwenfelsen"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Gäste nahe dem Sigiriya Felsen"
+        }
+      ],
+      "accommodation": "Hotel in Sigiriya",
+      "locations": [
+        "Flughafen BIA / Hotel",
+        "Sigiriya"
+      ]
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Verlassen Sie das Dreieck über den Dambulla Höhlentempel und den Matale Gewürzgarten, besuchen Sie anschließend ein Edelsteinmuseum und genießen Sie abends einen kulturellen Tanz aus Kandy."
+      "title": "Von Sigiriya nach Kandy",
+      "description": "Verlassen Sie das Dreieck über den Dambulla Höhlentempel und den Matale Gewürzgarten, besuchen Sie anschließend ein Edelsteinmuseum und genießen Sie abends einen kulturellen Tanz aus Kandy.",
+      "highlights": [
+        "Besuch des Dambulla Höhlentempels",
+        "Gewürzgarten Matale",
+        "Edelsteinmuseum",
+        "Kandy Kulturtanz"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Reisende am Dambulla Höhlentempel"
+        }
+      ],
+      "accommodation": "Hotel in Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Morgens besuchen Sie den Tempel der Zahnreliquie und begeben sich dann ins Teeland für eine Plantagen- und Fabrikbesichtigung, bevor Sie eine Stadtrundfahrt durch Ella unternehmen."
+      "title": "Von Kandy nach Ella",
+      "description": "Morgens besuchen Sie den Tempel der Zahnreliquie und begeben sich dann ins Teeland für eine Plantagen- und Fabrikbesichtigung, bevor Sie eine Stadtrundfahrt durch Ella unternehmen.",
+      "highlights": [
+        "Tempel der Zahnreliquie",
+        "Besuch von Teeplantage und Teefabrik",
+        "Stadtrundfahrt Ella"
+      ],
+      "location": {
+        "region": "Provinz Uva"
+      },
+      "images": [
+        {
+          "alt": "Familie an der Nine Arch Bridge in Ella"
+        }
+      ],
+      "accommodation": "Hotel in Ella",
+      "locations": [
+        "Kandy",
+        "Teeland",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Fahren Sie mit dem malerischen Zug durch die Hügel, machen Sie eine Pause an den Ravana Wasserfällen und fahren Sie dann weiter nach Yala für eine Safari im Nationalpark."
+      "title": "Von Ella nach Yala",
+      "description": "Fahren Sie mit dem malerischen Zug durch die Hügel, machen Sie eine Pause an den Ravana Wasserfällen und fahren Sie dann weiter nach Yala für eine Safari im Nationalpark.",
+      "highlights": [
+        "Zugfahrt",
+        "Ravana Wasserfall",
+        "Safari im Yala Nationalpark"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Wildtiersafari im Yala Nationalpark"
+        }
+      ],
+      "accommodation": "Hotel in Yala",
+      "locations": [
+        "Ella",
+        "Ravana Fälle",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Absetzen",
-      "description": "Küstenfinale mit Delfin- und Walbeobachtung in Mirissa, Galle Dutch Fort, einer Schildkrötenbrutstätte und einer Bentota Bootssafari, bevor Sie zu Ihrem Hotel oder zum Flughafen zurückgebracht werden."
+      "title": "Von Yala nach Absetzen",
+      "description": "Küstenfinale mit Delfin- und Walbeobachtung in Mirissa, Galle Dutch Fort, einer Schildkrötenbrutstätte und einer Bentota Bootssafari, bevor Sie zu Ihrem Hotel oder zum Flughafen zurückgebracht werden.",
+      "highlights": [
+        "Delfin und Walbeobachtung in Mirissa",
+        "Galle Dutch Fort",
+        "Schildkrötenstation",
+        "Bootssafari in Bentota",
+        "Transfer zum Hotel / Flughafen"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Bootssafari an der Südküste",
+          "title": "Bootssafari in Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotel / Flughafen"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kann die Reiseroute individuell angepasst werden?",
-      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse to zum Beispiel eine Dorftour oder eine Elefantensafari am ersten Tag to an Ihre Vorlieben an."
+      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse, zum Beispiel eine Dorftour oder eine Elefantensafari am ersten Tag, an Ihre Vorlieben an."
     },
     {
       "question": "Ist Walbeobachtung saisonabhängig?",
       "answer": "Die Delfin- und Walbeobachtung in Mirissa ist in der Regel von November bis April am besten. Außerhalb der Hauptsaison empfehlen wir andere Küstenalternativen."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flughafen"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Sigiriya Felsen auf einer fünftägigen privaten Sri Lanka Reise",
+    "title": "4 Nächte 5 Tage"
+  },
+  "gallery": [
+    {},
+    {
+      "alt": "Reisende am Dambulla Höhlentempel auf dem Weg nach Kandy"
+    },
+    {
+      "alt": "Familie an der Nine Arch Bridge in Ella"
+    },
+    {
+      "alt": "Wildtiersafari im Yala Nationalpark"
+    },
+    {
+      "alt": "Bootssafari an der Südküste bei Galle und Bentota",
+      "title": "Südküste"
+    },
+    {
+      "alt": "Gäste baden einen Elefanten im Fluss",
+      "title": "Elefantenerlebnis"
+    },
+    {
+      "alt": "Elefanten beim Baden in einem Fluss in Sri Lanka",
+      "title": "Elefanten am Fluss"
+    },
+    {
+      "alt": "Familie bei einer Traktorfahrt durchs Dorf in Sri Lanka",
+      "title": "Dorftour"
+    },
+    {
+      "alt": "Gäste und Guide lächeln im Tuk Tuk",
+      "title": "Tuk Tuk Momente"
+    }
+  ],
+  "location": {
+    "region": "Auf der ganzen Insel"
+  },
+  "images": [
+    {
+      "alt": "4 Nächte 5 Tage",
+      "title": "4 Nächte 5 Tage"
+    }
+  ],
+  "includes": [
+    "Klimatisierter Privatwagen",
+    "Englischsprachiger professioneller Fahrer",
+    "Unterkunft und Verpflegung des Fahrers",
+    "Abholung und Rücktransfer",
+    "Kraftstoff und Parkgebühren",
+    "Service rund um die Uhr",
+    "Kostenloses Flaschenwasser",
+    "4 Sterne Hotel mit Halbpension"
+  ],
+  "excludes": [
+    "Eintrittsgelder",
+    "Mittagessen"
+  ],
+  "faq": [
+    {
+      "question": "Kann die Reiseroute angepasst werden?",
+      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse an Ihre Wünsche an, zum Beispiel die Wahl zwischen Dorftour und Elefantensafari an Tag 1."
+    },
+    {
+      "question": "Ist die Walbeobachtung saisonabhängig?",
+      "answer": "Delfin und Walbeobachtung in Mirissa ist meist von November bis April am besten. Außerhalb der Hauptsaison empfehlen wir andere Alternativen an der Küste."
     }
   ]
 }

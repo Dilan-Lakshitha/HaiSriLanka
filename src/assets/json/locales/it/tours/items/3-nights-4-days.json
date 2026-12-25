@@ -9,20 +9,20 @@
   "travelStyle": "Cultura",
   "highlights": [
     {
-      "title": "Pinnawala and Kandy evening",
-      "description": "A cultural first day toward the hills, with time for Pinnawala and a Kandy evening of lake views and a traditional dance show."
+      "title": "Pinnawala e serata a Kandy",
+      "description": "Un primo giorno culturale verso le colline, con tempo per Pinnawala e una serata a Kandy tra vista sul lago e spettacolo di danza tradizionale."
     },
     {
-      "title": "Temple of the Tooth and tea country",
-      "description": "Visit the sacred temple in Kandy, then climb into tea estates and highland scenery on the way toward Ella."
+      "title": "Tempio del Dente e regione del tè",
+      "description": "Visitate il tempio sacro di Kandy, poi salite tra piantagioni di tè e paesaggi d’altura verso Ella."
     },
     {
-      "title": "Scenic train and Yala safari",
-      "description": "A hill country train window, Ravana Falls, and a jeep safari in Yala for leopards, elephants, and wild coast scrub."
+      "title": "Treno panoramico e safari a Yala",
+      "description": "Un finestrino sul treno delle colline, le cascate di Ravana e un safari in jeep a Yala tra leopardi, elefanti e macchia costiera selvaggia."
     },
     {
-      "title": "South coast finale",
-      "description": "Mirissa whale watching, Galle Fort, a turtle hatchery, and Bentota before your hotel or airport drop."
+      "title": "Finale sulla costa sud",
+      "description": "Avvistamento delle balene a Mirissa, forte di Galle, un centro per tartarughe e Bentota prima del trasferimento in hotel o aeroporto."
     }
   ],
   "included": [
@@ -45,20 +45,95 @@
   },
   "itinerary": [
     {
-      "title": "Aeroporto/Hotel to Kandy",
-      "description": "Viaggia nell'entroterra verso Kandy con le classiche soste culturali: elefanti a Pinnawala, profumi del giardino delle spezie, viste sul lago e una serata di danza Kandyan."
+      "title": "Aeroporto/Hotel → Kandy",
+      "description": "Viaggia nell'entroterra verso Kandy con le classiche soste culturali: elefanti a Pinnawala, profumi del giardino delle spezie, viste sul lago e una serata di danza Kandyan.",
+      "highlights": [
+        "Orfanotrofio degli elefanti di Pinnawala",
+        "Giardino delle spezie",
+        "Strada del lago superiore",
+        "Danza culturale di Kandy",
+        "Museo delle gemme"
+      ],
+      "location": {
+        "region": "Provincia Centrale"
+      },
+      "images": [
+        {
+          "alt": "Ospiti durante un’esperienza con gli elefanti vicino a Kandy"
+        }
+      ],
+      "accommodation": "Hotel a Kandy"
     },
     {
       "title": "Kandy Ella",
-      "description": "Mattinata al Tempio della Reliquia del Dente, poi addentratevi nella regione del tè con una visita alla fabbrica prima di stabilirvi a Ella per un tranquillo tour della città."
+      "description": "Mattinata al Tempio della Reliquia del Dente, poi addentratevi nella regione del tè con una visita alla fabbrica prima di stabilirvi a Ella per un tranquillo tour della città.",
+      "highlights": [
+        "Tempio della Reliquia del Dente",
+        "Visita alla fabbrica di tè",
+        "Tour di Ella"
+      ],
+      "location": {
+        "region": "Provincia di Uva"
+      },
+      "images": [
+        {
+          "alt": "Famiglia al Nine Arch Bridge di Ella"
+        }
+      ],
+      "accommodation": "Hotel a Ella",
+      "locations": [
+        "Kandy",
+        "Regione del tè",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Viaggia sul treno panoramico attraverso le colline, fai una pausa alle Ravana Falls, quindi prosegui per Yala per un safari pomeridiano o serale nel parco nazionale."
+      "title": "Da Ella a Yala",
+      "description": "Viaggia sul treno panoramico attraverso le colline, fai una pausa alle Ravana Falls, quindi prosegui per Yala per un safari pomeridiano o serale nel parco nazionale.",
+      "highlights": [
+        "Viaggio in treno",
+        "Cascate di Ravana",
+        "Safari nel Parco Nazionale di Yala"
+      ],
+      "location": {
+        "region": "Provincia Meridionale"
+      },
+      "images": [
+        {
+          "alt": "Branco di elefanti visto da una jeep da safari a Yala"
+        }
+      ],
+      "accommodation": "Hotel a Yala / Tissamaharama",
+      "locations": [
+        "Ella",
+        "Cascate di Ravana",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Bentota to Hotel/Aeroporto",
-      "description": "Finale costiero lungo il sud: osservazione delle balene a Mirissa o snorkeling con balene o tartarughe marine, Forte di Galle, un vivaio di tartarughe e un safari in barca a Bentota prima del trasferimento in hotel o aeroporto."
+      "title": "Yala → Bentota → Hotel/Aeroporto",
+      "description": "Finale costiero lungo il sud: osservazione delle balene a Mirissa o snorkeling con balene o tartarughe marine, Forte di Galle, un vivaio di tartarughe e un safari in barca a Bentota prima del trasferimento in hotel o aeroporto.",
+      "highlights": [
+        "Avvistamento delle balene a Mirissa / snorkeling con balene o tartarughe marine",
+        "Galle Fort",
+        "Centro di schiusa delle tartarughe",
+        "Safari in barca a Bentota"
+      ],
+      "location": {
+        "region": "Provincia Meridionale"
+      },
+      "images": [
+        {
+          "alt": "Safari in barca tra le mangrovie della costa sud",
+          "title": "Safari in barca a Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotel / aeroporto"
+      ]
     }
   ],
   "faqs": [
@@ -69,6 +144,87 @@
     {
       "question": "L'osservazione delle balene è stagionale?",
       "answer": "L'avvistamento delle balene a Mirissa è generalmente migliore da novembre ad aprile. Al di fuori dell'alta stagione suggeriamo lo snorkeling con le tartarughe marine o altre alternative costiere."
+    }
+  ],
+  "route": [
+    {
+      "name": "Aeroporto"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Altopiano di Ella in un itinerario privato di quattro giorni in Sri Lanka",
+    "title": "3 notti 4 giorni"
+  },
+  "gallery": [
+    {
+      "alt": "Kandy, capitale culturale degli altopiani"
+    },
+    {
+      "alt": "Nine Arch Bridge e colline di Ella"
+    },
+    {
+      "alt": "Safari naturalistico nel Parco Nazionale di Yala"
+    },
+    {
+      "alt": "Forte di Galle sulla costa sud"
+    },
+    {
+      "alt": "Spiagge della costa sud vicino a Bentota",
+      "title": "Costa sud"
+    },
+    {
+      "alt": "Ospiti che fanno il bagno a un elefante nel fiume",
+      "title": "Esperienza con gli elefanti"
+    },
+    {
+      "alt": "Branco di elefanti visto da una jeep da safari",
+      "title": "Elefanti in safari"
+    },
+    {
+      "alt": "Ospiti in un safari in barca tra le mangrovie",
+      "title": "Safari in barca"
+    },
+    {
+      "alt": "Famiglia in visita al Nine Arch Bridge di Ella"
+    }
+  ],
+  "location": {
+    "region": "Tutta l’isola"
+  },
+  "images": [
+    {
+      "alt": "3 notti 4 giorni",
+      "title": "3 notti 4 giorni"
+    }
+  ],
+  "includes": [
+    "Veicolo privato con aria condizionata",
+    "Autista professionista di lingua inglese",
+    "Alloggio e pasti dell’autista",
+    "Prelievo e riaccompagnamento",
+    "Carburante e parcheggi",
+    "Servizio 24 ore su 24",
+    "Acqua in bottiglia gratuita",
+    "Hotel 4 stelle con mezza pensione"
+  ],
+  "excludes": [
+    "Biglietti d’ingresso",
+    "Pranzo"
+  ],
+  "faq": [
+    {
+      "question": "L’itinerario può essere personalizzato?",
+      "answer": "Sì. Adattiamo ritmo, hotel ed esperienze alle vostre preferenze, ad esempio più tempo al mare al posto dell’avvistamento delle balene."
+    },
+    {
+      "question": "L’avvistamento delle balene è stagionale?",
+      "answer": "L’avvistamento delle balene a Mirissa è di solito migliore da novembre ad aprile. Fuori stagione suggeriamo snorkeling con le tartarughe marine o altre alternative costiere."
     }
   ]
 }

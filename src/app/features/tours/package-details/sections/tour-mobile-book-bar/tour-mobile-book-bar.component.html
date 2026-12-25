@@ -1,7 +1,7 @@
-<div class="mobile-book" role="region" aria-label="Book this tour">
+<div class="mobile-book" role="region" [attr.aria-label]="'ui.bookThisTour' | transloco">
   <div class="mobile-book__price">
-    <span>From</span>
+    <span>{{ 'ui.from' | transloco }}</span>
     <strong>{{ fromPrice() | currency: tour().currency : 'symbol' : '1.0-0' }}</strong>
   </div>
-  <a class="mobile-book__cta" href="#tour-booking">Book Now</a>
+  <a class="mobile-book__cta" href="#tour-booking">{{ 'ui.bookNow' | transloco }}</a>
 </div>

@@ -10,11 +10,12 @@ import {
 } from '@angular/core';
 import type { ImageAsset } from '../../../../../core/models';
 import { RevealDirective } from '../../../../../core/directives/reveal.directive';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-tour-gallery-preview',
   standalone: true,
-  imports: [RevealDirective],
+  imports: [TranslocoPipe, RevealDirective],
   templateUrl: './tour-gallery-preview.component.html',
   styleUrl: './tour-gallery-preview.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

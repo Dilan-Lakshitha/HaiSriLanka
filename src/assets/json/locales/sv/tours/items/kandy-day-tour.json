@@ -56,8 +56,82 @@
   "itinerary": [
     {
       "title": "Kandy: kultur, trädgårdar, te & elefanter",
-      "description": "Morgonhämtning och privat slinga: Pinnawala eller elefantpark, kryddträdgård, teplantage och fabrik, botaniska trädgården Peradeniya, Tandtemplet eller Nelligala samt batik- och sariverkstad. Kvällsåterresa till hotellet."
+      "description": "Morgonhämtning och privat slinga: Pinnawala eller elefantpark, kryddträdgård, teplantage och fabrik, botaniska trädgården Peradeniya, Tandtemplet eller Nelligala samt batik- och sariverkstad. Kvällsåterresa till hotellet.",
+      "highlights": [
+        "Tandtemplet eller Nelligalatemplet",
+        "Nationella botaniska trädgården i Peradeniya",
+        "Besök på teplantage och tefabrik",
+        "Elefantbarnhemmet i Pinnawala eller aktivitet i elefantparken",
+        "Ceylons ayurvediska ört och kryddträdgård",
+        "Ceylons batik och sarifabrik"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Tandreliktemplet i Kandy",
+          "title": "Tandtemplet"
+        }
+      ],
+      "optionalActivities": [
+        "Valfritt: Nelligalatemplet i stället för Tandtemplet",
+        "Valfritt: aktivitet i elefantparken i stället för Pinnawala"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Kandy",
+    "Peradeniya",
+    "Pinnawala",
+    "Centralprovinsen"
+  ],
+  "heroImage": {
+    "alt": "Tandreliktemplet i Kandy på en privat dagstur",
+    "title": "Dagstur till Kandy"
+  },
+  "gallery": [
+    {
+      "alt": "Ceremoniell procession vid Tandtemplet i Kandy",
+      "title": "Tandtemplet"
+    },
+    {
+      "alt": "Templet för den heliga tandreliken i Kandy upplyst om natten",
+      "title": "Tandtemplet på natten"
+    },
+    {
+      "alt": "Gäster som besöker en teplantage nära Kandy",
+      "title": "Teplantage och tefabrik"
+    },
+    {
+      "alt": "Elefanter vid floden nära Pinnawala",
+      "title": "Elefanterna i Pinnawala"
+    },
+    {
+      "alt": "Gäster med elefanter i en park vid floden",
+      "title": "Aktivitet i elefantparken"
+    }
+  ],
+  "location": {
+    "region": "Centralprovinsen"
+  },
+  "images": [
+    {
+      "alt": "Tandreliktemplet i Kandy",
+      "title": "Dagstur till Kandy"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ]
 }

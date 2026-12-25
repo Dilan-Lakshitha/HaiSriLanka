@@ -2,27 +2,27 @@
   "title": "4-dniowa ucieczka z Cejlonu z 4 gwiazdkowymi hotelami i prywatnym transportem",
   "seoTitle": "4-dniowa ucieczka z Cejlonu z 4 gwiazdkowymi hotelami i prywatnym transportem | Hai Sri Lanka",
   "metaDescription": "Prywatna 4-dniowa wycieczka po Sri Lance: Kandy, Ella, safari Yala, obserwowanie wielorybów w Mirissa, Fort Galle i Bentota.",
-  "shortDescription": "Kandy, Ella, Yala i południowe wybrzeże w cztery dni to 4 gwiazdkowe hotele i prywatny kierowca na terenie całego obiektu.",
-  "overview": "Kompaktowa czterodniowa prywatna podróż z wyżyn na południowe wybrzeże. Zacznij od kultury i kraju herbaty Kandy, kontynuuj malowniczym pociągiem do Elli, a następnie dzikiej przyrody w Parku Narodowym Yala.\nTwój finał będzie przebiegał wzdłuż południowego wybrzeża to Mirissa to ocean, Galle Fort to dziedzictwo kulturowe i Bentota to rejs łodzią to przed wylotem do hotelu lub na lotnisko. Idealny, jeśli chcesz klasycznych atrakcji Sri Lanki bez długiej trasy.",
-  "description": "Kompaktowa czterodniowa prywatna podróż z wyżyn na południowe wybrzeże. Zacznij od kultury i kraju herbaty Kandy, kontynuuj malowniczym pociągiem do Elli, a następnie dzikiej przyrody w Parku Narodowym Yala.\nTwój finał będzie przebiegał wzdłuż południowego wybrzeża to Mirissa to ocean, Galle Fort to dziedzictwo kulturowe i Bentota to rejs łodzią to przed wylotem do hotelu lub na lotnisko. Idealny, jeśli chcesz klasycznych atrakcji Sri Lanki bez długiej trasy.",
+  "shortDescription": "Kandy, Ella, Yala i południowe wybrzeże w cztery dni: 4 gwiazdkowe hotele i prywatny kierowca na terenie całego obiektu.",
+  "overview": "Kompaktowa czterodniowa prywatna podróż z wyżyn na południowe wybrzeże. Zacznij od kultury i kraju herbaty Kandy, kontynuuj malowniczym pociągiem do Elli, a następnie dzikiej przyrody w Parku Narodowym Yala.\nTwój finał będzie przebiegał wzdłuż południowego wybrzeża: Mirissa i ocean, Galle Fort i dziedzictwo kulturowe oraz Bentota i rejs łodzią, przed wylotem do hotelu lub na lotnisko. Idealny, jeśli chcesz klasycznych atrakcji Sri Lanki bez długiej trasy.",
+  "description": "Kompaktowa czterodniowa prywatna podróż z wyżyn na południowe wybrzeże. Zacznij od kultury i kraju herbaty Kandy, kontynuuj malowniczym pociągiem do Elli, a następnie dzikiej przyrody w Parku Narodowym Yala.\nTwój finał będzie przebiegał wzdłuż południowego wybrzeża: Mirissa i ocean, Galle Fort i dziedzictwo kulturowe oraz Bentota i rejs łodzią, przed wylotem do hotelu lub na lotnisko. Idealny, jeśli chcesz klasycznych atrakcji Sri Lanki bez długiej trasy.",
   "duration": "4 dni / 3 noce",
   "travelStyle": "Kultura",
   "highlights": [
     {
-      "title": "Pinnawala and Kandy evening",
-      "description": "A cultural first day toward the hills, with time for Pinnawala and a Kandy evening of lake views and a traditional dance show."
+      "title": "Pinnawala i wieczór w Kandy",
+      "description": "Kulturalny pierwszy dzień w stronę wzgórz, z czasem na Pinnawalę i wieczorem w Kandy z widokiem na jezioro i pokazem tradycyjnego tańca."
     },
     {
-      "title": "Temple of the Tooth and tea country",
-      "description": "Visit the sacred temple in Kandy, then climb into tea estates and highland scenery on the way toward Ella."
+      "title": "Świątynia Zęba i kraina herbaty",
+      "description": "Odwiedź świętą świątynię w Kandy, a potem wjedź między plantacje herbaty i górskie krajobrazy w drodze do Elli."
     },
     {
-      "title": "Scenic train and Yala safari",
-      "description": "A hill country train window, Ravana Falls, and a jeep safari in Yala for leopards, elephants, and wild coast scrub."
+      "title": "Malowniczy pociąg i safari w Yala",
+      "description": "Okno pociągu w górach, wodospad Ravana i safari jeepem w Yala z lampartami, słoniami i dzikim nadmorskim buszem."
     },
     {
-      "title": "South coast finale",
-      "description": "Mirissa whale watching, Galle Fort, a turtle hatchery, and Bentota before your hotel or airport drop."
+      "title": "Finał na południowym wybrzeżu",
+      "description": "Obserwacja wielorybów w Mirissie, fort Galle, wylęgarnia żółwi i Bentota przed transferem do hotelu lub na lotnisko."
     }
   ],
   "included": [
@@ -45,20 +45,95 @@
   },
   "itinerary": [
     {
-      "title": "Lotnisko/Hotel to Kandy",
-      "description": "Podróżuj w głąb lądu w kierunku Kandy z klasycznymi przystankami kulturalnymi to słoniami w Pinnawala, zapachami ogrodu przypraw, widokami na jezioro i wieczorem tańca Kandyan."
+      "title": "Lotnisko/Hotel → Kandy",
+      "description": "Podróżuj w głąb lądu w kierunku Kandy z klasycznymi przystankami kulturalnymi: słoniami w Pinnawala, zapachami ogrodu przypraw, widokami na jezioro i wieczorem tańca Kandyan.",
+      "highlights": [
+        "Sierociniec słoni w Pinnawali",
+        "Ogród przypraw",
+        "Przejażdżka wokół górnego jeziora",
+        "Taniec kulturowy w Kandy",
+        "Muzeum kamieni szlachetnych"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Goście podczas spotkania ze słoniami koło Kandy"
+        }
+      ],
+      "accommodation": "Hotel w Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Poranek w Świątyni Reliktu Zęba, następnie udaj się do krainy herbaty z wizytą w fabryce, po czym udaj się do Elli na łagodną wycieczkę po mieście."
+      "title": "Kandy → Ella",
+      "description": "Poranek w Świątyni Reliktu Zęba, następnie udaj się do krainy herbaty z wizytą w fabryce, po czym udaj się do Elli na łagodną wycieczkę po mieście.",
+      "highlights": [
+        "Świątynia Relikwii Zęba",
+        "Wizyta w fabryce herbaty",
+        "Zwiedzanie Elli"
+      ],
+      "location": {
+        "region": "Prowincja Uva"
+      },
+      "images": [
+        {
+          "alt": "Rodzina przy Nine Arch Bridge w Elli"
+        }
+      ],
+      "accommodation": "Hotel w Elli",
+      "locations": [
+        "Kandy",
+        "Kraina herbaty",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Przejedź malowniczym pociągiem przez wzgórza, zatrzymaj się przy wodospadzie Ravana, a następnie jedź do Yala na popołudniowe lub wieczorne safari po parku narodowym."
+      "title": "Ella → Yala",
+      "description": "Przejedź malowniczym pociągiem przez wzgórza, zatrzymaj się przy wodospadzie Ravana, a następnie jedź do Yala na popołudniowe lub wieczorne safari po parku narodowym.",
+      "highlights": [
+        "Podróż pociągiem",
+        "Wodospad Ravana",
+        "Safari w Parku Narodowym Yala"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Stado słoni widziane z jeepa safari w Yala"
+        }
+      ],
+      "accommodation": "Hotel w Yala / Tissamaharamie",
+      "locations": [
+        "Ella",
+        "Wodospad Ravana",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Bentota to Hotel/Lotnisko",
-      "description": "Finał na wybrzeżu na południu: obserwowanie wielorybów w Mirissa lub nurkowanie z rurką z wielorybami lub żółwiami morskimi, Fort w Galle, wylęgarnia żółwi i safari łodzią Bentota przed wylotem do hotelu lub na lotnisko."
+      "title": "Yala → Bentota → Hotel/Lotnisko",
+      "description": "Finał na wybrzeżu na południu: obserwowanie wielorybów w Mirissa lub nurkowanie z rurką z wielorybami lub żółwiami morskimi, Fort w Galle, wylęgarnia żółwi i safari łodzią Bentota przed wylotem do hotelu lub na lotnisko.",
+      "highlights": [
+        "Obserwacja wielorybów w Mirissie / snorkeling z wielorybami lub żółwiami morskimi",
+        "Galle Fort",
+        "Wylęgarnia żółwi",
+        "Safari łodzią w Bentocie"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Safari łodzią przez namorzyny południowego wybrzeża",
+          "title": "Safari łodzią w Bentocie"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotel / lotnisko"
+      ]
     }
   ],
   "faqs": [
@@ -69,6 +144,87 @@
     {
       "question": "Czy obserwowanie wielorybów jest sezonowe?",
       "answer": "Obserwowanie wielorybów w Mirissa jest zazwyczaj najlepsze od listopada do kwietnia. Poza sezonem sugerujemy snorkeling z żółwiami morskimi lub inne przybrzeżne alternatywy."
+    }
+  ],
+  "route": [
+    {
+      "name": "Lotnisko"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Wyżyny Elli podczas czterodniowej prywatnej podróży po Sri Lance",
+    "title": "3 noce 4 dni"
+  },
+  "gallery": [
+    {
+      "alt": "Kandy, kulturalna stolica wyżyn"
+    },
+    {
+      "alt": "Nine Arch Bridge i wzgórza Elli"
+    },
+    {
+      "alt": "Safari przyrodnicze w Parku Narodowym Yala"
+    },
+    {
+      "alt": "Fort Galle na południowym wybrzeżu"
+    },
+    {
+      "alt": "Plaże południowego wybrzeża koło Bentoty",
+      "title": "Południowe wybrzeże"
+    },
+    {
+      "alt": "Goście kąpią słonia w rzece",
+      "title": "Spotkanie ze słoniami"
+    },
+    {
+      "alt": "Stado słoni widziane z jeepa safari",
+      "title": "Słonie na safari"
+    },
+    {
+      "alt": "Goście na safari łodzią po namorzynach",
+      "title": "Safari łodzią"
+    },
+    {
+      "alt": "Rodzina odwiedza Nine Arch Bridge w Elli"
+    }
+  ],
+  "location": {
+    "region": "Cała wyspa"
+  },
+  "images": [
+    {
+      "alt": "3 noce 4 dni",
+      "title": "3 noce 4 dni"
+    }
+  ],
+  "includes": [
+    "Prywatny klimatyzowany samochód",
+    "Profesjonalny kierowca mówiący po angielsku",
+    "Nocleg i wyżywienie kierowcy",
+    "Odbiór i odwiezienie",
+    "Paliwo i opłaty parkingowe",
+    "Obsługa całodobowa",
+    "Darmowa woda butelkowana",
+    "Hotel 4 gwiazdkowy z dwoma posiłkami dziennie"
+  ],
+  "excludes": [
+    "Opłaty za wstęp",
+    "Obiad"
+  ],
+  "faq": [
+    {
+      "question": "Czy można dostosować plan podróży?",
+      "answer": "Tak. Dopasowujemy tempo, hotele i atrakcje do Twoich preferencji, na przykład więcej czasu na plaży zamiast obserwacji wielorybów."
+    },
+    {
+      "question": "Czy obserwacja wielorybów zależy od sezonu?",
+      "answer": "Obserwacja wielorybów w Mirissie jest zwykle najlepsza od listopada do kwietnia. Poza sezonem proponujemy snorkeling z żółwiami morskimi lub inne atrakcje na wybrzeżu."
     }
   ]
 }

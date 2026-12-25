@@ -9,20 +9,20 @@
   "travelStyle": "Vilda djur och växter",
   "highlights": [
     {
-      "title": "Sigiriya and Pidurangala climbs",
-      "description": "Two classic Cultural Triangle ascents with time for village life and optional Ayurveda."
+      "title": "Bestigningar av Sigiriya och Pidurangala",
+      "description": "Två klassiska bestigningar i Kulturtriangeln med tid för byliv och valfri ayurveda."
     },
     {
-      "title": "Elephant safari in the dry zone",
-      "description": "Minneriya, Kaudulla, or Hurulu, seasonal herds on a private jeep outing."
+      "title": "Elefantsafari i den torra zonen",
+      "description": "Minneriya, Kaudulla eller Hurulu, säsongens hjordar på en privat jeeptur."
     },
     {
-      "title": "Tea country, Horton Plains and Ella train",
-      "description": "Cool climate trekking, estate landscapes, and one of Sri Lanka’s most loved rail windows."
+      "title": "Teodlingarna, Horton Plains och tåget till Ella",
+      "description": "Vandring i svalt klimat, plantagelandskap och en av Sri Lankas mest älskade tågsträckor."
     },
     {
-      "title": "Yala, Mirissa whales and Galle Fort",
-      "description": "Safari, whale watching, and Dutch ramparts before Kalutara and your final drop."
+      "title": "Yala, valar vid Mirissa och Galle Fort",
+      "description": "Safari, valskådning och holländska vallar före Kalutara och din sista transfer."
     }
   ],
   "included": [
@@ -45,44 +45,198 @@
   },
   "itinerary": [
     {
-      "title": "Flygplats/hotell to Sigiriya",
-      "description": "Res in i landet till Sigiriya, bestiga Lion Rock och njut av en bytur innan du slår dig ner för natten."
+      "title": "Flygplats/hotell → Sigiriya",
+      "description": "Res in i landet till Sigiriya, bestiga Lion Rock och njut av en bytur innan du slår dig ner för natten.",
+      "highlights": [
+        "Bestigning av Sigiriyaklippan",
+        "Bytur"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Gäster nära Sigiriyaklippan"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock eller liknande (HP)",
+      "locations": [
+        "Flygplats / hotell",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya",
-      "description": "Utsikt över soluppgången från Pidurangala, en elefantsafari vid Minneriya, Kaudulla eller Hurulu Eco Park, och en valfri Ayurveda massage."
+      "description": "Utsikt över soluppgången från Pidurangala, en elefantsafari vid Minneriya, Kaudulla eller Hurulu Eco Park, och en valfri Ayurveda massage.",
+      "highlights": [
+        "Bestigning av Pidurangalaklippan",
+        "Besök i Minneriya / Kaudulla / Hurulu ekopark",
+        "Ayurvedamassage"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Elefanter i en ekopark i Kulturtriangeln"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock eller liknande (HP)"
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Lämna triangeln via Dambulla Cave Temple, pausa vid en kryddträdgård och ädelstensmuseum och njut av en Kandyan kulturell dans på kvällen."
+      "title": "Från Sigiriya till Kandy",
+      "description": "Lämna triangeln via Dambulla Cave Temple, pausa vid en kryddträdgård och ädelstensmuseum och njut av en Kandyan kulturell dans på kvällen.",
+      "highlights": [
+        "Dambullas grottempel",
+        "Kryddträdgård",
+        "Ädelstensmuseum",
+        "Kandysk kulturdans"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Resenärer vid Dambullas grottempel"
+        }
+      ],
+      "accommodation": "Hotel Topaz eller liknande (HP)"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Morgon vid Temple of the Tooth Relic, klättra sedan mot tekullarna med Ambuluwawa Tower, ett plantage- och fabriksbesök och en stadsrundtur i Nuwara Eliya."
+      "title": "Från Kandy till Nuwara Eliya",
+      "description": "Morgon vid Temple of the Tooth Relic, klättra sedan mot tekullarna med Ambuluwawa Tower, ett plantage- och fabriksbesök och en stadsrundtur i Nuwara Eliya.",
+      "highlights": [
+        "Tandreliktemplet",
+        "Ambuluwawa Tower",
+        "Teplantage och tefabrik",
+        "Stadsrundtur"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Teplantager nära Nuwara Eliya",
+          "title": "Teodlingarna"
+        }
+      ],
+      "accommodation": "Oakray Summer Hill Breeze eller liknande (HP)"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Tidig vandring i Horton Plains National Park, fortsätt sedan till Ella med natursköna tåg genom kullarna."
+      "title": "Från Nuwara Eliya till Ella",
+      "description": "Tidig vandring i Horton Plains National Park, fortsätt sedan till Ella med natursköna tåg genom kullarna.",
+      "highlights": [
+        "Vandring i Horton Plains nationalpark",
+        "Tågresa"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Familj som njuter av höglandet kring Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze eller liknande (HP)"
     },
     {
       "title": "Ella",
-      "description": "En avslappnad Ella dag, lätt stadsrundtur på morgonen, sedan ledig tid att varva ner i bergen."
+      "description": "En avslappnad Ella dag, lätt stadsrundtur på morgonen, sedan ledig tid att varva ner i bergen.",
+      "highlights": [
+        "Stadsrundtur",
+        "Avkoppling resten av dagen"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge i Ella",
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze eller liknande (HP)"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Gå ner mot slätterna med ett stopp vid Ravana Falls, sedan en eftermiddags- eller kvällssafari i Yala National Park."
+      "title": "Från Ella till Yala",
+      "description": "Gå ner mot slätterna med ett stopp vid Ravana Falls, sedan en eftermiddags- eller kvällssafari i Yala National Park.",
+      "highlights": [
+        "Ravanafallet",
+        "Safari i Yala nationalpark"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Viltsafari i Yala nationalpark"
+        }
+      ],
+      "accommodation": "Chaarya Resort and Spa eller liknande (HP)",
+      "locations": [
+        "Ella",
+        "Ravanafallen",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Mirissa",
-      "description": "Kustdag i Mirissa - valskådning, snorkling med valar eller havssköldpaddor, kajakpaddling och strandtid."
+      "title": "Från Yala till Mirissa",
+      "description": "Kustdag i Mirissa - valskådning, snorkling med valar eller havssköldpaddor, kajakpaddling och strandtid.",
+      "highlights": [
+        "Valskådning i Mirissa",
+        "Snorkling med valar eller havssköldpaddor",
+        "Kajakpaddling",
+        "Avkoppling på stranden"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Sydkustens stränder nära Mirissa"
+        }
+      ],
+      "accommodation": "Mandara Resort eller liknande (HP)"
     },
     {
-      "title": "Mirissa to Galle to Kalutara",
-      "description": "Utforska Galle Fort, besök ett sköldpaddkläckeri och njut av en Bentota båttur innan du övernattar i Kalutara."
+      "title": "Mirissa till Galle och vidare till Kalutara",
+      "description": "Utforska Galle Fort, besök ett sköldpaddkläckeri och njut av en Bentota båttur innan du övernattar i Kalutara.",
+      "highlights": [
+        "Galle Fort",
+        "Sköldpaddskläckeri",
+        "Båttur i Bentota"
+      ],
+      "location": {
+        "region": "Västra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Båttur längs sydvästkusten",
+          "title": "Båttur i Bentota"
+        }
+      ],
+      "accommodation": "Kamili Beach Hotel eller liknande (HP)"
     },
     {
       "title": "Kalutara",
-      "description": "En stadstur i Colombo tidsinställd enligt ditt schema, sedan privat avresa till flygplatsen eller ditt hotell."
+      "description": "En stadstur i Colombo tidsinställd enligt ditt schema, sedan privat avresa till flygplatsen eller ditt hotell.",
+      "highlights": [
+        "Stadsrundtur i Colombo",
+        "Avlämning vid flygplats / hotell"
+      ],
+      "location": {
+        "region": "Västra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Colombo före avfärd till flygplatsen"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Flygplats / hotell"
+      ]
     }
   ],
   "faqs": [
@@ -97,6 +251,98 @@
     {
       "question": "Kan resplanen anpassas?",
       "answer": "Ja. Vi skräddarsyr tempo, hotell och upplevelser efter dina önskemål."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flygplats"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Klassiska Ceylonlandskap på en privat tiodagarsresa",
+    "title": "10 dagar klassiska Ceylon"
+  },
+  "gallery": [
+    {
+      "alt": "Gäster nära Sigiriyaklippan"
+    },
+    {
+      "alt": "Resenärer med guide vid Dambullas grottempel",
+      "title": "Dambullas grottempel"
+    },
+    {
+      "alt": "Teplantager i höglandet",
+      "title": "Teodlingarna"
+    },
+    {
+      "alt": "Familj som besöker Nine Arch Bridge i Ella"
+    },
+    {
+      "alt": "Elefanthjord sedd från en safarijeep"
+    },
+    {
+      "alt": "Sydkustens stränder nära Mirissa",
+      "title": "Mirissas kust"
+    },
+    {
+      "alt": "Gäster på båtsafari i mangroven",
+      "title": "Båtsafari"
+    },
+    {
+      "alt": "Familj på traktortur i en by på Sri Lanka",
+      "title": "Bytur"
+    },
+    {
+      "alt": "Elefanter som badar i en flod på Sri Lanka",
+      "title": "Elefanter vid floden"
+    },
+    {
+      "alt": "Galle Fort på sydkusten"
+    }
+  ],
+  "location": {
+    "region": "Hela ön"
+  },
+  "images": [
+    {
+      "alt": "10 dagar klassiska Ceylon",
+      "title": "10 dagar klassiska Ceylon"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Förarens boende och måltider",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten",
+    "4 stjärnigt hotell med halvpension"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Är hotellen med halvpension?",
+      "answer": "Ja. Övernattningarna är med halvpension (HP), frukost och middag ingår, på de nämnda eller liknande hotellen."
+    },
+    {
+      "question": "Är valskådning säsongsbunden?",
+      "answer": "Valskådning i Mirissa är oftast bäst från november till april. Utanför högsäsong föreslår vi snorkling med havssköldpaddor eller andra aktiviteter vid kusten."
+    },
+    {
+      "question": "Kan resplanen anpassas?",
+      "answer": "Ja. Vi anpassar tempo, hotell och upplevelser efter dina önskemål."
     }
   ]
 }

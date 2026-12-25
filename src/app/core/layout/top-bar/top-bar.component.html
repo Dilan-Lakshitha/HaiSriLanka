@@ -1,7 +1,7 @@
 <div class="top-bar">
   <div class="top-bar__inner">
     @if (company$ | async; as company) {
-      <ul class="top-bar__contact" aria-label="Contact">
+      <ul class="top-bar__contact" [attr.aria-label]="'ui.contact' | transloco">
         @if (company.phone[0]) {
           <li>
             <a [href]="telLink(company.phone[0])">{{ company.phone[0] }}</a>
@@ -23,7 +23,7 @@
         }
       </ul>
 
-      <ul class="top-bar__social" aria-label="Social media">
+      <ul class="top-bar__social" [attr.aria-label]="'ui.social' | transloco">
         @if (company.social.facebook) {
           <li>
             <a [href]="company.social.facebook" target="_blank" rel="noopener noreferrer">Facebook</a>

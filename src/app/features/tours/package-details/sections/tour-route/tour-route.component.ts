@@ -1,11 +1,12 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 import type { TourRouteStop } from '../../../../../core/models/tour.model';
 import { RevealDirective } from '../../../../../core/directives/reveal.directive';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-tour-route',
   standalone: true,
-  imports: [RevealDirective],
+  imports: [TranslocoPipe, RevealDirective],
   templateUrl: './tour-route.component.html',
   styleUrl: './tour-route.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

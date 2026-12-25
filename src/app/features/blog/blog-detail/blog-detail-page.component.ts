@@ -25,11 +25,13 @@ import { BreadcrumbComponent } from '../../../shared/components/breadcrumb/bread
 import { UiButtonComponent } from '../../../shared/ui/button/ui-button.component';
 import { UiContainerComponent } from '../../../shared/ui/container/ui-container.component';
 import { TourRelatedComponent } from '../../tours/package-details/sections/tour-related/tour-related.component';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-blog-detail-page',
   standalone: true,
   imports: [
+    TranslocoPipe,
     AsyncPipe,
     DatePipe,
     NgOptimizedImage,

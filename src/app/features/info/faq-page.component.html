@@ -4,7 +4,7 @@
       <div class="faq-page__hero-media" aria-hidden="true">
         <img
           [ngSrc]="heroImage.src"
-          [alt]="heroImage.alt"
+          [alt]="heroImage.alt | transloco"
           [width]="heroImage.width || 1600"
           [height]="heroImage.height || 900"
           priority

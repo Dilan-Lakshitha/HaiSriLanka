@@ -45,32 +45,141 @@
   },
   "itinerary": [
     {
-      "title": "Flygplats / hotell to Sigiriya",
-      "description": "Res inåt landet till Sigiriya. Klättra Pidurangala, gör en bytur och varva ner med Ayurveda massage innan övernattning i Sigiriya."
+      "title": "Flygplats / hotell → Sigiriya",
+      "description": "Res inåt landet till Sigiriya. Klättra Pidurangala, gör en bytur och varva ner med Ayurveda massage innan övernattning i Sigiriya.",
+      "highlights": [
+        "Bestigning av Pidurangalaklippan",
+        "Bytur",
+        "Ayurvedamassage"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Gäster nära Sigiriyaklippan"
+        }
+      ],
+      "accommodation": "Hotell i Sigiriya",
+      "locations": [
+        "Flygplats / hotell",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya",
-      "description": "Klättra Sigiriya Lejonklippa, sedan jeepsafari i Minneriya, Kaudulla eller Hurulu Eco Park. Övernattning på samma hotell."
+      "description": "Klättra Sigiriya Lejonklippa, sedan jeepsafari i Minneriya, Kaudulla eller Hurulu Eco Park. Övernattning på samma hotell.",
+      "highlights": [
+        "Bestigning av Sigiriyaklippan",
+        "Safari i Minneriya / Kaudulla / Hurulu ekopark"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Elefanter i en ekopark i Kulturtriangeln"
+        }
+      ],
+      "accommodation": "Hotell i Sigiriya"
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Lämna triangeln via Dambullas grottempel och kryddträdgården i Matale, sedan Upper Lake Drive, ädelstensmuseum, kandysk kulturdans och Tandtemplet."
+      "title": "Från Sigiriya till Kandy",
+      "description": "Lämna triangeln via Dambullas grottempel och kryddträdgården i Matale, sedan Upper Lake Drive, ädelstensmuseum, kandysk kulturdans och Tandtemplet.",
+      "highlights": [
+        "Dambullas grottempel",
+        "Kryddträdgården i Matale",
+        "Tur längs övre sjön",
+        "Ädelstensmuseum",
+        "Kandysk kulturdans",
+        "Tandreliktemplet"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Resenärer vid Dambullas grottempel"
+        }
+      ],
+      "accommodation": "Hotell i Kandy"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Upp mot tebackarna med Ambuluwawatornet, teodling och fabrik samt stadsrundtur i Nuwara Eliya."
+      "title": "Från Kandy till Nuwara Eliya",
+      "description": "Upp mot tebackarna med Ambuluwawatornet, teodling och fabrik samt stadsrundtur i Nuwara Eliya.",
+      "highlights": [
+        "Ambuluwawa Tower",
+        "Teplantage och tefabrik",
+        "Stadsrundtur"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Besök på teplantage och tefabrik",
+          "title": "Teplantage"
+        }
+      ],
+      "accommodation": "Hotell i Nuwara Eliya"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Tidig vandring i Horton Plains nationalpark, sedan sceniskt tåg till Ella."
+      "title": "Från Nuwara Eliya till Ella",
+      "description": "Tidig vandring i Horton Plains nationalpark, sedan sceniskt tåg till Ella.",
+      "highlights": [
+        "Vandring i Horton Plains nationalpark (tidig morgon)",
+        "Tågresa"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Familj som njuter av höglandet kring Ella"
+        }
+      ],
+      "accommodation": "Hotell i Ella"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Ned mot slätten med stopp vid Ravanafallen, sedan safari i Yala nationalpark."
+      "title": "Från Ella till Yala",
+      "description": "Ned mot slätten med stopp vid Ravanafallen, sedan safari i Yala nationalpark.",
+      "highlights": [
+        "Ravanafallet",
+        "Safari i Yala nationalpark"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Jeepsafari i Yala nationalpark"
+        }
+      ],
+      "accommodation": "Hotell i Yala",
+      "locations": [
+        "Ella",
+        "Ravanafallen",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to flygplats / hotell",
-      "description": "Kustfinal: valskådning eller snorkling med valar eller havssköldpaddor i Mirissa, Galle Fort, båttur i Bentota och sköldpaddskläckeri innan transfer till flygplats eller hotell."
+      "title": "Yala → flygplats / hotell",
+      "description": "Kustfinal: valskådning eller snorkling med valar eller havssköldpaddor i Mirissa, Galle Fort, båttur i Bentota och sköldpaddskläckeri innan transfer till flygplats eller hotell.",
+      "highlights": [
+        "Valskådning i Mirissa eller snorkling med valar eller havssköldpaddor",
+        "Galle Fort",
+        "Båttur i Bentota",
+        "Sköldpaddskläckeri"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Båtsafari genom sydkustens mangrove",
+          "title": "Båttur i Bentota"
+        }
+      ]
     }
   ],
   "faqs": [
@@ -81,6 +190,105 @@
     {
       "question": "Är valskådning säsongsbetonad?",
       "answer": "I Mirissa är det oftast bäst från november till april. Utanför högsäsong föreslår vi snorkling med havssköldpaddor eller andra kystalternativ."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flygplats"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Sri Lankas höjdpunkter på en privat sjudagarsresa",
+    "title": "7 dagar Sri Lankas höjdpunkter"
+  },
+  "gallery": [
+    {
+      "alt": "Gäster på båtsafari i mangroven på Sri Lanka",
+      "title": "Båtsafari i mangroven"
+    },
+    {
+      "alt": "Resenärer med guide vid Dambullas grottempel",
+      "title": "Dambullas grottempel"
+    },
+    {
+      "alt": "Resenärer vid Gyllene templet i Dambulla",
+      "title": "Gyllene templet i Dambulla"
+    },
+    {
+      "alt": "Familj som besöker Nine Arch Bridge i Ella"
+    },
+    {
+      "alt": "Familj på traktortur i en by på Sri Lanka",
+      "title": "Traktortur i byn"
+    },
+    {
+      "alt": "Familj som cyklar på en tropisk stig på Sri Lanka",
+      "title": "Cykeläventyr"
+    },
+    {
+      "alt": "Gäster och guide som ler i en tuktuk",
+      "title": "Tuktukstunder"
+    },
+    {
+      "alt": "Gäster som badar en elefant i floden",
+      "title": "Elefantbad"
+    },
+    {
+      "alt": "Gäster som rider på en elefant nära Sigiriyaklippan",
+      "title": "Elefantupplevelse i Sigiriya"
+    },
+    {
+      "alt": "Elefanthjord sedd från en safarijeep",
+      "title": "Elefanter på safari"
+    },
+    {
+      "alt": "Elefanter som badar i en flod på Sri Lanka",
+      "title": "Elefanter vid floden"
+    },
+    {
+      "alt": "Elefanter som går genom en stad på Sri Lanka",
+      "title": "Elefantprocession"
+    }
+  ],
+  "location": {
+    "region": "Hela ön"
+  },
+  "images": [
+    {
+      "alt": "7 dagar Sri Lankas höjdpunkter",
+      "title": "7 dagar Sri Lankas höjdpunkter"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Förarens boende och måltider",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten",
+    "4 stjärnigt hotell med halvpension"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Kan resplanen anpassas?",
+      "answer": "Ja. Vi anpassar tempo, hotell och upplevelser efter dina önskemål, till exempel tid för ayurveda eller när safarin ska ske."
+    },
+    {
+      "question": "Är valskådning säsongsbunden?",
+      "answer": "Valskådning i Mirissa är oftast bäst från november till april. Utanför högsäsong föreslår vi snorkling med havssköldpaddor eller andra aktiviteter vid kusten."
     }
   ]
 }

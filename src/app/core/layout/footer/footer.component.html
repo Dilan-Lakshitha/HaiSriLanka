@@ -24,7 +24,7 @@
           </p>
         </div>
 
-        <ul class="site-footer__social" aria-label="Social media">
+        <ul class="site-footer__social" [attr.aria-label]="'ui.social' | transloco">
           @if (company.social.facebook) {
             <li>
               <a [href]="company.social.facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
@@ -98,7 +98,7 @@
           }
 
           @if (company.awards?.length) {
-            <ul class="site-footer__awards" aria-label="Awards">
+            <ul class="site-footer__awards" [attr.aria-label]="'ui.awards' | transloco">
               @for (award of company.awards; track award.id) {
                 <li>
                   <span>{{ award.title }}</span>

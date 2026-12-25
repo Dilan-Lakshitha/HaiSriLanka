@@ -9,20 +9,20 @@
   "travelStyle": "Culture",
   "highlights": [
     {
-      "title": "Pinnawala and Kandy evening",
-      "description": "A cultural first day toward the hills, with time for Pinnawala and a Kandy evening of lake views and a traditional dance show."
+      "title": "Pinnawala et soirée à Kandy",
+      "description": "Une première journée culturelle vers les collines, avec du temps pour Pinnawala et une soirée à Kandy entre vue sur le lac et spectacle de danse traditionnelle."
     },
     {
-      "title": "Temple of the Tooth and tea country",
-      "description": "Visit the sacred temple in Kandy, then climb into tea estates and highland scenery on the way toward Ella."
+      "title": "Temple de la Dent et pays du thé",
+      "description": "Visitez le temple sacré de Kandy, puis montez à travers les plantations de thé et les paysages des hautes terres vers Ella."
     },
     {
-      "title": "Scenic train and Yala safari",
-      "description": "A hill country train window, Ravana Falls, and a jeep safari in Yala for leopards, elephants, and wild coast scrub."
+      "title": "Train pittoresque et safari à Yala",
+      "description": "Une fenêtre de train dans les hautes terres, les chutes de Ravana et un safari en jeep à Yala pour les léopards, les éléphants et la brousse côtière."
     },
     {
-      "title": "South coast finale",
-      "description": "Mirissa whale watching, Galle Fort, a turtle hatchery, and Bentota before your hotel or airport drop."
+      "title": "Final sur la côte sud",
+      "description": "Observation des baleines à Mirissa, fort de Galle, écloserie de tortues et Bentota avant la dépose à l’hôtel ou à l’aéroport."
     }
   ],
   "included": [
@@ -45,20 +45,95 @@
   },
   "itinerary": [
     {
-      "title": "Aéroport / Hôtel to Kandy",
-      "description": "Voyagez à l'intérieur des terres en direction de Kandy avec des arrêts culturels classiques : éléphants à Pinnawala, parfums de jardins d'épices, vues sur le lac et soirée de danse Kandyan."
+      "title": "Aéroport / Hôtel → Kandy",
+      "description": "Voyagez à l'intérieur des terres en direction de Kandy avec des arrêts culturels classiques : éléphants à Pinnawala, parfums de jardins d'épices, vues sur le lac et soirée de danse Kandyan.",
+      "highlights": [
+        "Orphelinat des éléphants de Pinnawala",
+        "Jardin d’épices",
+        "Route du lac supérieur",
+        "Danse culturelle de Kandy",
+        "Musée des pierres précieuses"
+      ],
+      "location": {
+        "region": "Province du Centre"
+      },
+      "images": [
+        {
+          "alt": "Voyageurs lors d’une rencontre avec les éléphants près de Kandy"
+        }
+      ],
+      "accommodation": "Hôtel à Kandy"
     },
     {
       "title": "Kandy Ella",
-      "description": "Matinée au Temple de la Relique de la Dent, puis montée au pays du thé avec une visite d'usine avant de vous installer à Ella pour une douce visite de la ville."
+      "description": "Matinée au Temple de la Relique de la Dent, puis montée au pays du thé avec une visite d'usine avant de vous installer à Ella pour une douce visite de la ville.",
+      "highlights": [
+        "Temple de la Relique de la Dent",
+        "Visite de la fabrique de thé",
+        "Visite d’Ella"
+      ],
+      "location": {
+        "region": "Province d’Uva"
+      },
+      "images": [
+        {
+          "alt": "Famille au Nine Arch Bridge à Ella"
+        }
+      ],
+      "accommodation": "Hôtel à Ella",
+      "locations": [
+        "Kandy",
+        "Pays du thé",
+        "Ella"
+      ]
     },
     {
       "title": "Ella Yala",
-      "description": "Montez à bord du train panoramique à travers les collines, faites une pause aux chutes de Ravana, puis continuez vers Yala pour un safari en après midi ou en soirée dans le parc national."
+      "description": "Montez à bord du train panoramique à travers les collines, faites une pause aux chutes de Ravana, puis continuez vers Yala pour un safari en après midi ou en soirée dans le parc national.",
+      "highlights": [
+        "Trajet en train",
+        "Chutes de Ravana",
+        "Safari au parc national de Yala"
+      ],
+      "location": {
+        "region": "Province du Sud"
+      },
+      "images": [
+        {
+          "alt": "Troupeau d’éléphants vu depuis un jeep de safari à Yala"
+        }
+      ],
+      "accommodation": "Hôtel à Yala / Tissamaharama",
+      "locations": [
+        "Ella",
+        "Chutes de Ravana",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Bentota to Hôtel / Aéroport",
-      "description": "Finale côtière le long du sud : observation des baleines à Mirissa ou plongée en apnée avec des baleines ou des tortues de mer, Galle Fort, une écloserie de tortues et un safari en bateau Bentota avant le dépôt à votre hôtel ou à l'aéroport."
+      "title": "Yala → Bentota → Hôtel / Aéroport",
+      "description": "Finale côtière le long du sud : observation des baleines à Mirissa ou plongée en apnée avec des baleines ou des tortues de mer, Galle Fort, une écloserie de tortues et un safari en bateau Bentota avant le dépôt à votre hôtel ou à l'aéroport.",
+      "highlights": [
+        "Observation des baleines à Mirissa / snorkeling avec baleines ou tortues marines",
+        "Galle Fort",
+        "Écloserie de tortues",
+        "Safari en bateau à Bentota"
+      ],
+      "location": {
+        "region": "Province du Sud"
+      },
+      "images": [
+        {
+          "alt": "Safari en bateau dans les mangroves de la côte sud",
+          "title": "Safari en bateau à Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hôtel / aéroport"
+      ]
     }
   ],
   "faqs": [
@@ -69,6 +144,87 @@
     {
       "question": "L’observation des baleines est elle saisonnière ?",
       "answer": "L'observation des baleines à Mirissa est généralement meilleure de novembre à avril. En dehors de la haute saison, nous vous suggérons de faire de la plongée en apnée avec les tortues de mer ou d'autres alternatives côtières."
+    }
+  ],
+  "route": [
+    {
+      "name": "Aéroport"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Hautes terres d’Ella lors d’un circuit privé de quatre jours au Sri Lanka",
+    "title": "3 nuits 4 jours"
+  },
+  "gallery": [
+    {
+      "alt": "Kandy, capitale culturelle des hautes terres"
+    },
+    {
+      "alt": "Nine Arch Bridge et collines d’Ella"
+    },
+    {
+      "alt": "Safari animalier au parc national de Yala"
+    },
+    {
+      "alt": "Fort de Galle sur la côte sud"
+    },
+    {
+      "alt": "Plages de la côte sud près de Bentota",
+      "title": "Côte sud"
+    },
+    {
+      "alt": "Voyageurs baignant un éléphant dans la rivière",
+      "title": "Expérience avec les éléphants"
+    },
+    {
+      "alt": "Troupeau d’éléphants vu depuis un jeep de safari",
+      "title": "Éléphants en safari"
+    },
+    {
+      "alt": "Voyageurs lors d’un safari en bateau dans les mangroves",
+      "title": "Safari en bateau"
+    },
+    {
+      "alt": "Famille visitant le Nine Arch Bridge à Ella"
+    }
+  ],
+  "location": {
+    "region": "Toute l’île"
+  },
+  "images": [
+    {
+      "alt": "3 nuits 4 jours",
+      "title": "3 nuits 4 jours"
+    }
+  ],
+  "includes": [
+    "Véhicule privé climatisé",
+    "Chauffeur professionnel anglophone",
+    "Hébergement et repas du chauffeur",
+    "Prise en charge et dépose",
+    "Carburant et frais de stationnement",
+    "Service 24 h/24",
+    "Eau en bouteille offerte",
+    "Hôtel 4 étoiles en demi pension"
+  ],
+  "excludes": [
+    "Droits d’entrée",
+    "Déjeuner"
+  ],
+  "faq": [
+    {
+      "question": "L’itinéraire peut il être personnalisé ?",
+      "answer": "Oui. Nous adaptons le rythme, les hôtels et les expériences à vos envies, par exemple plus de plage à la place de l’observation des baleines."
+    },
+    {
+      "question": "L’observation des baleines est elle saisonnière ?",
+      "answer": "L’observation des baleines à Mirissa est généralement idéale de novembre à avril. Hors saison, nous proposons le snorkeling avec les tortues marines ou d’autres activités côtières."
     }
   ]
 }

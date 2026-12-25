@@ -9,20 +9,20 @@
   "travelStyle": "Fauna",
   "highlights": [
     {
-      "title": "Wilpattu and Kaudulla safaris",
-      "description": "Quieter lake forest jeep days for leopards and elephants, then Cultural Triangle wildlife at Kaudulla."
+      "title": "Safaris en Wilpattu y Kaudulla",
+      "description": "Días de jeep más tranquilos entre lagos y bosques para leopardos y elefantes, y después la fauna del Triángulo Cultural en Kaudulla."
     },
     {
-      "title": "Sigiriya, Pidurangala and Dambulla",
-      "description": "Rock climbs and golden cave temples with village time around Habarana and Sigiriya."
+      "title": "Sigiriya, Pidurangala y Dambulla",
+      "description": "Subidas a rocas y templos dorados en cuevas, con tiempo en la aldea alrededor de Habarana y Sigiriya."
     },
     {
-      "title": "Kandy, tea hills and Ella",
-      "description": "Sacred temple culture, highland tea, Nine Arches, Little Adam’s Peak, and Ravana Falls."
+      "title": "Kandy, colinas de té y Ella",
+      "description": "Cultura de templos sagrados, té de las tierras altas, Nine Arches, Little Adam’s Peak y cascadas de Ravana."
     },
     {
-      "title": "Mirissa, turtles and Galle Fort",
-      "description": "Whales or turtles, kayaking, then a south coast close at Galle Fort and Madu River."
+      "title": "Mirissa, tortugas y fuerte de Galle",
+      "description": "Ballenas o tortugas, kayak y un cierre en la costa sur en el fuerte de Galle y el río Madu."
     }
   ],
   "included": [
@@ -45,36 +45,172 @@
   },
   "itinerary": [
     {
-      "title": "Aeropuerto / Hotel to Wilpattu to Sigiriya",
-      "description": "Bienvenidos a Sri Lanka. Después de que lo recojan en el aeropuerto o en su hotel, viaje al Parque Nacional Wilpattu, el santuario de vida silvestre más grande y antiguo de la isla, famoso por sus lagos naturales (vellosidades). Disfrute de un safari en jeep con posibilidades de observar leopardos, elefantes, osos perezosos, ciervos, cocodrilos y una rica avifauna en un parque tranquilo y menos concurrido. Continúe hacia Sigiriya para pasar la noche."
+      "title": "Aeropuerto / Hotel → Wilpattu → Sigiriya",
+      "description": "Bienvenidos a Sri Lanka. Después de que lo recojan en el aeropuerto o en su hotel, viaje al Parque Nacional Wilpattu, el santuario de vida silvestre más grande y antiguo de la isla, famoso por sus lagos naturales (vellosidades). Disfrute de un safari en jeep con posibilidades de observar leopardos, elefantes, osos perezosos, ciervos, cocodrilos y una rica avifauna en un parque tranquilo y menos concurrido. Continúe hacia Sigiriya para pasar la noche.",
+      "highlights": [
+        "Safari en jeep en el Parque Nacional de Wilpattu",
+        "Fauna entre villus y paisajes de selva"
+      ],
+      "location": {
+        "region": "Provincia Noroccidental"
+      },
+      "images": [
+        {
+          "alt": "Safari de fauna en un parque nacional de Sri Lanka"
+        }
+      ],
+      "accommodation": "Hotel en Sigiriya",
+      "locations": [
+        "Aeropuerto / hotel",
+        "Wilpattu",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya y Habarana",
-      "description": "Experimente la vida del pueblo Hiriwadunna cerca de Habarana: un paseo panorámico por casas de barro y arrozales, un paseo en bote por el lago y cocina tradicional opcional. Camine por la roca Pidurangala para disfrutar de vistas panorámicas de la fortaleza de Sigiriya. Visite el templo de la cueva de Dambulla, declarado Patrimonio de la Humanidad por la UNESCO, con murales antiguos y estatuas de Buda, luego relájese con Ayurveda en el spa Athreya en Sigiriya."
+      "description": "Experimente la vida del pueblo Hiriwadunna cerca de Habarana: un paseo panorámico por casas de barro y arrozales, un paseo en bote por el lago y cocina tradicional opcional. Camine por la roca Pidurangala para disfrutar de vistas panorámicas de la fortaleza de Sigiriya. Visite el templo de la cueva de Dambulla, declarado Patrimonio de la Humanidad por la UNESCO, con murales antiguos y estatuas de Buda, luego relájese con Ayurveda en el spa Athreya en Sigiriya.",
+      "highlights": [
+        "Visita a la aldea y paseo en barca en Habarana / Hiriwadunna",
+        "Caminata a la roca de Pidurangala",
+        "Templo de la cueva de Dambulla",
+        "Spa ayurvédico Athreya"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Visita a una aldea cerca de Habarana",
+          "title": "Visita a la aldea"
+        }
+      ],
+      "accommodation": "Hotel en Sigiriya"
     },
     {
       "title": "Sigiriya",
-      "description": "Safari en jeep por la mañana en el Parque Nacional Kaudulla para observar manadas de elefantes salvajes alrededor del embalse, además de ciervos, monos y aves. Luego, suba a la Roca del León de Sigiriya, la ciudadela de la UNESCO con frescos, el Muro de los Espejos, la Terraza de la Pata del León y vistas desde la cima de los antiguos jardines acuáticos."
+      "description": "Safari en jeep por la mañana en el Parque Nacional Kaudulla para observar manadas de elefantes salvajes alrededor del embalse, además de ciervos, monos y aves. Luego, suba a la Roca del León de Sigiriya, la ciudadela de la UNESCO con frescos, el Muro de los Espejos, la Terraza de la Pata del León y vistas desde la cima de los antiguos jardines acuáticos.",
+      "highlights": [
+        "Safari en el Parque Nacional de Kaudulla",
+        "Sigiriya Lion Rock Fortress"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Viajeros cerca de la fortaleza rocosa de Sigiriya"
+        }
+      ],
+      "accommodation": "Hotel en Sigiriya"
     },
     {
       "title": "Sigiriya Kandy",
-      "description": "Viaje hacia la capital de la colina a través del jardín de hierbas y especias de Matale. En Kandy, visite el Templo de la Reliquia del Diente Sagrado, disfrute de un espectáculo de danza cultural de Kandy en el Kandy Lake Club, haga una pausa en el lago/mirador de Kandy y explore el Museo Gemológico y de Gemas Naturales."
+      "description": "Viaje hacia la capital de la colina a través del jardín de hierbas y especias de Matale. En Kandy, visite el Templo de la Reliquia del Diente Sagrado, disfrute de un espectáculo de danza cultural de Kandy en el Kandy Lake Club, haga una pausa en el lago/mirador de Kandy y explore el Museo Gemológico y de Gemas Naturales.",
+      "highlights": [
+        "Jardín de hierbas y especias de Matale",
+        "Templo de la Reliquia del Diente Sagrado",
+        "Espectáculo cultural en el Kandy Lake Club",
+        "Lago de Kandy y mirador",
+        "Museo gemológico"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Paradas culturales camino de Kandy",
+          "title": "Cultura de Kandy"
+        }
+      ],
+      "accommodation": "Hotel en Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Suba a las tierras altas a través de la Torre Ambuluwawa para disfrutar de vistas de 360° de las montañas, deténgase en las cataratas Ramboda y visite un centro/jardín de té (Damro Labookellie/Blue Field) para ver la producción de té de Ceilán y probar una taza fresca antes de continuar hacia Ella."
+      "title": "De Kandy a Ella",
+      "description": "Suba a las tierras altas a través de la Torre Ambuluwawa para disfrutar de vistas de 360° de las montañas, deténgase en las cataratas Ramboda y visite un centro/jardín de té (Damro Labookellie/Blue Field) para ver la producción de té de Ceilán y probar una taza fresca antes de continuar hacia Ella.",
+      "highlights": [
+        "Ambuluwawa Tower",
+        "Cascada de Ramboda",
+        "Visita a una plantación y fábrica de té"
+      ],
+      "location": {
+        "region": "Provincia de Uva"
+      },
+      "images": [
+        {
+          "alt": "Plantaciones de té en la región montañosa de Sri Lanka",
+          "title": "Región del té"
+        }
+      ],
+      "accommodation": "Hotel en Ella"
     },
     {
       "title": "ella",
-      "description": "Un día completo en Ella: visite el emblemático Puente de los Nueve Arcos, camine por Little Adam's Peak para disfrutar de las vistas de Ella Gap, deténgase en las cataratas Ravana y disfrute de un pintoresco viaje en tren por una zona montañosa a través de plantaciones de té y montañas brumosas."
+      "description": "Un día completo en Ella: visite el emblemático Puente de los Nueve Arcos, camine por Little Adam's Peak para disfrutar de las vistas de Ella Gap, deténgase en las cataratas Ravana y disfrute de un pintoresco viaje en tren por una zona montañosa a través de plantaciones de té y montañas brumosas.",
+      "highlights": [
+        "Puente de los Nueve Arcos",
+        "Little Adam’s Peak",
+        "Cascadas de Ravana",
+        "Trayecto en tren panorámico a Ella"
+      ],
+      "location": {
+        "region": "Provincia de Uva"
+      },
+      "images": [
+        {
+          "alt": "Familia en el Nine Arch Bridge de Ella",
+          "title": "Puente de los Nueve Arcos"
+        }
+      ],
+      "accommodation": "Hotel en Ella",
+      "locations": [
+        "Ella",
+        "Nine Arches",
+        "Cascadas de Ravana"
+      ]
     },
     {
-      "title": "Ella to Mirissa to Yala",
-      "description": "Descienda a la costa sur para observar ballenas y delfines en Mirissa, observe tortugas marinas en Turtle Beach y disfrute de un safari nocturno en kayak hacia Kamburugamuwa mientras la costa se vuelve dorada. Noche cerca de Yala."
+      "title": "Ella → Mirissa → Yala",
+      "description": "Descienda a la costa sur para observar ballenas y delfines en Mirissa, observe tortugas marinas en Turtle Beach y disfrute de un safari nocturno en kayak hacia Kamburugamuwa mientras la costa se vuelve dorada. Noche cerca de Yala.",
+      "highlights": [
+        "Avistamiento de ballenas y delfines en Mirissa",
+        "Playa de las tortugas de Mirissa",
+        "Safari en kayak al atardecer en Mirissa"
+      ],
+      "location": {
+        "region": "Provincia del Sur"
+      },
+      "images": [
+        {
+          "alt": "Costa sur cerca de Mirissa",
+          "title": "Costa de Mirissa"
+        }
+      ],
+      "accommodation": "Hotel en Yala"
     },
     {
-      "title": "Yala to Playa / Aeropuerto",
-      "description": "Final flexible: explore el fuerte holandés de Galle, disfrute de un safari en barco por los manglares del río Madu en Balapitiya y visite el criadero de tortugas en Hikkaduwa. Termine con una estadía en la playa de su elección (Hikkaduwa, Bentota o Kalutara) o traslado al aeropuerto."
+      "title": "Yala → Playa / Aeropuerto",
+      "description": "Final flexible: explore el fuerte holandés de Galle, disfrute de un safari en barco por los manglares del río Madu en Balapitiya y visite el criadero de tortugas en Hikkaduwa. Termine con una estadía en la playa de su elección (Hikkaduwa, Bentota o Kalutara) o traslado al aeropuerto.",
+      "highlights": [
+        "Galle Dutch Fort",
+        "Safari en barco por el río Madu",
+        "Criadero de tortugas de Hikkaduwa",
+        "Estancia en la playa o traslado al aeropuerto (a elegir)"
+      ],
+      "location": {
+        "region": "Provincia del Sur"
+      },
+      "images": [
+        {
+          "alt": "Safari en barco al estilo del río Madu en la costa suroeste",
+          "title": "Safari por el río Madu"
+        }
+      ],
+      "locations": [
+        "Galle",
+        "Balapitiya",
+        "Hikkaduwa",
+        "Bentota / Kalutara / aeropuerto"
+      ]
     }
   ],
   "faqs": [
@@ -89,6 +225,92 @@
     {
       "question": "¿Se puede personalizar el itinerario?",
       "answer": "Sí. Adaptamos el ritmo, los hoteles y las experiencias a tus preferencias."
+    }
+  ],
+  "route": [
+    {
+      "name": "Aeropuerto"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Sigiriya y fauna en un itinerario privado de ocho días por Sri Lanka",
+    "title": "8 días de Wilpattu a la costa"
+  },
+  "gallery": [
+    {
+      "alt": "Elefantes de safari en un parque nacional de Sri Lanka"
+    },
+    {
+      "alt": "Viajeros cerca de la roca de Sigiriya"
+    },
+    {
+      "alt": "Visita a la aldea cerca de Habarana",
+      "title": "Visita a la aldea"
+    },
+    {
+      "alt": "Viajeros en el templo de la cueva de Dambulla"
+    },
+    {
+      "alt": "Familia en el Nine Arch Bridge de Ella"
+    },
+    {
+      "alt": "Safari en barco en la costa suroeste",
+      "title": "Río Madu / costa"
+    },
+    {
+      "alt": "Elefantes en un paisaje de Sri Lanka",
+      "title": "Fauna"
+    },
+    {
+      "alt": "Viajeros explorando con un guía local",
+      "title": "Momentos locales"
+    },
+    {
+      "alt": "Conservación de tortugas marinas en la costa sur",
+      "title": "Criadero de tortugas"
+    }
+  ],
+  "location": {
+    "region": "Toda la isla"
+  },
+  "images": [
+    {
+      "alt": "8 días de Wilpattu a la costa",
+      "title": "8 días de Wilpattu a la costa"
+    }
+  ],
+  "includes": [
+    "Vehículo privado con aire acondicionado",
+    "Conductor profesional de habla inglesa",
+    "Alojamiento y comidas del conductor",
+    "Recogida y traslado de regreso",
+    "Combustible y aparcamiento",
+    "Servicio las 24 horas",
+    "Agua embotellada gratuita",
+    "Hotel de 4 estrellas con media pensión"
+  ],
+  "excludes": [
+    "Entradas",
+    "Almuerzo"
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo elegir dónde termina el día 8?",
+      "answer": "Sí. Después de las paradas en la costa sur puede seguir a un hotel de playa en Hikkaduwa, Bentota o Kalutara, o ir directamente al aeropuerto, como prefiera."
+    },
+    {
+      "question": "¿El avistamiento de ballenas es estacional?",
+      "answer": "El avistamiento de ballenas y delfines en Mirissa suele ser mejor de noviembre a abril. Fuera de temporada sugerimos ver tortugas, kayak u otras alternativas costeras."
+    },
+    {
+      "question": "¿Se puede personalizar el itinerario?",
+      "answer": "Sí. Adaptamos el ritmo, los hoteles y las experiencias a sus preferencias."
     }
   ]
 }

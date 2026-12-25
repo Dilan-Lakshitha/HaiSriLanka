@@ -1,13 +1,37 @@
 [
   {
     "slug": "wildlife-safaris",
-    "title": "Wildlife Safaris",
+    "title": "Viltsafarier",
     "shortDescription": "Privata jeepmorgnar för leopard, elefant och parkljus.",
     "description": "Rör dig i gryningen genom buskmarker, laguner och gräsmarker med en privat jeep och guide som vet när du ska vänta. Från Yala till bredare parkkretsar, safaridagar är temporika för iakttagelser aldrig hastigt konvojkaos och sedan lätta in på södra kustnätter på längre resvägar.",
     "seo": {
       "metaTitle": "Wildlife Safaris i Sri Lanka | Erfarenheter | Hai Sri Lanka",
       "metaDescription": "Privata djursafari med Hai Sri Lanka Yala safari, elefanter och noggrant tempofyllda parkmorgnar."
-    }
+    },
+    "highlights": [
+      "Privata jeepsafarier i gryningen",
+      "Leopardernas och elefanternas livsmiljö i parkerna i söder",
+      "Lugnt tempo med erfarna spårare",
+      "Passar perfekt ihop med vistelser på sydkusten"
+    ],
+    "images": [
+      {
+        "alt": "Elefanthjord sedd från en safarijeep",
+        "title": "Elefanter på safari"
+      },
+      {
+        "alt": "Leopard som vilar på en sandig väg",
+        "title": "Leopardobservation"
+      },
+      {
+        "alt": "Elefanter som badar i en flod",
+        "title": "Elefanter vid floden"
+      },
+      {
+        "alt": "Landskap i Yala nationalpark",
+        "title": "Landskap i Yala"
+      }
+    ]
   },
   {
     "slug": "elephant-encounters",
@@ -17,7 +41,31 @@
     "seo": {
       "metaTitle": "Elefantupplevelser i Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Planera möten med etiska elefanter med bad i Hai Sri Lanka, skogsturer och stunder med kulturtriangelns djurliv."
-    }
+    },
+    "highlights": [
+      "Flodbad med guider",
+      "Elefantritter i skogen nära Sigiriya",
+      "Endast etiska partner där djurens välfärd kommer först",
+      "Minnesvärt för familjer och par"
+    ],
+    "images": [
+      {
+        "alt": "Gäster som badar en elefant i floden",
+        "title": "Elefantbad"
+      },
+      {
+        "alt": "Par på elefantritt i skogen",
+        "title": "Ritt genom skogen"
+      },
+      {
+        "alt": "Gäster som rider på en elefant nära Sigiriya",
+        "title": "Elefanterna i Sigiriya"
+      },
+      {
+        "alt": "Elefanter som går genom en stad på Sri Lanka",
+        "title": "Elefanter i staden"
+      }
+    ]
   },
   {
     "slug": "temple-heritage",
@@ -27,7 +75,31 @@
     "seo": {
       "metaTitle": "Tempel- och kulturarvsupplevelser | Hai Sri Lanka",
       "metaDescription": "Utforska Sri Lankas tempel och arv med Hai Sri Lanka Dambulla, Kandy och Cultural Triangle privata turer."
-    }
+    },
+    "highlights": [
+      "Dambullas grottempel och Gyllene templet",
+      "Tandtemplet i Kandy",
+      "Kulturtriangelns heliga städer",
+      "Lokala värdar för etikett och berättelser"
+    ],
+    "images": [
+      {
+        "alt": "Resenärer vid Dambullas grottempel",
+        "title": "Dambullas grottor"
+      },
+      {
+        "alt": "Gyllene templet i Dambulla",
+        "title": "Gyllene templet"
+      },
+      {
+        "alt": "Ceremoniella elefanter vid Tandtemplet",
+        "title": "Kultur i Kandy"
+      },
+      {
+        "alt": "Tempelområde i Kandy",
+        "title": "Tempel i Kandy"
+      }
+    ]
   },
   {
     "slug": "mangrove-boat-safaris",
@@ -37,7 +109,31 @@
     "seo": {
       "metaTitle": "Mangrovebåtsafari | Erfarenheter | Hai Sri Lanka",
       "metaDescription": "Privata mangrovebåtsafari med Hai Sri Lanka tysta kanaler, vilda djur och Gallekustdagar."
-    }
+    },
+    "highlights": [
+      "Privata kanaler genom mangroven",
+      "Fågelliv och lagunlandskap",
+      "Perfekt kombination med dagsturer till Galle",
+      "Lugnt äventyr för alla åldrar"
+    ],
+    "images": [
+      {
+        "alt": "Gäster på båtsafari i mangroven",
+        "title": "Mangrovebåt"
+      },
+      {
+        "alt": "Sydkusten nära Galle",
+        "title": "Sydkusten"
+      },
+      {
+        "alt": "Landskap vid sydkusten",
+        "title": "Kustljus"
+      },
+      {
+        "alt": "Gäster som njuter av en dag vid kusten med sin guide",
+        "title": "Dagar vid kusten"
+      }
+    ]
   },
   {
     "slug": "tuk-tuk-adventures",
@@ -47,17 +143,64 @@
     "seo": {
       "metaTitle": "Tuk Tuk äventyr i Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Privata tuk tuk äventyr med Hai Sri Lanka lokala banor, flexibla stadsstopp och utomhusresor."
-    }
+    },
+    "highlights": [
+      "Rundturer i det fria genom städer och orter",
+      "Fotogeniska lokala kvarter",
+      "Flexibla stopp med din guide",
+      "En härlig start på vilken dagstur som helst"
+    ],
+    "images": [
+      {
+        "alt": "Gäster och guide som ler i en tuktuk",
+        "title": "Tuktuktur"
+      },
+      {
+        "alt": "Colombos stadsbild för tuktukturer",
+        "title": "Stadsrundor"
+      },
+      {
+        "alt": "Gatorna i Kandy och vägarna runt sjön",
+        "title": "Turer i Kandy"
+      },
+      {
+        "alt": "Galle Fort och kustvägar",
+        "title": "Gränderna i Galle"
+      }
+    ]
   },
   {
     "slug": "highland-scenic",
-    "title": "Highland & Scenic Rails",
+    "title": "Högland och natursköna tåg",
     "shortDescription": "Tedimma, Nine Arch Bridge och sval bergsluft.",
     "description": "Klättra in i Sri Lankas bergsland för tebackar, ikoniska broar och natursköna tågfönster. Ella och teland levererar mjuka äventyrsvandringar, svala morgnar och utsiktsplatser som tjänar sin plats på klassiska ö-rutter.",
     "seo": {
-      "metaTitle": "Highland & Scenic Rail Experiences | Hai Sri Lanka",
+      "metaTitle": "Högland och natursköna tågresor | Hai Sri Lanka",
       "metaDescription": "Upptäck Ella och teland med Hai Sri Lanka Nine Arch Bridge, höglandståg och privata bergsvägar."
-    }
+    },
+    "highlights": [
+      "Utsiktsplatser vid Nine Arch Bridge",
+      "Promenader bland teplantager och provningar",
+      "Natursköna tågsträckor i höglandet",
+      "Boutiqueboenden i svalt klimat"
+    ],
+    "images": [
+      {
+        "alt": "Familj vid Nine Arch Bridge i Ella"
+      },
+      {
+        "alt": "Nine Arch Bridge bland teodlingarna i Ella",
+        "title": "Höglandet kring Ella"
+      },
+      {
+        "alt": "Teplantager i höglandet",
+        "title": "Teodlingarna"
+      },
+      {
+        "alt": "Nine Arch Bridge över teplantagerna",
+        "title": "Höglandslandskap"
+      }
+    ]
   },
   {
     "slug": "village-life",
@@ -67,7 +210,31 @@
     "seo": {
       "metaTitle": "Village Life Experiences i Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Upplev Sri Lankas byliv med Hai Sri Lanka traktorturer, lokala värdar och gästfrihet på landsbygden."
-    }
+    },
+    "highlights": [
+      "Traktorturer i byn och på landsbygden",
+      "Lokala måltider och värdfamiljer",
+      "Risfält och landsbygdsfotografi",
+      "Autentiskt tempo bort från folkmassorna"
+    ],
+    "images": [
+      {
+        "alt": "Familj på traktortur i byn",
+        "title": "Traktor i byn"
+      },
+      {
+        "alt": "Gäster som njuter av kungskokosnötter med en lokal värd",
+        "title": "Lokal gästfrihet"
+      },
+      {
+        "alt": "Familj som utforskar landsbygdsstigar",
+        "title": "Landsbygdsstigar"
+      },
+      {
+        "alt": "Historisk landsbygd nära byarna i Kulturtriangeln",
+        "title": "Historisk landsbygd"
+      }
+    ]
   },
   {
     "slug": "cycling-trails",
@@ -77,6 +244,30 @@
     "seo": {
       "metaTitle": "Cykelleder i Sri Lanka | Erfarenheter | Hai Sri Lanka",
       "metaDescription": "Cykla Sri Lankas landsbygd med Hai Sri Lanka guidade stigar, familjevänligt tempo och natursköna höglandsstråk."
-    }
+    },
+    "highlights": [
+      "Guidade stigar genom grönskan",
+      "Familjevänligt tempo efter önskemål",
+      "Natursköna landsbygd och vägar under trädkronorna",
+      "Aktiv balans på lyxresor"
+    ],
+    "images": [
+      {
+        "alt": "Familj som cyklar på en tropisk stig",
+        "title": "Cykling med familjen"
+      },
+      {
+        "alt": "Gäster på cykeltur",
+        "title": "Cykeltur"
+      },
+      {
+        "alt": "Höglandslandskap för aktiva dagar",
+        "title": "Aktivt högland"
+      },
+      {
+        "alt": "Landsbygdslandskap längs cykelvägarna",
+        "title": "Landsbygdsrutter"
+      }
+    ]
   }
 ]

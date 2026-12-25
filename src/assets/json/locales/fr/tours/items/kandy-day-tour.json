@@ -56,8 +56,82 @@
   "itinerary": [
     {
       "title": "Kandy : culture, jardins, thé et éléphants",
-      "description": "Prise en charge le matin, puis circuit privé : Pinnawala ou parc à éléphants, jardin d’épices, plantation et usine de thé, jardin botanique de Peradeniya, Temple de la Dent ou Nelligala, et atelier de batik et de saris. Retour à l’hôtel le soir."
+      "description": "Prise en charge le matin, puis circuit privé : Pinnawala ou parc à éléphants, jardin d’épices, plantation et usine de thé, jardin botanique de Peradeniya, Temple de la Dent ou Nelligala, et atelier de batik et de saris. Retour à l’hôtel le soir.",
+      "highlights": [
+        "Temple de la Dent ou temple de Nelligala",
+        "Jardin botanique national de Peradeniya",
+        "Visite d’une plantation et d’une fabrique de thé",
+        "Orphelinat des éléphants de Pinnawala ou activité au parc des éléphants",
+        "Jardin d’herbes et d’épices ayurvédiques de Ceylan",
+        "Atelier de batik et de saris de Ceylan"
+      ],
+      "location": {
+        "region": "Province du Centre"
+      },
+      "images": [
+        {
+          "alt": "Temple de la Relique de la Dent à Kandy",
+          "title": "Temple de la Dent"
+        }
+      ],
+      "optionalActivities": [
+        "En option : temple de Nelligala au lieu du temple de la Dent",
+        "En option : activité au parc des éléphants au lieu de Pinnawala"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Kandy",
+    "Peradeniya",
+    "Pinnawala",
+    "Province du Centre"
+  ],
+  "heroImage": {
+    "alt": "Temple de la Relique de la Dent à Kandy lors d’une excursion privée",
+    "title": "Excursion d’une journée à Kandy"
+  },
+  "gallery": [
+    {
+      "alt": "Procession cérémonielle au temple de la Dent à Kandy",
+      "title": "Temple de la Dent"
+    },
+    {
+      "alt": "Temple de la Dent sacrée à Kandy illuminé la nuit",
+      "title": "Temple de la Dent la nuit"
+    },
+    {
+      "alt": "Voyageurs visitant une plantation de thé près de Kandy",
+      "title": "Plantation et fabrique de thé"
+    },
+    {
+      "alt": "Éléphants au bord de la rivière près de Pinnawala",
+      "title": "Éléphants de Pinnawala"
+    },
+    {
+      "alt": "Voyageurs avec des éléphants dans un parc au bord de la rivière",
+      "title": "Activité au parc des éléphants"
+    }
+  ],
+  "location": {
+    "region": "Province du Centre"
+  },
+  "images": [
+    {
+      "alt": "Temple de la Relique de la Dent à Kandy",
+      "title": "Excursion d’une journée à Kandy"
+    }
+  ],
+  "includes": [
+    "Véhicule privé climatisé",
+    "Chauffeur professionnel anglophone",
+    "Prise en charge et dépose",
+    "Carburant et frais de stationnement",
+    "Service 24 h/24",
+    "Eau en bouteille offerte"
+  ],
+  "excludes": [
+    "Droits d’entrée",
+    "Déjeuner"
+  ]
 }

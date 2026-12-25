@@ -15,7 +15,7 @@
         <app-ui-container>
           <div class="blog-detail__hero-copy">
             <app-breadcrumb />
-            <p class="blog-detail__eyebrow">Travel journal</p>
+            <p class="blog-detail__eyebrow">{{ 'ui.travelJournal' | transloco }}</p>
             <h1>{{ post.title }}</h1>
             <p class="blog-detail__excerpt">{{ post.excerpt }}</p>
             <div class="blog-detail__meta">
@@ -34,7 +34,7 @@
           <div class="blog-detail__layout">
             <div class="blog-detail__article" appReveal>
               @if (post.tags?.length) {
-                <ul class="blog-detail__tags" aria-label="Tags">
+                <ul class="blog-detail__tags" [attr.aria-label]="'ui.tags' | transloco">
                   @for (tag of post.tags; track tag) {
                     <li>{{ tag }}</li>
                   }
@@ -51,32 +51,31 @@
                   variant="primary"
                   [routerLink]="['/', vm.lang, 'contact']"
                 >
-                  Plan with us
+                  {{ 'ui.planWithUs' | transloco }}
                 </a>
                 <a
                   appUiButton
                   variant="ghost"
                   [routerLink]="['/', vm.lang, 'blog']"
                 >
-                  Back to journal
+                  {{ 'ui.backToJournal' | transloco }}
                 </a>
               </div>
             </div>
 
             <aside class="blog-detail__aside" appReveal>
               <div class="blog-detail__panel">
-                <p class="blog-detail__label">Continue planning</p>
-                <h2>Build this into a private journey</h2>
+                <p class="blog-detail__label">{{ 'ui.continuePlanning' | transloco }}</p>
+                <h2>{{ 'ui.buildPrivateJourney' | transloco }}</h2>
                 <p>
-                  Tell us your dates and interests we will shape a calm Sri
-                  Lanka route around what you just read.
+                  {{ 'ui.blogCtaBody' | transloco }}
                 </p>
                 <a
                   appUiButton
                   variant="primary"
                   [routerLink]="['/', vm.lang, 'sri-lanka-tours']"
                 >
-                  Explore tours
+                  {{ 'ui.exploreTours' | transloco }}
                 </a>
               </div>
             </aside>
@@ -89,10 +88,10 @@
   } @else {
     <section class="blog-detail__missing">
       <app-ui-container>
-        <h1>Article not found</h1>
-        <p>This journal piece isn’t available browse all articles instead.</p>
+        <h1>{{ 'ui.articleNotFound' | transloco }}</h1>
+        <p>{{ 'ui.articleNotFoundBody' | transloco }}</p>
         <a appUiButton variant="primary" [routerLink]="['/', vm.lang, 'blog']">
-          Back to journal
+          {{ 'ui.backToJournal' | transloco }}
         </a>
       </app-ui-container>
     </section>

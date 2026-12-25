@@ -10,19 +10,19 @@
   "highlights": [
     {
       "title": "Sigiriya or Pidurangala",
-      "description": "Climb Lion Rock or the quieter Pidurangala ridge, with village life or an elephant safari option in the Cultural Triangle."
+      "description": "Gravissez le Rocher du Lion ou la crête plus calme de Pidurangala, avec la vie de village ou un safari éléphants dans le Triangle culturel."
     },
     {
-      "title": "Dambulla, spice and Kandy culture",
-      "description": "Cave temples, a spice garden stop, and a Kandyan cultural evening as you travel into the hill capital."
+      "title": "Dambulla, épices et culture de Kandy",
+      "description": "Temples rupestres, arrêt dans un jardin d’épices et soirée culturelle kandyenne sur la route de la capitale des collines."
     },
     {
-      "title": "Temple of the Tooth, tea and Ella",
-      "description": "Sacred Kandy, tea country roads, and arrival in Ella’s cool highlands."
+      "title": "Temple de la Dent, thé et Ella",
+      "description": "Kandy la sacrée, les routes du pays du thé et l’arrivée dans les hautes terres fraîches d’Ella."
     },
     {
-      "title": "Train, Yala and the south coast",
-      "description": "A scenic rail segment, Yala safari, then Mirissa, Galle Fort, and Bentota to close the circuit."
+      "title": "Train, Yala et côte sud",
+      "description": "Un trajet ferroviaire pittoresque, un safari à Yala, puis Mirissa, le fort de Galle et Bentota pour boucler le circuit."
     }
   ],
   "included": [
@@ -45,24 +45,116 @@
   },
   "itinerary": [
     {
-      "title": "BIA / Hôtel to Sigiriya",
-      "description": "Voyagez à l'intérieur des terres jusqu'à Sigiriya pour une visite du village ou un safari à dos d'éléphant à Minneriya, Kaudulla ou Hurulu Eco Park, ainsi qu'à Pidurangala ou Lion Rock."
+      "title": "BIA / Hôtel → Sigiriya",
+      "description": "Voyagez à l'intérieur des terres jusqu'à Sigiriya pour une visite du village ou un safari à dos d'éléphant à Minneriya, Kaudulla ou Hurulu Eco Park, ainsi qu'à Pidurangala ou Lion Rock.",
+      "highlights": [
+        "Visite du village ou safari à Minneriya / Kaudulla / parc écologique",
+        "Rocher de Pidurangala / Rocher du Lion"
+      ],
+      "location": {
+        "region": "Province du Centre"
+      },
+      "images": [
+        {
+          "alt": "Voyageurs près du rocher de Sigiriya"
+        }
+      ],
+      "accommodation": "Hôtel à Sigiriya",
+      "locations": [
+        "Aéroport BIA / hôtel",
+        "Sigiriya"
+      ]
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Quittez le Triangle via le temple de la grotte de Dambulla et le jardin des épices de Matale, puis visitez un musée de pierres précieuses et assistez à une danse culturelle de Kandyan en soirée."
+      "title": "De Sigiriya à Kandy",
+      "description": "Quittez le Triangle via le temple de la grotte de Dambulla et le jardin des épices de Matale, puis visitez un musée de pierres précieuses et assistez à une danse culturelle de Kandyan en soirée.",
+      "highlights": [
+        "Visite du temple rupestre de Dambulla",
+        "Jardin d’épices de Matale",
+        "Musée des pierres précieuses",
+        "Danse culturelle de Kandy"
+      ],
+      "location": {
+        "region": "Province du Centre"
+      },
+      "images": [
+        {
+          "alt": "Voyageurs au temple rupestre de Dambulla"
+        }
+      ],
+      "accommodation": "Hôtel à Kandy"
     },
     {
       "title": "Kandy Ella",
-      "description": "Matinée au Temple de la Relique de la Dent, puis montée dans la région du thé pour une visite d'une plantation et d'une usine avant une visite de la ville d'Ella."
+      "description": "Matinée au Temple de la Relique de la Dent, puis montée dans la région du thé pour une visite d'une plantation et d'une usine avant une visite de la ville d'Ella.",
+      "highlights": [
+        "Temple de la Relique de la Dent",
+        "Visite de la plantation et de la fabrique de thé",
+        "Visite d’Ella"
+      ],
+      "location": {
+        "region": "Province d’Uva"
+      },
+      "images": [
+        {
+          "alt": "Famille au Nine Arch Bridge à Ella"
+        }
+      ],
+      "accommodation": "Hôtel à Ella",
+      "locations": [
+        "Kandy",
+        "Pays du thé",
+        "Ella"
+      ]
     },
     {
       "title": "Ella Yala",
-      "description": "Montez à bord du train panoramique à travers les collines, faites une pause aux chutes de Ravana, puis continuez vers Yala pour un safari dans le parc national."
+      "description": "Montez à bord du train panoramique à travers les collines, faites une pause aux chutes de Ravana, puis continuez vers Yala pour un safari dans le parc national.",
+      "highlights": [
+        "Trajet en train",
+        "Cascade de Ravana",
+        "Safari au parc national de Yala"
+      ],
+      "location": {
+        "region": "Province du Sud"
+      },
+      "images": [
+        {
+          "alt": "Safari animalier au parc national de Yala"
+        }
+      ],
+      "accommodation": "Hôtel à Yala",
+      "locations": [
+        "Ella",
+        "Chutes de Ravana",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Dépose",
-      "description": "Finale côtière avec observation des dauphins et des baleines à Mirissa, Galle Dutch Fort, une écloserie de tortues et un safari en bateau Bentota avant le retour à votre hôtel ou à l'aéroport."
+      "title": "D’Yala à Dépose",
+      "description": "Finale côtière avec observation des dauphins et des baleines à Mirissa, Galle Dutch Fort, une écloserie de tortues et un safari en bateau Bentota avant le retour à votre hôtel ou à l'aéroport.",
+      "highlights": [
+        "Observation des dauphins et des baleines à Mirissa",
+        "Galle Dutch Fort",
+        "Écloserie de tortues",
+        "Safari en bateau à Bentota",
+        "Dépose à l’hôtel / à l’aéroport"
+      ],
+      "location": {
+        "region": "Province du Sud"
+      },
+      "images": [
+        {
+          "alt": "Safari en bateau sur la côte sud",
+          "title": "Safari en bateau à Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hôtel / aéroport"
+      ]
     }
   ],
   "faqs": [
@@ -73,6 +165,87 @@
     {
       "question": "L’observation des baleines est elle saisonnière ?",
       "answer": "L'observation des dauphins et des baleines à Mirissa est généralement meilleure de novembre à avril. En dehors de la haute saison, nous vous proposons d'autres alternatives côtières."
+    }
+  ],
+  "route": [
+    {
+      "name": "Aéroport"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Rocher de Sigiriya lors d’un circuit privé de cinq jours au Sri Lanka",
+    "title": "4 nuits 5 jours"
+  },
+  "gallery": [
+    {},
+    {
+      "alt": "Voyageurs au temple rupestre de Dambulla en route vers Kandy"
+    },
+    {
+      "alt": "Famille au Nine Arch Bridge à Ella"
+    },
+    {
+      "alt": "Safari animalier au parc national de Yala"
+    },
+    {
+      "alt": "Safari en bateau sur la côte sud près de Galle et Bentota",
+      "title": "Côte sud"
+    },
+    {
+      "alt": "Voyageurs baignant un éléphant dans la rivière",
+      "title": "Expérience avec les éléphants"
+    },
+    {
+      "alt": "Éléphants se baignant dans une rivière du Sri Lanka",
+      "title": "Éléphants de rivière"
+    },
+    {
+      "alt": "Famille lors d’une balade en tracteur dans un village du Sri Lanka",
+      "title": "Visite du village"
+    },
+    {
+      "alt": "Voyageurs et guide souriants dans un tuk tuk",
+      "title": "Moments en tuk tuk"
+    }
+  ],
+  "location": {
+    "region": "Toute l’île"
+  },
+  "images": [
+    {
+      "alt": "4 nuits 5 jours",
+      "title": "4 nuits 5 jours"
+    }
+  ],
+  "includes": [
+    "Véhicule privé climatisé",
+    "Chauffeur professionnel anglophone",
+    "Hébergement et repas du chauffeur",
+    "Prise en charge et dépose",
+    "Carburant et frais de stationnement",
+    "Service 24 h/24",
+    "Eau en bouteille offerte",
+    "Hôtel 4 étoiles en demi pension"
+  ],
+  "excludes": [
+    "Droits d’entrée",
+    "Déjeuner"
+  ],
+  "faq": [
+    {
+      "question": "L’itinéraire peut il être personnalisé ?",
+      "answer": "Oui. Nous adaptons le rythme, les hôtels et les expériences à vos envies, par exemple le choix entre visite du village et safari éléphants le jour 1."
+    },
+    {
+      "question": "L’observation des baleines est elle saisonnière ?",
+      "answer": "L’observation des dauphins et des baleines à Mirissa est généralement idéale de novembre à avril. Hors saison, nous proposons d’autres activités côtières."
     }
   ]
 }

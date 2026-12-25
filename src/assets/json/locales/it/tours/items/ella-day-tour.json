@@ -48,7 +48,31 @@
   "itinerary": [
     {
       "title": "Altopiani di Ella e Elephant Transit Home",
-      "description": "Ritiro al mattino e trasferimento verso Ella. Ponte Nine Arch, escursione a Little Adam's Peak, cascate Ravana Ella e Elephant Transit Home vicino a Udawalawe (ingresso escluso). Ritorno in hotel la sera."
+      "description": "Ritiro al mattino e trasferimento verso Ella. Ponte Nine Arch, escursione a Little Adam's Peak, cascate Ravana Ella e Elephant Transit Home vicino a Udawalawe (ingresso escluso). Ritorno in hotel la sera.",
+      "highlights": [
+        "Nine Arch Bridge, passeggiata sul viadotto e sosta fotografica",
+        "Little Adam’s Peak, facile escursione e vista dalla cima",
+        "Cascate di Ravana, sosta lungo la strada",
+        "Elephant Transit Home, visita al pasto dei cuccioli vicino a Udawalawe (biglietti esclusi)"
+      ],
+      "location": {
+        "region": "Provincia di Uva"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge sopra la regione del tè di Ella"
+        }
+      ],
+      "locations": [
+        "Nine Arch Bridge",
+        "Little Adam’s Peak",
+        "Cascate di Ravana a Ella",
+        "Elephant Transit Home"
+      ],
+      "optionalActivities": [
+        "Facoltativo: zipline Flying Ravana (attività non inclusa)",
+        "Facoltativo: più tempo ai belvedere sul tè o una sosta in un caffè a Ella"
+      ]
     }
   ],
   "faqs": [
@@ -66,7 +90,83 @@
     },
     {
       "question": "Come si calcolano i prezzi?",
-      "answer": "Le tariffe sono per veicolo privato e guida: 1 viaggiatore 240 $, 2 viaggiatori 330 $, 3 viaggiatori 420 $, 4 viaggiatori 510 $, 5 viaggiatori 600 $ e 6 viaggiatori 690 $ in totale. La prenotazione online copre 1 to 6 ospiti; per 7 o più scegliete 7+ o scriveteci su WhatsApp."
+      "answer": "Le tariffe sono per veicolo privato e guida: 1 viaggiatore 240 $, 2 viaggiatori 330 $, 3 viaggiatori 420 $, 4 viaggiatori 510 $, 5 viaggiatori 600 $ e 6 viaggiatori 690 $ in totale. La prenotazione online copre 1 a 6 ospiti; per 7 o più scegliete 7+ o scriveteci su WhatsApp."
+    }
+  ],
+  "destinations": [
+    "Ella",
+    "Nine Arch Bridge",
+    "Udawalawe",
+    "Provincia di Uva"
+  ],
+  "route": [
+    {},
+    {
+      "name": "Little Adam’s Peak"
+    },
+    {
+      "name": "Cascate di Ravana a Ella"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Nine Arch Bridge a Ella in un tour privato giornaliero",
+    "title": "Escursione di un giorno a Ella"
+  },
+  "gallery": [
+    {
+      "alt": "Famiglia in visita al Nine Arch Bridge di Ella"
+    },
+    {
+      "alt": "Nine Arch Bridge sopra le piantagioni di tè",
+      "title": "Altopiano di Ella"
+    },
+    {
+      "alt": "Cascate di Ravana vicino a Ella",
+      "title": "Cascate di Ravana a Ella"
+    },
+    {
+      "alt": "Piantagioni di tè vicino a Ella",
+      "title": "Regione del tè"
+    },
+    {
+      "alt": "Ospiti al belvedere delle cascate di Ravana durante l’escursione a Ella",
+      "title": "Cascate di Ravana con gli ospiti"
+    },
+    {
+      "alt": "Zipline Flying Ravana sopra le colline di Ella",
+      "title": "Zipline Flying Ravana"
+    }
+  ],
+  "location": {
+    "region": "Provincia di Uva"
+  },
+  "images": [
+    {
+      "alt": "Escursione a Ella, Nine Arch Bridge",
+      "title": "Escursione di un giorno a Ella"
+    }
+  ],
+  "includes": [
+    "Veicolo privato con aria condizionata",
+    "Autista professionista di lingua inglese",
+    "Prelievo e riaccompagnamento",
+    "Carburante e parcheggi",
+    "Servizio 24 ore su 24",
+    "Acqua in bottiglia gratuita"
+  ],
+  "excludes": [
+    "Biglietti d’ingresso",
+    "Pranzo"
+  ],
+  "faq": [
+    {
+      "question": "È un tour privato?",
+      "answer": "Sì. L’escursione a Ella è privata per il vostro gruppo, con veicolo dedicato e autista guida."
+    },
+    {
+      "question": "L’ingresso all’Elephant Transit Home è incluso?",
+      "answer": "No. I biglietti dell’ETH si pagano sul posto e non sono inclusi nel prezzo del tour."
     }
   ]
 }

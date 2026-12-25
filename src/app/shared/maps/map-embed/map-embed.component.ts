@@ -8,8 +8,10 @@ import {
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import type { GeoPoint } from '../../../core/models/tour.model';
 import { MapsService } from '../../../core/services/maps.service';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
+  imports: [TranslocoPipe],
   selector: 'app-map-embed',
   standalone: true,
   templateUrl: './map-embed.component.html',

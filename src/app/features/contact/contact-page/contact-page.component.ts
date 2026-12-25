@@ -27,7 +27,7 @@ import { UiContainerComponent } from '../../../shared/ui/container/ui-container.
 
 const HERO_IMAGE: ImageAsset = {
   src: '/assets/images/destinations/colombo.webp',
-  alt: 'Colombo waterfront and city skyline, Sri Lanka',
+  alt: 'ui.altContact',
   title: 'Colombo',
   width: 1600,
   height: 900,
@@ -144,7 +144,7 @@ export class ContactPageComponent implements OnInit {
             typeof err.error?.message === 'string' ? err.error.message : null;
           this.errorMessage.set(
             apiMessage ||
-              'Could not send your message right now. Please try WhatsApp or email us directly.',
+              this.transloco.translate('ui.contactError'),
           );
         },
       });

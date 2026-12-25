@@ -9,20 +9,20 @@
   "travelStyle": "Vilda djur och växter",
   "highlights": [
     {
-      "title": "Wilpattu and dry zone safaris",
-      "description": "Wild lakes at Wilpattu, then Minneriya or Kaudulla for elephants in the Cultural Triangle."
+      "title": "Safarier i Wilpattu och den torra zonen",
+      "description": "Vilda sjöar i Wilpattu, sedan Minneriya eller Kaudulla för elefanter i Kulturtriangeln."
     },
     {
-      "title": "Sigiriya, Pidurangala and Trincomalee",
-      "description": "Rock fortresses then the east coast for dolphins, whales, and marine days."
+      "title": "Sigiriya, Pidurangala och Trincomalee",
+      "description": "Klippfästningar och sedan östkusten för delfiner, valar och havsdagar."
     },
     {
-      "title": "Kandy culture and highland tea",
-      "description": "The Temple of the Tooth, lake city, and a slow climb into Nuwara Eliya and Ella."
+      "title": "Kultur i Kandy och te från höglandet",
+      "description": "Tandtemplet, sjöstaden och en lugn färd upp till Nuwara Eliya och Ella."
     },
     {
-      "title": "Ella, Galle Fort and Bentota",
-      "description": "Hill viewpoints, then the south coast, fort walls, turtles, and a beach close before Colombo."
+      "title": "Ella, Galle Fort och Bentota",
+      "description": "Utsiktsplatser i bergen, sedan sydkusten, fästningsmurar, sköldpaddor och en stranddag före Colombo."
     }
   ],
   "included": [
@@ -45,62 +45,327 @@
   },
   "itinerary": [
     {
-      "title": "Flygplats/hotell to Wilpattu",
-      "description": "Res norrut till Wilpattu för en safari i en av Sri Lankas äldsta och vildaste nationalparker och övernatta sedan nära Wilpattu eller Anuradhapura."
+      "title": "Flygplats/hotell → Wilpattu",
+      "description": "Res norrut till Wilpattu för en safari i en av Sri Lankas äldsta och vildaste nationalparker och övernatta sedan nära Wilpattu eller Anuradhapura.",
+      "highlights": [
+        "Safari i Wilpattu nationalpark"
+      ],
+      "location": {
+        "region": "Nordvästra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Viltsafari på Sri Lanka"
+        }
+      ],
+      "accommodation": "Hotell i Wilpattu / Anuradhapura",
+      "locations": [
+        "Flygplats / hotell",
+        "Wilpattu"
+      ]
     },
     {
-      "title": "Wilpattu to Sigiriya",
-      "description": "Fortsätt till Sigiriya för att bestiga Lion Rock, njut av en bytur och varva ner med en Ayurveda massage."
+      "title": "Från Wilpattu till Sigiriya",
+      "description": "Fortsätt till Sigiriya för att bestiga Lion Rock, njut av en bytur och varva ner med en Ayurveda massage.",
+      "highlights": [
+        "Besök vid klippfästningen Sigiriya",
+        "Bytur",
+        "Ayurvedamassage"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Gäster nära Sigiriyaklippan"
+        }
+      ],
+      "accommodation": "Hotell i Sigiriya"
     },
     {
       "title": "Sigiriya",
-      "description": "Klättra upp Pidurangala för soluppgång eller panoramautsikt, sedan en elefantsafari vid Minneriya, Kaudulla eller Hurulu Eco Park."
+      "description": "Klättra upp Pidurangala för soluppgång eller panoramautsikt, sedan en elefantsafari vid Minneriya, Kaudulla eller Hurulu Eco Park.",
+      "highlights": [
+        "Besök vid Pidurangalaklippan",
+        "Safari i Minneriya / Kaudulla / ekopark"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Elefanter i en ekopark i Kulturtriangeln"
+        }
+      ],
+      "accommodation": "Hotell i Sigiriya"
     },
     {
-      "title": "Sigiriya to Trincomalee",
-      "description": "Gå över till östkusten för Koneswaram Hindu Temple och Lover's Leap utsiktspunkter ovanför Indiska oceanen."
+      "title": "Från Sigiriya till Trincomalee",
+      "description": "Gå över till östkusten för Koneswaram Hindu Temple och Lover's Leap utsiktspunkter ovanför Indiska oceanen.",
+      "highlights": [
+        "Hindutemplet Koneswaram",
+        "Lover’s Leap"
+      ],
+      "location": {
+        "region": "Östra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Östkusten nära Trincomalee"
+        }
+      ],
+      "accommodation": "Hotell i Trincomalee"
     },
     {
       "title": "Trincomalee",
-      "description": "En hel östkustdag för delfin- och valskådning, dykning och snorkling i klart vatten."
+      "description": "En hel östkustdag för delfin- och valskådning, dykning och snorkling i klart vatten.",
+      "highlights": [
+        "Delfin och valskådning",
+        "Dykning",
+        "Snorkling"
+      ],
+      "location": {
+        "region": "Östra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Trincomalees kustvatten för valskådning och dykning",
+          "title": "Aktiviteter på östkusten"
+        }
+      ],
+      "accommodation": "Hotell i Trincomalee"
     },
     {
-      "title": "Trincomalee to Kandy",
-      "description": "Återvänd inåt landet via Dambulla Cave Temple och Matale Spice Garden, sedan ett ädelstensmuseum, Upper Lake Drive och Kandyan kulturdans."
+      "title": "Från Trincomalee till Kandy",
+      "description": "Återvänd inåt landet via Dambulla Cave Temple och Matale Spice Garden, sedan ett ädelstensmuseum, Upper Lake Drive och Kandyan kulturdans.",
+      "highlights": [
+        "Besök i Dambullas grottempel",
+        "Besök i kryddträdgården i Matale",
+        "Ädelstensmuseum",
+        "Tur längs övre sjön",
+        "Kandysk kulturdans"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Resenärer vid Dambullas grottempel"
+        }
+      ],
+      "accommodation": "Hotell i Kandy"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Morgon vid Temple of the Tooth Relic, klättra sedan upp i tekullarna med Ambuluwawa Tower, ett plantage- och fabriksbesök och en stadsrundtur i Nuwara Eliya."
+      "title": "Från Kandy till Nuwara Eliya",
+      "description": "Morgon vid Temple of the Tooth Relic, klättra sedan upp i tekullarna med Ambuluwawa Tower, ett plantage- och fabriksbesök och en stadsrundtur i Nuwara Eliya.",
+      "highlights": [
+        "Besök i Tandreliktemplet",
+        "Ambuluwawa Tower",
+        "Besök på teplantage och tefabrik",
+        "Stadsrundtur"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Teplantager nära Nuwara Eliya",
+          "title": "Teodlingarna"
+        }
+      ],
+      "accommodation": "Hotell i Nuwara Eliya"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Tidig vandring i Horton Plains National Park, fortsätt sedan till Ella med natursköna tåg genom kullarna."
+      "title": "Från Nuwara Eliya till Ella",
+      "description": "Tidig vandring i Horton Plains National Park, fortsätt sedan till Ella med natursköna tåg genom kullarna.",
+      "highlights": [
+        "Vandring i Horton Plains nationalpark",
+        "Tågresa"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Familj som njuter av höglandet kring Ella"
+        }
+      ],
+      "accommodation": "Hotell i Ella"
     },
     {
       "title": "Ella",
-      "description": "En avslappnad Ella dag, stadsrundtur på morgonen, sedan ledig tid att varva ner i bergen."
+      "description": "En avslappnad Ella dag, stadsrundtur på morgonen, sedan ledig tid att varva ner i bergen.",
+      "highlights": [
+        "Stadsrundtur i Ella",
+        "Avkoppling resten av dagen"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge i Ella",
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "Hotell i Ella"
     },
     {
-      "title": "Ella to Galle",
-      "description": "Gå ner mot sydkusten med ett stopp vid Ravana Falls, utforska sedan det historiska Galle Fort."
+      "title": "Från Ella till Galle",
+      "description": "Gå ner mot sydkusten med ett stopp vid Ravana Falls, utforska sedan det historiska Galle Fort.",
+      "highlights": [
+        "Ravanafallet",
+        "Besök i Galle Fort"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Ravanafallen på vägen till sydkusten",
+          "title": "Ravanafallen"
+        }
+      ],
+      "accommodation": "Hotell i Galle",
+      "locations": [
+        "Ella",
+        "Ravanafallen",
+        "Galle"
+      ]
     },
     {
-      "title": "Galle to Kalutara",
-      "description": "Besök ett sköldpaddkläckeri och njut av en Bentota båttur innan du övernattar i Kalutara."
+      "title": "Galle till Kalutara",
+      "description": "Besök ett sköldpaddkläckeri och njut av en Bentota båttur innan du övernattar i Kalutara.",
+      "highlights": [
+        "Besök på ett sköldpaddskläckeri",
+        "Båttur i Bentota"
+      ],
+      "location": {
+        "region": "Västra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Båttur längs sydvästkusten",
+          "title": "Båttur i Bentota"
+        }
+      ],
+      "accommodation": "Hotell i Kalutara"
     },
     {
-      "title": "Kalutara to Flygplats",
-      "description": "En stadstur i Colombo tidsinställd enligt ditt schema, sedan privat avresa till flygplatsen."
+      "title": "Från Kalutara till Flygplats",
+      "description": "En stadstur i Colombo tidsinställd enligt ditt schema, sedan privat avresa till flygplatsen.",
+      "highlights": [
+        "Stadsrundtur i Colombo",
+        "Avlämning vid flygplatsen"
+      ],
+      "location": {
+        "region": "Västra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Colombo före avfärd till flygplatsen"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Flygplats"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kan resplanen anpassas?",
-      "answer": "Ja. Vi skräddarsyr tempo, hotell och upplevelser to inklusive safariparker och marina aktiviteter to efter dina önskemål."
+      "answer": "Ja. Vi skräddarsyr tempo, hotell och upplevelser, inklusive safariparker och marina aktiviteter, efter dina önskemål."
     },
     {
       "question": "Är valskådning säsongsbetonad?",
       "answer": "Trincomalee val- och delfinskådning är vanligtvis bäst från maj till oktober. Utanför högsäsong föreslår vi snorkling, dykning eller andra kustnära alternativ."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flygplats"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Viltsafari på en privat tolvdagarsresa på Sri Lanka",
+    "title": "12 dagar Sri Lanka upptäckare"
+  },
+  "gallery": [
+    {
+      "alt": "Elefanter på safari i en nationalpark på Sri Lanka",
+      "title": "Wilpattu och djurliv"
+    },
+    {
+      "alt": "Gäster nära Sigiriyaklippan"
+    },
+    {
+      "alt": "Elefanter i en ekopark i Kulturtriangeln",
+      "title": "Elefantsamling"
+    },
+    {
+      "alt": "Resenärer vid Dambullas grottempel"
+    },
+    {
+      "alt": "Familj vid Nine Arch Bridge i Ella"
+    },
+    {
+      "alt": "Båtsafari på sydvästkusten",
+      "title": "Båttur i Bentota"
+    },
+    {
+      "alt": "Bytur på Sri Lanka",
+      "title": "Bytur"
+    },
+    {
+      "alt": "Gäster på upptäcktsfärd med en lokal guide",
+      "title": "Lokala stunder"
+    },
+    {
+      "alt": "Sköldpaddskläckeri på sydvästkusten",
+      "title": "Sköldpaddskläckeri"
+    }
+  ],
+  "location": {
+    "region": "Hela ön"
+  },
+  "images": [
+    {
+      "alt": "12 dagar Sri Lanka upptäckare",
+      "title": "12 dagar Sri Lanka upptäckare"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Förarens boende och måltider",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten",
+    "4 stjärnigt hotell med halvpension"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Kan resplanen anpassas?",
+      "answer": "Ja. Vi anpassar tempo, hotell och upplevelser efter dina önskemål, inklusive safariparker och aktiviteter till havs."
+    },
+    {
+      "question": "Är valskådning säsongsbunden?",
+      "answer": "Val och delfinskådning i Trincomalee är oftast bäst från maj till oktober. Utanför högsäsong föreslår vi snorkling, dykning eller andra aktiviteter vid kusten."
     }
   ]
 }

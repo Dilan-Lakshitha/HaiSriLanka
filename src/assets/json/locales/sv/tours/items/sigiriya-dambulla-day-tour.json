@@ -48,8 +48,75 @@
   "itinerary": [
     {
       "title": "Sigiriya, Dambulla & Habarana",
-      "description": "Morgonhämtning och privat dag: Sigiriya Lejonklippa, Dambullas grottempel och Gyllene Buddha, bysafari i Habarana och elefantsafari i ekoparken. Kvällsåterresa till hotellet."
+      "description": "Morgonhämtning och privat dag: Sigiriya Lejonklippa, Dambullas grottempel och Gyllene Buddha, bysafari i Habarana och elefantsafari i ekoparken. Kvällsåterresa till hotellet.",
+      "highlights": [
+        "Lejonklippan i Sigiriya, bestigning av fästningen",
+        "Dambullas grottempel och den gyllene Buddhan",
+        "Bysafari i Habarana",
+        "Elefantsafari i ekoparken vid Habarana"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Resenärer vid Gyllene templet i Dambulla"
+        }
+      ],
+      "optionalActivities": [
+        "Valfritt: mer tid i Sigiriyas vattenträdgårdar eller en kafépaus i Habarana"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Sigiriya",
+    "Dambulla",
+    "Habarana",
+    "Centralprovinsen"
+  ],
+  "heroImage": {
+    "alt": "Lejonklippans fästning i Sigiriya på en dagstur i Kulturtriangeln",
+    "title": "Dagstur till Sigiriya"
+  },
+  "gallery": [
+    {
+      "alt": "Lejonklippans fästning i Sigiriya över djungeln"
+    },
+    {
+      "alt": "Gäster vid Gyllene templet i Dambulla och den enorma Buddhastatyn",
+      "title": "Dambullas grottempel och den gyllene Buddhan"
+    },
+    {
+      "alt": "Resenärer med guide vid Dambullas grottempel",
+      "title": "Dambullas grottempel"
+    },
+    {
+      "alt": "Bysafari i Habarana med traditionell oxkärra",
+      "title": "Bysafari i Habarana"
+    },
+    {
+      "alt": "Vilda elefanter på en ekoparksafari i Habarana"
+    }
+  ],
+  "location": {
+    "region": "Centralprovinsen"
+  },
+  "images": [
+    {
+      "title": "Dagstur till Sigiriya och Dambulla"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ]
 }

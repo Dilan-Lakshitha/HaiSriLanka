@@ -9,20 +9,20 @@
   "travelStyle": "Fauna",
   "highlights": [
     {
-      "title": "Sigiriya and Pidurangala climbs",
-      "description": "Two classic Cultural Triangle ascents with time for village life and optional Ayurveda."
+      "title": "Subidas a Sigiriya y Pidurangala",
+      "description": "Dos ascensos clásicos del Triángulo Cultural con tiempo para la vida de aldea y ayurveda opcional."
     },
     {
-      "title": "Elephant safari in the dry zone",
-      "description": "Minneriya, Kaudulla, or Hurulu, seasonal herds on a private jeep outing."
+      "title": "Safari de elefantes en la zona seca",
+      "description": "Minneriya, Kaudulla o Hurulu, manadas estacionales en una salida privada en jeep."
     },
     {
-      "title": "Tea country, Horton Plains and Ella train",
-      "description": "Cool climate trekking, estate landscapes, and one of Sri Lanka’s most loved rail windows."
+      "title": "Región del té, Horton Plains y tren a Ella",
+      "description": "Senderismo en clima fresco, paisajes de plantaciones y uno de los trayectos en tren más queridos de Sri Lanka."
     },
     {
-      "title": "Yala, Mirissa whales and Galle Fort",
-      "description": "Safari, whale watching, and Dutch ramparts before Kalutara and your final drop."
+      "title": "Yala, ballenas de Mirissa y fuerte de Galle",
+      "description": "Safari, avistamiento de ballenas y murallas holandesas antes de Kalutara y su traslado final."
     }
   ],
   "included": [
@@ -45,44 +45,198 @@
   },
   "itinerary": [
     {
-      "title": "Aeropuerto / Hotel to Sigiriya",
-      "description": "Viaje tierra adentro hasta Sigiriya, suba a Lion Rock y disfrute de un recorrido por el pueblo antes de instalarse para pasar la noche."
+      "title": "Aeropuerto / Hotel → Sigiriya",
+      "description": "Viaje tierra adentro hasta Sigiriya, suba a Lion Rock y disfrute de un recorrido por el pueblo antes de instalarse para pasar la noche.",
+      "highlights": [
+        "Subida a la roca de Sigiriya",
+        "Visita a la aldea"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Viajeros cerca de la roca de Sigiriya"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock o similar (MP)",
+      "locations": [
+        "Aeropuerto / hotel",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya",
-      "description": "Vistas del amanecer desde Pidurangala, un safari en elefante en Minneriya, Kaudulla o Hurulu Eco Park y un masaje ayurvédico opcional."
+      "description": "Vistas del amanecer desde Pidurangala, un safari en elefante en Minneriya, Kaudulla o Hurulu Eco Park y un masaje ayurvédico opcional.",
+      "highlights": [
+        "Subida a la roca de Pidurangala",
+        "Visita a Minneriya / Kaudulla / ecoparque de Hurulu",
+        "Masaje ayurvédico"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Elefantes en un ecoparque del Triángulo Cultural"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock o similar (MP)"
     },
     {
       "title": "Sigiriya Kandy",
-      "description": "Salga del Triángulo a través del Templo de la Cueva de Dambulla, haga una pausa en un jardín de especias y un museo de gemas y luego disfrute de un baile cultural de Kandy por la noche."
+      "description": "Salga del Triángulo a través del Templo de la Cueva de Dambulla, haga una pausa en un jardín de especias y un museo de gemas y luego disfrute de un baile cultural de Kandy por la noche.",
+      "highlights": [
+        "Templo de la cueva de Dambulla",
+        "Jardín de especias",
+        "Museo de las gemas",
+        "Danza cultural kandyana"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Viajeros en el templo de la cueva de Dambulla"
+        }
+      ],
+      "accommodation": "Hotel Topaz o similar (MP)"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Por la mañana en el Templo de la Reliquia del Diente, luego suba hacia las colinas de té con la Torre Ambuluwawa, una visita a una plantación y fábrica y un recorrido por la ciudad de Nuwara Eliya."
+      "title": "De Kandy a Nuwara Eliya",
+      "description": "Por la mañana en el Templo de la Reliquia del Diente, luego suba hacia las colinas de té con la Torre Ambuluwawa, una visita a una plantación y fábrica y un recorrido por la ciudad de Nuwara Eliya.",
+      "highlights": [
+        "Templo de la Reliquia del Diente",
+        "Ambuluwawa Tower",
+        "Plantación y fábrica de té",
+        "Recorrido por la ciudad"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Plantaciones de té cerca de Nuwara Eliya",
+          "title": "Región del té"
+        }
+      ],
+      "accommodation": "Oakray Summer Hill Breeze o similar (MP)"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Caminata temprano en el Parque Nacional Horton Plains, luego continúa hasta Ella en un tren panorámico a través de las colinas."
+      "title": "De Nuwara Eliya a Ella",
+      "description": "Caminata temprano en el Parque Nacional Horton Plains, luego continúa hasta Ella en un tren panorámico a través de las colinas.",
+      "highlights": [
+        "Caminata en el Parque Nacional de Horton Plains",
+        "Viaje en tren"
+      ],
+      "location": {
+        "region": "Provincia de Uva"
+      },
+      "images": [
+        {
+          "alt": "Familia disfrutando de las tierras altas de Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze o similar (MP)"
     },
     {
       "title": "ella",
-      "description": "Un día relajado en Ella: recorrido ligero por la ciudad por la mañana y luego tiempo libre para relajarse en las colinas."
+      "description": "Un día relajado en Ella: recorrido ligero por la ciudad por la mañana y luego tiempo libre para relajarse en las colinas.",
+      "highlights": [
+        "Recorrido por la ciudad",
+        "Relax el resto del día"
+      ],
+      "location": {
+        "region": "Provincia de Uva"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge en Ella",
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze o similar (MP)"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Descienda hacia las llanuras con una parada en las cataratas Ravana y luego un safari por la tarde o por la noche en el Parque Nacional Yala."
+      "title": "De Ella a Yala",
+      "description": "Descienda hacia las llanuras con una parada en las cataratas Ravana y luego un safari por la tarde o por la noche en el Parque Nacional Yala.",
+      "highlights": [
+        "Cascada de Ravana",
+        "Safari en el Parque Nacional de Yala"
+      ],
+      "location": {
+        "region": "Provincia del Sur"
+      },
+      "images": [
+        {
+          "alt": "Safari de fauna en el Parque Nacional de Yala"
+        }
+      ],
+      "accommodation": "Chaarya Resort and Spa o similar (MP)",
+      "locations": [
+        "Ella",
+        "Cascadas de Ravana",
+        "Yala"
+      ]
     },
     {
       "title": "Yala Mirissa",
-      "description": "Día costero en Mirissa: avistamiento de ballenas, snorkel con ballenas o tortugas marinas, kayak y tiempo en la playa."
+      "description": "Día costero en Mirissa: avistamiento de ballenas, snorkel con ballenas o tortugas marinas, kayak y tiempo en la playa.",
+      "highlights": [
+        "Avistamiento de ballenas en Mirissa",
+        "Esnórquel con ballenas o tortugas marinas",
+        "Kayak",
+        "Relax en la playa"
+      ],
+      "location": {
+        "region": "Provincia del Sur"
+      },
+      "images": [
+        {
+          "alt": "Playas de la costa sur cerca de Mirissa"
+        }
+      ],
+      "accommodation": "Mandara Resort o similar (MP)"
     },
     {
-      "title": "Mirissa to Galle to Kalutara",
-      "description": "Explore el fuerte de Galle, visite un criadero de tortugas y disfrute de un paseo en bote Bentota antes de pasar la noche en Kalutara."
+      "title": "Mirissa a Galle y luego a Kalutara",
+      "description": "Explore el fuerte de Galle, visite un criadero de tortugas y disfrute de un paseo en bote Bentota antes de pasar la noche en Kalutara.",
+      "highlights": [
+        "Galle Fort",
+        "Criadero de tortugas",
+        "Paseo en barco en Bentota"
+      ],
+      "location": {
+        "region": "Provincia Occidental"
+      },
+      "images": [
+        {
+          "alt": "Paseo en barco por la costa suroeste",
+          "title": "Paseo en barco en Bentota"
+        }
+      ],
+      "accommodation": "Kamili Beach Hotel o similar (MP)"
     },
     {
       "title": "Kalutara",
-      "description": "Un recorrido por la ciudad de Colombo programado según su horario, luego traslado privado al aeropuerto o a su hotel."
+      "description": "Un recorrido por la ciudad de Colombo programado según su horario, luego traslado privado al aeropuerto o a su hotel.",
+      "highlights": [
+        "Recorrido por Colombo",
+        "Traslado al aeropuerto / hotel"
+      ],
+      "location": {
+        "region": "Provincia Occidental"
+      },
+      "images": [
+        {
+          "alt": "Colombo antes de la salida al aeropuerto"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Aeropuerto / hotel"
+      ]
     }
   ],
   "faqs": [
@@ -97,6 +251,98 @@
     {
       "question": "¿Se puede personalizar el itinerario?",
       "answer": "Sí. Adaptamos el ritmo, los hoteles y las experiencias a tus preferencias."
+    }
+  ],
+  "route": [
+    {
+      "name": "Aeropuerto"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Paisajes clásicos de Ceilán en un tour privado de diez días",
+    "title": "10 días Ceilán clásico"
+  },
+  "gallery": [
+    {
+      "alt": "Viajeros cerca de la roca de Sigiriya"
+    },
+    {
+      "alt": "Viajeros con guía en el templo de la cueva de Dambulla",
+      "title": "Templo de la cueva de Dambulla"
+    },
+    {
+      "alt": "Plantaciones de té en las tierras altas",
+      "title": "Región del té"
+    },
+    {
+      "alt": "Familia visitando el Nine Arch Bridge en Ella"
+    },
+    {
+      "alt": "Manada de elefantes vista desde un jeep de safari"
+    },
+    {
+      "alt": "Playas de la costa sur cerca de Mirissa",
+      "title": "Costa de Mirissa"
+    },
+    {
+      "alt": "Viajeros en un safari en barco por los manglares",
+      "title": "Safari en barco"
+    },
+    {
+      "alt": "Familia en un paseo en tractor por una aldea de Sri Lanka",
+      "title": "Visita a la aldea"
+    },
+    {
+      "alt": "Elefantes bañándose en un río de Sri Lanka",
+      "title": "Elefantes en el río"
+    },
+    {
+      "alt": "Fuerte de Galle en la costa sur"
+    }
+  ],
+  "location": {
+    "region": "Toda la isla"
+  },
+  "images": [
+    {
+      "alt": "10 días Ceilán clásico",
+      "title": "10 días Ceilán clásico"
+    }
+  ],
+  "includes": [
+    "Vehículo privado con aire acondicionado",
+    "Conductor profesional de habla inglesa",
+    "Alojamiento y comidas del conductor",
+    "Recogida y traslado de regreso",
+    "Combustible y aparcamiento",
+    "Servicio las 24 horas",
+    "Agua embotellada gratuita",
+    "Hotel de 4 estrellas con media pensión"
+  ],
+  "excludes": [
+    "Entradas",
+    "Almuerzo"
+  ],
+  "faq": [
+    {
+      "question": "¿Los hoteles son con media pensión?",
+      "answer": "Sí. Las noches son en régimen de media pensión (MP), con desayuno y cena incluidos, en los hoteles indicados o similares."
+    },
+    {
+      "question": "¿El avistamiento de ballenas es estacional?",
+      "answer": "El avistamiento de ballenas en Mirissa suele ser mejor de noviembre a abril. Fuera de temporada sugerimos esnórquel con tortugas marinas u otras alternativas costeras."
+    },
+    {
+      "question": "¿Se puede personalizar el itinerario?",
+      "answer": "Sí. Adaptamos el ritmo, los hoteles y las experiencias a sus preferencias."
     }
   ]
 }

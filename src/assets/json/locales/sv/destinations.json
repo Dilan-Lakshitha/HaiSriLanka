@@ -7,7 +7,31 @@
     "seo": {
       "metaTitle": "Galle Reseguide | Destinationer | Hai Sri Lanka",
       "metaDescription": "Planera ditt besök i Galle med Hai Sri Lankas fortvandringar, stränder, mangrovesafari och utvalda sydkustturer."
-    }
+    },
+    "region": "Södra provinsen",
+    "highlights": [
+      "Vallarna i Galle Fort och utsikt mot fyren",
+      "Butiksgator och holländska kolonialgränder",
+      "Stränder och båtsafari i mangroven i närheten",
+      "Enkel dagsutflykt eller kuststopp på en rundresa"
+    ],
+    "images": [
+      {
+        "alt": "Klocktornet i Galle Fort och sydkusten"
+      },
+      {
+        "alt": "Landskap vid sydkusten nära Galle",
+        "title": "Sydkusten"
+      },
+      {
+        "alt": "Gäster på båtsafari i mangroven nära sydkusten",
+        "title": "Mangrovebåt"
+      },
+      {
+        "alt": "Gäster på upptäcktsfärd med en lokal guide",
+        "title": "Lokala stunder"
+      }
+    ]
   },
   {
     "slug": "sigiriya",
@@ -17,7 +41,31 @@
     "seo": {
       "metaTitle": "Sigiriya Reseguide | Destinationer | Hai Sri Lanka",
       "metaDescription": "Upptäck Sigiriya med Hai Sri Lanka Tours Lion Rock, trädgårdar, Dambulla och Cultural Triangle resor."
-    }
+    },
+    "region": "Centralprovinsen",
+    "highlights": [
+      "Bestigning av klippfästningen Sigiriya",
+      "Vattenträdgårdar och freskgallerier",
+      "Dambullas grottempel i närheten",
+      "Kulturtriangeln i lugn takt med privata guider"
+    ],
+    "images": [
+      {
+        "alt": "Klippfästningen Sigiriya över djungeln"
+      },
+      {
+        "alt": "Gäster nära Sigiriyaklippan",
+        "title": "Upplevelse i Sigiriya"
+      },
+      {
+        "alt": "Resenärer vid Dambullas grottempel",
+        "title": "Dambullas grottor"
+      },
+      {
+        "alt": "Gyllene templet i Dambulla",
+        "title": "Gyllene templet"
+      }
+    ]
   },
   {
     "slug": "kandy",
@@ -27,7 +75,32 @@
     "seo": {
       "metaTitle": "Kandy Reseguide | Destinationer | Hai Sri Lanka",
       "metaDescription": "Utforska Kandy Temple of the Tooth och highland gateway med Hai Sri Lanka privata turer."
-    }
+    },
+    "region": "Centralprovinsen",
+    "highlights": [
+      "Templet för den heliga tandreliken",
+      "Stadspromenader vid sjön",
+      "Porten till teodlingarna och Ella",
+      "Kulturföreställningar och marknadsmorgnar"
+    ],
+    "images": [
+      {
+        "alt": "Templet för den heliga tandreliken i Kandy",
+        "title": "Tempel i Kandy"
+      },
+      {
+        "alt": "Ceremoniella elefanter nära Tandtemplet",
+        "title": "Kultur i Kandy"
+      },
+      {
+        "alt": "Gäster som utforskar Kandy med en guide",
+        "title": "Stadsupptäckt"
+      },
+      {
+        "alt": "Teodlingarna bortom Kandy",
+        "title": "Vägar i höglandet"
+      }
+    ]
   },
   {
     "slug": "yala",
@@ -37,7 +110,32 @@
     "seo": {
       "metaTitle": "Yala nationalpark | Destinationer | Hai Sri Lanka",
       "metaDescription": "Planera Yala safariupplevelser med Hai Sri Lanka Tours privata jeepar, djurliv och sydöstra kustrutter."
-    }
+    },
+    "region": "Södra provinsen",
+    "highlights": [
+      "Privata jeepsafarier i gryningen",
+      "Leopardernas och elefanternas livsmiljö",
+      "Laguner och kustnära buskmark",
+      "Passar bra ihop med vistelser på sydkusten"
+    ],
+    "images": [
+      {
+        "alt": "Safarilandskap i Yala nationalpark",
+        "title": "Landskap i Yala"
+      },
+      {
+        "alt": "Elefanthjord sedd från en safarijeep",
+        "title": "Elefanter på safari"
+      },
+      {
+        "alt": "Leopard som vilar på en sandig väg",
+        "title": "Leopard i Yala"
+      },
+      {
+        "alt": "Elefanter som badar i en flod",
+        "title": "Elefanter vid floden"
+      }
+    ]
   },
   {
     "slug": "ella",
@@ -47,7 +145,31 @@
     "seo": {
       "metaTitle": "Ella Reseguide | Destinationer | Hai Sri Lanka",
       "metaDescription": "Besök Ella med Hai Sri Lanka Nine Arch Bridge, teland och privata turer i höglandet."
-    }
+    },
+    "region": "Uvaprovinsen",
+    "highlights": [
+      "Utsiktsplatser vid Nine Arch Bridge",
+      "Promenader bland teplantager i svalt klimat",
+      "Natursköna tågresor i höglandet",
+      "Little Adam’s Peak och vattenfall i närheten"
+    ],
+    "images": [
+      {
+        "alt": "Nine Arch Bridge bland teodlingarna i Ella"
+      },
+      {
+        "alt": "Familj som besöker Nine Arch Bridge i Ella",
+        "title": "Ella med gäster"
+      },
+      {
+        "alt": "Teplantager nära Ella",
+        "title": "Teodlingarna"
+      },
+      {
+        "alt": "Nine Arch Bridge över teplantagerna",
+        "title": "Höglandet kring Ella"
+      }
+    ]
   },
   {
     "slug": "colombo",
@@ -57,7 +179,27 @@
     "seo": {
       "metaTitle": "Colombo Reseguide | Destinationer | Hai Sri Lanka",
       "metaDescription": "Upptäck Colombo med Hai Sri Lanka stadskultur, kustkvällar och privata ankomstturer."
-    }
+    },
+    "region": "Västra provinsen",
+    "highlights": [
+      "Promenader vid Galle Face och havsboulevarden",
+      "Stadens tempel, kyrkor och marknader",
+      "Perfekt för ankomst eller avresenatten",
+      "Stadens höjdpunkter privat och utan stress"
+    ],
+    "images": [
+      {
+        "alt": "Colombos skyline och kust"
+      },
+      {
+        "alt": "Gäster som utforskar staden med en guide",
+        "title": "Stunder med stadsguiden"
+      },
+      {
+        "alt": "Kustvägar söder om Colombo",
+        "title": "Ankomst längs kusten"
+      }
+    ]
   },
   {
     "slug": "anuradhapura",
@@ -67,7 +209,27 @@
     "seo": {
       "metaTitle": "Anuradhapura Reseguide | Destinationer | Hai Sri Lanka",
       "metaDescription": "Utforska Anuradhapuras heliga stad med Hai Sri Lanka privata kulturtriangelturer."
-    }
+    },
+    "region": "Norra centralprovinsen",
+    "highlights": [
+      "Promenader i den heliga staden (UNESCO)",
+      "Ikoniska dagobor och klosterruiner",
+      "Det heliga pilgrimsträdet Sri Maha Bodhi",
+      "Lugnt tempo i Kulturtriangeln"
+    ],
+    "images": [
+      {
+        "alt": "Forntida stupor i Anuradhapura"
+      },
+      {
+        "alt": "Kulturtriangelns kulturarv i närliggande Polonnaruwa",
+        "title": "Kulturtriangeln"
+      },
+      {
+        "alt": "Byliv på landsbygden nära historiska orter",
+        "title": "Resa på landsbygden"
+      }
+    ]
   },
   {
     "slug": "polonnaruwa",
@@ -77,7 +239,27 @@
     "seo": {
       "metaTitle": "Polonnaruwa Reseguide | Destinationer | Hai Sri Lanka",
       "metaDescription": "Besök Polonnaruwa med Hai Sri Lankas medeltida ruiner och privata turer i kulturtriangeln."
-    }
+    },
+    "region": "Norra centralprovinsen",
+    "highlights": [
+      "Medeltida ruinstad (UNESCO)",
+      "Klipptemplen i Gal Vihara",
+      "Lugna dammar och landsbygdslandskap",
+      "Perfekt kombination med Kulturtriangeln"
+    ],
+    "images": [
+      {
+        "alt": "Forntida ruiner i Polonnaruwa"
+      },
+      {
+        "alt": "Kulturtriangelns historiska landskap",
+        "title": "Kulturtriangeln"
+      },
+      {
+        "alt": "Sigiriya nära rutterna till Polonnaruwa",
+        "title": "Sigiriya i närheten"
+      }
+    ]
   },
   {
     "slug": "arugam-bay",
@@ -87,7 +269,27 @@
     "seo": {
       "metaTitle": "Arugam Bay Reseguide | Destinationer | Hai Sri Lanka",
       "metaDescription": "Planera Arugam Bay med Hai Sri Lankas östkustsurfning, laguner och längre privata resplaner."
-    }
+    },
+    "region": "Östra provinsen",
+    "highlights": [
+      "Surfstränder och kaféer vid kusten",
+      "Båtstunder på lagunen",
+      "Säsongens sol på östkusten",
+      "Avslappnad kontrast till kulturrutterna"
+    ],
+    "images": [
+      {
+        "alt": "Strand och surfkust i Arugam Bay"
+      },
+      {
+        "alt": "Klart kustvatten längs Sri Lankas kust",
+        "title": "Kustljus"
+      },
+      {
+        "alt": "Öns kustlandskap",
+        "title": "Resa längs kusten"
+      }
+    ]
   },
   {
     "slug": "tea-country",
@@ -97,6 +299,31 @@
     "seo": {
       "metaTitle": "Tea Country Reseguide | Destinationer | Hai Sri Lanka",
       "metaDescription": "Utforska Sri Lankas teland med Hai Sri Lanka Nuwara Eliya, plantager och privata höglandsturer."
-    }
+    },
+    "region": "Centralprovinsen",
+    "highlights": [
+      "Promenader bland teplantager och provningar",
+      "Höglandsstäder med svalt klimat",
+      "Natursköna vägar mot Ella",
+      "Boutiqueboenden bland bergen"
+    ],
+    "images": [
+      {
+        "alt": "Teplantager i Sri Lankas högland",
+        "title": "Teodlingarna"
+      },
+      {
+        "alt": "Höglandslandskap mot Ella",
+        "title": "Broar i höglandet"
+      },
+      {
+        "alt": "Aktivt resande genom Sri Lankas grönska",
+        "title": "Äventyr i höglandet"
+      },
+      {
+        "alt": "Familj som njuter av ett stopp i höglandet",
+        "title": "Högland för familjer"
+      }
+    ]
   }
 ]

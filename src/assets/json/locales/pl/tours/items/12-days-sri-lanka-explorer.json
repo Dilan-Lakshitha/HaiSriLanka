@@ -2,27 +2,27 @@
   "title": "12-dniowa wycieczka po wyspie z 4 gwiazdkowymi hotelami i prywatnym transportem",
   "seoTitle": "12-dniowa wycieczka po wyspie z 4 gwiazdkowymi hotelami i prywatnym transportem | Hai Sri Lanka",
   "metaDescription": "Prywatna 12-dniowa wycieczka po Sri Lance: safari Wilpattu, Sigiriya, wieloryby Trincomalee, Kandy, kraj herbaty, Ella, Galle i Kalutara.",
-  "shortDescription": "Wilpattu, wschodnie wybrzeże, wyżyny i południe w dwanaście dni to 4 gwiazdkowe hotele i prywatny transport na terenie całego kraju.",
+  "shortDescription": "Wilpattu, wschodnie wybrzeże, wyżyny i południe w dwanaście dni: 4 gwiazdkowe hotele i prywatny transport na terenie całego kraju.",
   "overview": "Jedenastodniowa prywatna eksploracja od Wilpattu i Trójkąta Kulturowego do wschodniego wybrzeża Trincomalee w celu obserwacji delfinów i wielorybów, nurkowania z akwalungiem i snorkelingu.\nWróć w głąb lądu przez Dambulla i Kandy, udaj się do krainy herbaty i Elli, a następnie zakończ przez Galle, wylęgarnie żółwi i Bentota przed wycieczką po Kolombo i odlotem z lotniska, dzika przyroda, kultura, wschodnie i południowe wybrzeże w jednym niespiesznym okrążeniu.",
   "description": "Jedenastodniowa prywatna eksploracja od Wilpattu i Trójkąta Kulturowego do wschodniego wybrzeża Trincomalee w celu obserwacji delfinów i wielorybów, nurkowania z akwalungiem i snorkelingu.\nWróć w głąb lądu przez Dambulla i Kandy, udaj się do krainy herbaty i Elli, a następnie zakończ przez Galle, wylęgarnie żółwi i Bentota przed wycieczką po Kolombo i odlotem z lotniska, dzika przyroda, kultura, wschodnie i południowe wybrzeże w jednym niespiesznym okrążeniu.",
   "duration": "12 dni / 11 nocy",
   "travelStyle": "Dzika przyroda",
   "highlights": [
     {
-      "title": "Wilpattu and dry zone safaris",
-      "description": "Wild lakes at Wilpattu, then Minneriya or Kaudulla for elephants in the Cultural Triangle."
+      "title": "Safari w Wilpattu i strefie suchej",
+      "description": "Dzikie jeziora Wilpattu, a potem Minneriya lub Kaudulla ze słoniami w Trójkącie Kulturowym."
     },
     {
-      "title": "Sigiriya, Pidurangala and Trincomalee",
-      "description": "Rock fortresses then the east coast for dolphins, whales, and marine days."
+      "title": "Sigiriya, Pidurangala i Trincomalee",
+      "description": "Skalne twierdze, a potem wschodnie wybrzeże z delfinami, wielorybami i dniami nad morzem."
     },
     {
-      "title": "Kandy culture and highland tea",
-      "description": "The Temple of the Tooth, lake city, and a slow climb into Nuwara Eliya and Ella."
+      "title": "Kultura Kandy i herbata z wyżyn",
+      "description": "Świątynia Zęba, miasto nad jeziorem i powolna wspinaczka do Nuwara Eliya i Elli."
     },
     {
-      "title": "Ella, Galle Fort and Bentota",
-      "description": "Hill viewpoints, then the south coast, fort walls, turtles, and a beach close before Colombo."
+      "title": "Ella, fort Galle i Bentota",
+      "description": "Punkty widokowe na wzgórzach, potem południowe wybrzeże, mury fortu, żółwie i plaża na koniec przed Kolombo."
     }
   ],
   "included": [
@@ -45,62 +45,327 @@
   },
   "itinerary": [
     {
-      "title": "Lotnisko/Hotel to Wilpattu",
-      "description": "Udaj się na północ do Wilpattu na safari w jednym z najstarszych i najdzikszych parków narodowych na Sri Lance, a następnie przenocuj w pobliżu Wilpattu lub Anuradhapura."
+      "title": "Lotnisko/Hotel → Wilpattu",
+      "description": "Udaj się na północ do Wilpattu na safari w jednym z najstarszych i najdzikszych parków narodowych na Sri Lance, a następnie przenocuj w pobliżu Wilpattu lub Anuradhapura.",
+      "highlights": [
+        "Safari w Parku Narodowym Wilpattu"
+      ],
+      "location": {
+        "region": "Prowincja Północno Zachodnia"
+      },
+      "images": [
+        {
+          "alt": "Safari przyrodnicze na Sri Lance"
+        }
+      ],
+      "accommodation": "Hotel w Wilpattu / Anuradhapurze",
+      "locations": [
+        "Lotnisko / hotel",
+        "Wilpattu"
+      ]
     },
     {
-      "title": "Wilpattu to Sigiriya",
-      "description": "Kontynuuj podróż do Sigiriya, aby wspiąć się na Lwią Skałę, wybrać się na wycieczkę po wiosce i zrelaksować się podczas masażu ajurwedyjskiego."
+      "title": "Wilpattu → Sigiriya",
+      "description": "Kontynuuj podróż do Sigiriya, aby wspiąć się na Lwią Skałę, wybrać się na wycieczkę po wiosce i zrelaksować się podczas masażu ajurwedyjskiego.",
+      "highlights": [
+        "Zwiedzanie skalnej twierdzy Sigiriya",
+        "Wycieczka po wiosce",
+        "Masaż ajurwedyjski"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Goście przy skale Sigiriya"
+        }
+      ],
+      "accommodation": "Hotel w Sigiriyi"
     },
     {
       "title": "Sigirija",
-      "description": "Wspinaj się na Pidurangala, aby podziwiać wschód słońca lub panoramiczne widoki, a następnie wybierz się na safari na słoniach w Minneriya, Kaudulla lub Hurulu Eco Park."
+      "description": "Wspinaj się na Pidurangala, aby podziwiać wschód słońca lub panoramiczne widoki, a następnie wybierz się na safari na słoniach w Minneriya, Kaudulla lub Hurulu Eco Park.",
+      "highlights": [
+        "Wizyta na skale Pidurangala",
+        "Safari w Minneriya / Kaudulla / ekoparku"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Słonie w ekoparku w Trójkącie Kulturowym"
+        }
+      ],
+      "accommodation": "Hotel w Sigiriyi"
     },
     {
-      "title": "Sigiriya to Trikunamalaja",
-      "description": "Przejdź na wschodnie wybrzeże, aby zobaczyć świątynię hinduistyczną Koneswaram i punkty widokowe Lover's Leap nad Oceanem Indyjskim."
+      "title": "Sigiriya → Trikunamalaja",
+      "description": "Przejdź na wschodnie wybrzeże, aby zobaczyć świątynię hinduistyczną Koneswaram i punkty widokowe Lover's Leap nad Oceanem Indyjskim.",
+      "highlights": [
+        "Hinduistyczna świątynia Koneswaram",
+        "Lover’s Leap"
+      ],
+      "location": {
+        "region": "Prowincja Wschodnia"
+      },
+      "images": [
+        {
+          "alt": "Wschodnie wybrzeże koło Trincomalee"
+        }
+      ],
+      "accommodation": "Hotel w Trincomalee"
     },
     {
       "title": "Trikunamalaja",
-      "description": "Cały dzień na wschodnim wybrzeżu na obserwowanie delfinów i wielorybów, nurkowanie i snorkeling w czystych wodach."
+      "description": "Cały dzień na wschodnim wybrzeżu na obserwowanie delfinów i wielorybów, nurkowanie i snorkeling w czystych wodach.",
+      "highlights": [
+        "Obserwacja delfinów i wielorybów",
+        "Nurkowanie",
+        "Snorkeling"
+      ],
+      "location": {
+        "region": "Prowincja Wschodnia"
+      },
+      "images": [
+        {
+          "alt": "Wody przybrzeżne Trincomalee do obserwacji wielorybów i nurkowania",
+          "title": "Atrakcje wschodniego wybrzeża"
+        }
+      ],
+      "accommodation": "Hotel w Trincomalee"
     },
     {
-      "title": "Trikunamalaja to Kandy",
-      "description": "Wróć w głąb lądu przez świątynię w jaskini Dambulla i ogród przypraw Matale, następnie muzeum klejnotów, Upper Lake Drive i taniec kulturowy Kandyan."
+      "title": "Trikunamalaja → Kandy",
+      "description": "Wróć w głąb lądu przez świątynię w jaskini Dambulla i ogród przypraw Matale, następnie muzeum klejnotów, Upper Lake Drive i taniec kulturowy Kandyan.",
+      "highlights": [
+        "Zwiedzanie świątyni w jaskiniach Dambulla",
+        "Wizyta w ogrodzie przypraw w Matale",
+        "Muzeum kamieni szlachetnych",
+        "Przejażdżka wokół górnego jeziora",
+        "Kandyjski taniec kulturowy"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Podróżni przy świątyni w jaskiniach Dambulla"
+        }
+      ],
+      "accommodation": "Hotel w Kandy"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Rano w Świątyni Reliktu Zęba, następnie wejdź na wzgórza herbaciane z Wieżą Ambuluwawa, wizyta na plantacji i fabryce oraz wycieczka po mieście Nuwara Eliya."
+      "title": "Kandy → Nuwara Eliya",
+      "description": "Rano w Świątyni Reliktu Zęba, następnie wejdź na wzgórza herbaciane z Wieżą Ambuluwawa, wizyta na plantacji i fabryce oraz wycieczka po mieście Nuwara Eliya.",
+      "highlights": [
+        "Zwiedzanie Świątyni Relikwii Zęba",
+        "Ambuluwawa Tower",
+        "Wizyta na plantacji i w fabryce herbaty",
+        "Zwiedzanie miasta"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Plantacje herbaty koło Nuwara Eliya",
+          "title": "Kraina herbaty"
+        }
+      ],
+      "accommodation": "Hotel w Nuwara Eliya"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Wczesna wędrówka po Parku Narodowym Horton Plains, następnie kontynuacja malowniczego pociągu przez wzgórza do Ella."
+      "title": "Nuwara Eliya → Ella",
+      "description": "Wczesna wędrówka po Parku Narodowym Horton Plains, następnie kontynuacja malowniczego pociągu przez wzgórza do Ella.",
+      "highlights": [
+        "Trekking w Parku Narodowym Horton Plains",
+        "Podróż pociągiem"
+      ],
+      "location": {
+        "region": "Prowincja Uva"
+      },
+      "images": [
+        {
+          "alt": "Rodzina na wyżynach Elli"
+        }
+      ],
+      "accommodation": "Hotel w Elli"
     },
     {
       "title": "Ela",
-      "description": "Relaksujący dzień w Elli, rano zwiedzanie miasta, potem czas wolny na odpoczynek na wzgórzach."
+      "description": "Relaksujący dzień w Elli, rano zwiedzanie miasta, potem czas wolny na odpoczynek na wzgórzach.",
+      "highlights": [
+        "Zwiedzanie Elli",
+        "Relaks do końca dnia"
+      ],
+      "location": {
+        "region": "Prowincja Uva"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge w Elli",
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "Hotel w Elli"
     },
     {
-      "title": "Ella to Galle",
-      "description": "Zejdź w kierunku południowego wybrzeża z postojem przy wodospadzie Ravana, a następnie zwiedzaj zabytkowy fort w Galle."
+      "title": "Ella → Galle",
+      "description": "Zejdź w kierunku południowego wybrzeża z postojem przy wodospadzie Ravana, a następnie zwiedzaj zabytkowy fort w Galle.",
+      "highlights": [
+        "Wodospad Ravana",
+        "Zwiedzanie fortu Galle"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Wodospad Ravana w drodze na południowe wybrzeże",
+          "title": "Wodospad Ravana"
+        }
+      ],
+      "accommodation": "Hotel w Galle",
+      "locations": [
+        "Ella",
+        "Wodospad Ravana",
+        "Galle"
+      ]
     },
     {
-      "title": "Galle to Kalutara",
-      "description": "Odwiedź wylęgarnię żółwi i wybierz się na rejs łodzią Bentota przed noclegiem w Kalutara."
+      "title": "Z Galle do Kalutary",
+      "description": "Odwiedź wylęgarnię żółwi i wybierz się na rejs łodzią Bentota przed noclegiem w Kalutara.",
+      "highlights": [
+        "Wizyta w wylęgarni żółwi",
+        "Rejs łodzią w Bentocie"
+      ],
+      "location": {
+        "region": "Prowincja Zachodnia"
+      },
+      "images": [
+        {
+          "alt": "Rejs łodzią wzdłuż południowo zachodniego wybrzeża",
+          "title": "Rejs łodzią w Bentocie"
+        }
+      ],
+      "accommodation": "Hotel w Kalutarze"
     },
     {
-      "title": "Kalutara to lotnisko",
-      "description": "Wycieczka po Kolombo zgodna z harmonogramem, a następnie prywatny transfer na lotnisko."
+      "title": "Kalutara → lotnisko",
+      "description": "Wycieczka po Kolombo zgodna z harmonogramem, a następnie prywatny transfer na lotnisko.",
+      "highlights": [
+        "Zwiedzanie Kolombo",
+        "Transfer na lotnisko"
+      ],
+      "location": {
+        "region": "Prowincja Zachodnia"
+      },
+      "images": [
+        {
+          "alt": "Kolombo przed wyjazdem na lotnisko"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Lotnisko"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Czy plan podróży można dostosować?",
-      "answer": "Tak. Dopasowujemy tempo, hotele i atrakcje to w tym parki safari i atrakcje morskie to do Twoich preferencji."
+      "answer": "Tak. Dopasowujemy tempo, hotele i atrakcje, w tym parki safari i atrakcje morskie, do Twoich preferencji."
     },
     {
       "question": "Czy obserwowanie wielorybów jest sezonowe?",
       "answer": "Obserwowanie wielorybów i delfinów w Trincomalee jest zazwyczaj najlepsze od maja do października. Poza sezonem sugerujemy snorkeling, nurkowanie lub inne nadmorskie alternatywy."
+    }
+  ],
+  "route": [
+    {
+      "name": "Lotnisko"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Safari przyrodnicze podczas dwunastodniowej prywatnej podróży po Sri Lance",
+    "title": "12 dni odkrywca Sri Lanki"
+  },
+  "gallery": [
+    {
+      "alt": "Słonie na safari w parku narodowym na Sri Lance",
+      "title": "Wilpattu i dzika przyroda"
+    },
+    {
+      "alt": "Goście przy skale Sigiriya"
+    },
+    {
+      "alt": "Słonie w ekoparku w Trójkącie Kulturowym",
+      "title": "Zgromadzenie słoni"
+    },
+    {
+      "alt": "Podróżni przy świątyni w jaskiniach Dambulla"
+    },
+    {
+      "alt": "Rodzina przy Nine Arch Bridge w Elli"
+    },
+    {
+      "alt": "Safari łodzią na południowo zachodnim wybrzeżu",
+      "title": "Rejs łodzią w Bentocie"
+    },
+    {
+      "alt": "Wycieczka po wiosce na Sri Lance",
+      "title": "Wycieczka po wiosce"
+    },
+    {
+      "alt": "Goście zwiedzają z lokalnym przewodnikiem",
+      "title": "Lokalne chwile"
+    },
+    {
+      "alt": "Wylęgarnia żółwi na południowo zachodnim wybrzeżu",
+      "title": "Wylęgarnia żółwi"
+    }
+  ],
+  "location": {
+    "region": "Cała wyspa"
+  },
+  "images": [
+    {
+      "alt": "12 dni odkrywca Sri Lanki",
+      "title": "12 dni odkrywca Sri Lanki"
+    }
+  ],
+  "includes": [
+    "Prywatny klimatyzowany samochód",
+    "Profesjonalny kierowca mówiący po angielsku",
+    "Nocleg i wyżywienie kierowcy",
+    "Odbiór i odwiezienie",
+    "Paliwo i opłaty parkingowe",
+    "Obsługa całodobowa",
+    "Darmowa woda butelkowana",
+    "Hotel 4 gwiazdkowy z dwoma posiłkami dziennie"
+  ],
+  "excludes": [
+    "Opłaty za wstęp",
+    "Obiad"
+  ],
+  "faq": [
+    {
+      "question": "Czy można dostosować plan podróży?",
+      "answer": "Tak. Dopasowujemy tempo, hotele i atrakcje do Twoich preferencji, w tym parki safari i aktywności morskie."
+    },
+    {
+      "question": "Czy obserwacja wielorybów zależy od sezonu?",
+      "answer": "Obserwacja wielorybów i delfinów w Trincomalee jest zwykle najlepsza od maja do października. Poza sezonem proponujemy snorkeling, nurkowanie lub inne atrakcje na wybrzeżu."
     }
   ]
 }

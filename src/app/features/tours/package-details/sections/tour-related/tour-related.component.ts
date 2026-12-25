@@ -4,11 +4,12 @@ import { RevealDirective } from '../../../../../core/directives/reveal.directive
 import { UiContainerComponent } from '../../../../../shared/ui/container/ui-container.component';
 import { TourCardComponent } from '../../../../../shared/cards/tour-card/tour-card.component';
 import { trackBySlug } from '../../../../../core/utils/track-by.util';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-tour-related',
   standalone: true,
-  imports: [RevealDirective, UiContainerComponent, TourCardComponent],
+  imports: [TranslocoPipe, RevealDirective, UiContainerComponent, TourCardComponent],
   templateUrl: './tour-related.component.html',
   styleUrl: './tour-related.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

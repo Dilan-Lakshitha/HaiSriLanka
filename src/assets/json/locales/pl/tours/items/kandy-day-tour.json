@@ -47,7 +47,7 @@
   ],
   "excluded": [
     "Bilety wstępu",
-    "Lunch"
+    "Obiad"
   ],
   "seo": {
     "metaTitle": "Wycieczka do Kandy | Świątynia, ogrody, herbata i Pinnawala | Hai Sri Lanka",
@@ -56,8 +56,82 @@
   "itinerary": [
     {
       "title": "Kandy: kultura, ogrody, herbata i słonie",
-      "description": "Poranny odbiór z hotelu i prywatna pętla: Pinnawala lub park słoni, ogród przypraw, plantacja i fabryka herbaty, Ogród Botaniczny w Peradeniya, Świątynia Zęba lub Nelligala oraz warsztat batiku i sari. Wieczorem powrót do hotelu."
+      "description": "Poranny odbiór z hotelu i prywatna pętla: Pinnawala lub park słoni, ogród przypraw, plantacja i fabryka herbaty, Ogród Botaniczny w Peradeniya, Świątynia Zęba lub Nelligala oraz warsztat batiku i sari. Wieczorem powrót do hotelu.",
+      "highlights": [
+        "Świątynia Zęba lub świątynia Nelligala",
+        "Narodowy Ogród Botaniczny w Peradeniyi",
+        "Wizyta na plantacji i w fabryce herbaty",
+        "Sierociniec słoni w Pinnawali lub park słoni",
+        "Cejlońsko ajurwedyjski ogród ziół i przypraw",
+        "Cejlońska manufaktura batiku i sari"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Świątynia Relikwii Zęba w Kandy",
+          "title": "Świątynia Zęba"
+        }
+      ],
+      "optionalActivities": [
+        "Opcjonalnie: świątynia Nelligala zamiast Świątyni Zęba",
+        "Opcjonalnie: park słoni zamiast Pinnawali"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Kandy",
+    "Peradeniya",
+    "Pinnawala",
+    "Prowincja Centralna"
+  ],
+  "heroImage": {
+    "alt": "Świątynia Relikwii Zęba w Kandy podczas prywatnej wycieczki",
+    "title": "Jednodniowa wycieczka do Kandy"
+  },
+  "gallery": [
+    {
+      "alt": "Ceremonialna procesja przy Świątyni Zęba w Kandy",
+      "title": "Świątynia Zęba"
+    },
+    {
+      "alt": "Świątynia Świętego Zęba Buddy w Kandy podświetlona nocą",
+      "title": "Świątynia Zęba nocą"
+    },
+    {
+      "alt": "Goście odwiedzają plantację herbaty koło Kandy",
+      "title": "Plantacja i fabryka herbaty"
+    },
+    {
+      "alt": "Słonie nad rzeką koło Pinnawali",
+      "title": "Słonie z Pinnawali"
+    },
+    {
+      "alt": "Goście ze słoniami w parku nad rzeką",
+      "title": "Atrakcja w parku słoni"
+    }
+  ],
+  "location": {
+    "region": "Prowincja Centralna"
+  },
+  "images": [
+    {
+      "alt": "Świątynia Relikwii Zęba w Kandy",
+      "title": "Jednodniowa wycieczka do Kandy"
+    }
+  ],
+  "includes": [
+    "Prywatny klimatyzowany samochód",
+    "Profesjonalny kierowca mówiący po angielsku",
+    "Odbiór i odwiezienie",
+    "Paliwo i opłaty parkingowe",
+    "Obsługa całodobowa",
+    "Darmowa woda butelkowana"
+  ],
+  "excludes": [
+    "Opłaty za wstęp",
+    "Obiad"
+  ]
 }

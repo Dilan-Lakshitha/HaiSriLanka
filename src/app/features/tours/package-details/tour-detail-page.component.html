@@ -52,8 +52,8 @@
       }
     </article>
   } @else if (vm.state === 'error') {
-    <p class="tour-detail__missing">This tour could not be loaded. Please refresh the page.</p>
+    <p class="tour-detail__missing">{{ 'ui.tourLoadError' | transloco }}</p>
   } @else {
-    <p class="tour-detail__missing">Tour not found.</p>
+    <p class="tour-detail__missing">{{ 'ui.tourNotFound' | transloco }}</p>
   }
 }

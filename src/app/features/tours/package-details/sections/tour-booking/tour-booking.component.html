@@ -1,19 +1,19 @@
 <aside id="tour-booking" class="booking-card" aria-labelledby="booking-title">
   <header class="booking-card__head">
     <div>
-      <p class="booking-card__eyebrow">Book this tour</p>
-      <h2 id="booking-title">Private inquiry</h2>
+      <p class="booking-card__eyebrow">{{ 'ui.bookThisTour' | transloco }}</p>
+      <h2 id="booking-title">{{ 'ui.privateInquiry' | transloco }}</h2>
     </div>
-    <div class="booking-card__badges" aria-label="Booking benefits">
-      <span>Free cancel</span>
-      <span>Pay later</span>
+    <div class="booking-card__badges" [attr.aria-label]="'ui.bookingBenefits' | transloco">
+      <span>{{ 'ui.freeCancel' | transloco }}</span>
+      <span>{{ 'ui.payLater' | transloco }}</span>
     </div>
   </header>
 
   <form class="booking-card__form" (submit)="$event.preventDefault(); completeBooking()">
     <div class="booking-card__row">
       <label class="booking-card__field">
-        <span>Travelers *</span>
+        <span>{{ 'ui.travelers' | transloco }} *</span>
         <select
           [ngModel]="travelers()"
           (ngModelChange)="onTravelersChange(+$event)"
@@ -27,7 +27,7 @@
       </label>
 
       <label class="booking-card__field">
-        <span>Date *</span>
+        <span>{{ 'ui.date' | transloco }} *</span>
         <input
           type="date"
           name="travelDate"
@@ -40,7 +40,7 @@
 
     <div class="booking-card__row">
       <label class="booking-card__field">
-        <span>First name *</span>
+        <span>{{ 'ui.firstName' | transloco }} *</span>
         <input
           type="text"
           name="firstName"
@@ -51,7 +51,7 @@
         />
       </label>
       <label class="booking-card__field">
-        <span>Last name *</span>
+        <span>{{ 'ui.lastName' | transloco }} *</span>
         <input
           type="text"
           name="lastName"
@@ -64,7 +64,7 @@
     </div>
 
     <label class="booking-card__field">
-      <span>Email *</span>
+      <span>{{ 'ui.email' | transloco }} *</span>
       <input
         type="email"
         name="email"
@@ -77,7 +77,7 @@
 
     <div class="booking-card__phone">
       <label class="booking-card__field booking-card__field--dial">
-        <span>Code *</span>
+        <span>{{ 'ui.code' | transloco }} *</span>
         <select
           name="dialCode"
           [ngModel]="dialCode()"
@@ -90,7 +90,7 @@
         </select>
       </label>
       <label class="booking-card__field booking-card__field--number">
-        <span>Mobile number *</span>
+        <span>{{ 'ui.mobile' | transloco }} *</span>
         <input
           type="tel"
           name="phoneNumber"
@@ -104,20 +104,20 @@
       </label>
     </div>
     @if (fullPhone()) {
-      <p class="booking-card__phone-preview">Phone: {{ fullPhone() }}</p>
+      <p class="booking-card__phone-preview">{{ 'ui.phone' | transloco: { phone: fullPhone() } }}</p>
     }
 
     <label class="booking-card__field">
-      <span>Country *</span>
+      <span>{{ 'ui.country' | transloco }} *</span>
       <select
         name="country"
         [ngModel]="country()"
         (ngModelChange)="onCountryChange($event)"
         required
       >
-        <option value="" disabled>Select</option>
+        <option value="" disabled>{{ 'ui.select' | transloco }}</option>
         @for (item of countries; track item) {
-          <option [value]="item">{{ item }}</option>
+          <option [value]="item">{{ countryLabel(item) }}</option>
         }
       </select>
     </label>
@@ -125,11 +125,10 @@
     @if (needsCustomQuote()) {
       <div class="booking-card__custom-quote" role="status">
         <p class="booking-card__custom-quote-title">
-          Contact our tour administrator to plan your group tour
+          {{ 'ui.groupTitle' | transloco }}
         </p>
         <p class="booking-card__custom-quote-text">
-          Groups of 7 or more are custom-priced. Reach out and we’ll tailor the itinerary for
-          you.
+          {{ 'ui.groupBody' | transloco }}
         </p>
         @if (company$ | async; as company) {
           <ul class="booking-card__custom-quote-contacts">
@@ -143,7 +142,7 @@
             }
             @if (mailtoLink(company.email); as mail) {
               <li>
-                <span>Email</span>
+                <span>{{ 'ui.email' | transloco }}</span>
                 <a [href]="mail">{{ company.email }}</a>
               </li>
             }
@@ -153,12 +152,11 @@
     } @else {
       <div class="booking-card__total-box">
         <div>
-          <span>{{ travelers() }} travellers</span>
+          <span>{{ 'ui.travellersCount' | transloco: { count: travelers() } }}</span>
           <strong>{{ totalPrice() | currency: tour().currency : 'symbol' : '1.0-0' }}</strong>
         </div>
         <p>
-          {{ pricePerPerson() | currency: tour().currency : 'symbol' : '1.0-0' }} / person · Pay at
-          destination
+          {{ pricePerPerson() | currency: tour().currency : 'symbol' : '1.0-0' }} {{ 'ui.perPersonPay' | transloco }}
         </p>
       </div>
     }
@@ -171,11 +169,11 @@
         (ngModelChange)="agreed.set($event)"
         required
       />
-      <span>I agree to the terms &amp; conditions *</span>
+      <span>{{ 'ui.agreeTerms' | transloco }} *</span>
     </label>
 
     @if (submittedAttempt() && !formValid() && !needsCustomQuote()) {
-      <p class="booking-card__error" role="alert">Please complete all required fields.</p>
+      <p class="booking-card__error" role="alert">{{ 'ui.requiredFields' | transloco }}</p>
     }
 
     @if (errorMessage()) {
@@ -190,7 +188,7 @@
         class="booking-card__submit"
         [disabled]="submitting()"
       >
-        {{ submitting() ? 'Sending…' : 'Complete booking' }}
+        {{ (submitting() ? 'ui.sending' : 'ui.completeBooking') | transloco }}
       </button>
     } @else if (company$ | async; as company) {
       @if (whatsappLink(company.whatsapp, company.phone[0]); as wa) {
@@ -202,7 +200,7 @@
           target="_blank"
           rel="noopener noreferrer"
         >
-          WhatsApp tour administrator
+          {{ 'ui.whatsappAdmin' | transloco }}
         </a>
       }
     }
@@ -212,7 +210,7 @@
     @if (whatsappLink(company.whatsapp, company.phone[0]); as wa) {
       @if (!needsCustomQuote()) {
         <a class="booking-card__whatsapp" [href]="wa" target="_blank" rel="noopener noreferrer">
-          WhatsApp inquiry
+          {{ 'ui.whatsappInquiry' | transloco }}
         </a>
       }
     }

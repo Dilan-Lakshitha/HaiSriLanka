@@ -4,11 +4,12 @@ import { RouterLink } from '@angular/router';
 import type { Tour, TourHighlightItem } from '../../../../core/models/tour.model';
 import { highlightTitle, tourHero, tourPriceMap } from '../../../../core/models/tour.model';
 import { UiButtonComponent } from '../../../../shared/ui/button/ui-button.component';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-tour-quick-view',
   standalone: true,
-  imports: [CurrencyPipe, NgOptimizedImage, RouterLink, UiButtonComponent],
+  imports: [TranslocoPipe, CurrencyPipe, NgOptimizedImage, RouterLink, UiButtonComponent],
   templateUrl: './tour-quick-view.component.html',
   styleUrl: './tour-quick-view.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

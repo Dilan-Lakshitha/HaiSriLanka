@@ -21,11 +21,13 @@ import { ExperienceCardComponent } from '../../../shared/cards/experience-card/e
 import { BreadcrumbComponent } from '../../../shared/components/breadcrumb/breadcrumb.component';
 import { UiButtonComponent } from '../../../shared/ui/button/ui-button.component';
 import { UiContainerComponent } from '../../../shared/ui/container/ui-container.component';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-experience-list-page',
   standalone: true,
   imports: [
+    TranslocoPipe,
     AsyncPipe,
     NgOptimizedImage,
     RouterLink,

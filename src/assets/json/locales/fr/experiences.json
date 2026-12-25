@@ -7,7 +7,31 @@
     "seo": {
       "metaTitle": "Safaris animaliers au Sri Lanka | Expériences | Hai Sri Lanka",
       "metaDescription": "Safaris privés de la faune avec des safaris Hai Sri Lanka Yala, des éléphants et des matinées au parc soigneusement rythmées."
-    }
+    },
+    "highlights": [
+      "Safaris privés en jeep aux premières lueurs",
+      "Habitat des léopards et des éléphants dans les parcs du sud",
+      "Rythme paisible avec des pisteurs experts",
+      "Se combine parfaitement avec un séjour sur la côte sud"
+    ],
+    "images": [
+      {
+        "alt": "Troupeau d’éléphants vu depuis un jeep de safari",
+        "title": "Éléphants en safari"
+      },
+      {
+        "alt": "Léopard se reposant sur une piste sablonneuse",
+        "title": "Observation d’un léopard"
+      },
+      {
+        "alt": "Éléphants se baignant dans une rivière",
+        "title": "Éléphants de rivière"
+      },
+      {
+        "alt": "Paysage du parc national de Yala",
+        "title": "Paysage de Yala"
+      }
+    ]
   },
   {
     "slug": "elephant-encounters",
@@ -17,7 +41,31 @@
     "seo": {
       "metaTitle": "Expériences avec des éléphants au Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Planifiez des rencontres éthiques avec des éléphants avec des baignades à Hai Sri Lanka, des promenades en forêt et des moments avec la faune du Triangle culturel."
-    }
+    },
+    "highlights": [
+      "Bain en rivière avec des guides",
+      "Balades à dos d’éléphant en forêt près de Sigiriya",
+      "Uniquement des partenaires éthiques qui placent le bien être animal en premier",
+      "Inoubliable pour les familles et les couples"
+    ],
+    "images": [
+      {
+        "alt": "Voyageurs baignant un éléphant dans la rivière",
+        "title": "Bain des éléphants"
+      },
+      {
+        "alt": "Couple lors d’une balade à dos d’éléphant en forêt",
+        "title": "Balade en forêt"
+      },
+      {
+        "alt": "Voyageurs à dos d’éléphant près de Sigiriya",
+        "title": "Éléphants de Sigiriya"
+      },
+      {
+        "alt": "Éléphants traversant une ville du Sri Lanka",
+        "title": "Éléphants en ville"
+      }
+    ]
   },
   {
     "slug": "temple-heritage",
@@ -27,7 +75,31 @@
     "seo": {
       "metaTitle": "Expériences temple et patrimoine | Hai Sri Lanka",
       "metaDescription": "Explorez les temples et le patrimoine du Sri Lanka avec les visites privées de Hai Sri Lanka Dambulla, Kandy et du Triangle culturel."
-    }
+    },
+    "highlights": [
+      "Temple rupestre de Dambulla et Temple d’or",
+      "Temple de la Dent à Kandy",
+      "Cités sacrées du Triangle culturel",
+      "Hôtes locaux pour les usages et les récits"
+    ],
+    "images": [
+      {
+        "alt": "Voyageurs au temple rupestre de Dambulla",
+        "title": "Grottes de Dambulla"
+      },
+      {
+        "alt": "Temple d’or à Dambulla",
+        "title": "Temple d’or"
+      },
+      {
+        "alt": "Éléphants de cérémonie près du temple de la Dent",
+        "title": "Culture de Kandy"
+      },
+      {
+        "alt": "Complexe de temples à Kandy",
+        "title": "Temples de Kandy"
+      }
+    ]
   },
   {
     "slug": "mangrove-boat-safaris",
@@ -37,7 +109,31 @@
     "seo": {
       "metaTitle": "Safaris en bateau dans les mangroves | Expériences | Hai Sri Lanka",
       "metaDescription": "Safaris privés en bateau dans les mangroves avec les canaux tranquilles de Hai Sri Lanka, la faune et les journées sur la côte de Galle."
-    }
+    },
+    "highlights": [
+      "Canaux privés dans les mangroves",
+      "Oiseaux et paysages de lagune",
+      "Le complément idéal des excursions à Galle",
+      "Aventure douce pour tous les âges"
+    ],
+    "images": [
+      {
+        "alt": "Voyageurs lors d’un safari en bateau dans les mangroves",
+        "title": "Bateau dans les mangroves"
+      },
+      {
+        "alt": "Côte sud près de Galle",
+        "title": "Côte sud"
+      },
+      {
+        "alt": "Paysages de la côte sud",
+        "title": "Lumière côtière"
+      },
+      {
+        "alt": "Voyageurs profitant d’une journée sur la côte avec leur guide",
+        "title": "Journées sur la côte"
+      }
+    ]
   },
   {
     "slug": "tuk-tuk-adventures",
@@ -47,7 +143,31 @@
     "seo": {
       "metaTitle": "Aventures en tuk tuk au Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Aventures privées en tuk tuk avec les voies locales de Hai Sri Lanka, des arrêts flexibles en ville et des voyages en plein air."
-    }
+    },
+    "highlights": [
+      "Circuits en plein air en ville et dans les bourgs",
+      "Quartiers locaux photogéniques",
+      "Arrêts flexibles avec votre guide",
+      "Une belle mise en route pour toute excursion"
+    ],
+    "images": [
+      {
+        "alt": "Voyageurs et guide souriants dans un tuk tuk",
+        "title": "Balade en tuk tuk"
+      },
+      {
+        "alt": "Paysages urbains de Colombo pour les circuits en tuk tuk",
+        "title": "Circuits en ville"
+      },
+      {
+        "alt": "Rues de Kandy et routes du lac",
+        "title": "Balades à Kandy"
+      },
+      {
+        "alt": "Fort de Galle et routes côtières",
+        "title": "Ruelles de Galle"
+      }
+    ]
   },
   {
     "slug": "highland-scenic",
@@ -57,7 +177,30 @@
     "seo": {
       "metaTitle": "Expériences ferroviaires Highlands et panoramiques | Hai Sri Lanka",
       "metaDescription": "Découvrez Ella et le pays du thé avec le pont à neuf arches Hai Sri Lanka, les trains de montagne et les itinéraires de montagne privés."
-    }
+    },
+    "highlights": [
+      "Points de vue sur le Nine Arch Bridge",
+      "Promenades dans les plantations de thé et dégustations",
+      "Tronçons ferroviaires pittoresques dans les hautes terres",
+      "Séjours de charme au climat frais"
+    ],
+    "images": [
+      {
+        "alt": "Famille au Nine Arch Bridge à Ella"
+      },
+      {
+        "alt": "Nine Arch Bridge au pays du thé d’Ella",
+        "title": "Hautes terres d’Ella"
+      },
+      {
+        "alt": "Plantations de thé dans les hautes terres",
+        "title": "Pays du thé"
+      },
+      {
+        "alt": "Nine Arch Bridge dominant les plantations de thé",
+        "title": "Paysages des hautes terres"
+      }
+    ]
   },
   {
     "slug": "village-life",
@@ -67,7 +210,31 @@
     "seo": {
       "metaTitle": "Expériences de vie de village au Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Découvrez la vie d'un village sri lankais avec des balades en tracteur Hai Sri Lanka, des hôtes locaux et l'hospitalité de la campagne."
-    }
+    },
+    "highlights": [
+      "Balades en tracteur au village et dans la campagne",
+      "Repas locaux et familles d’accueil",
+      "Rizières et photographie rurale",
+      "Un rythme authentique loin des foules"
+    ],
+    "images": [
+      {
+        "alt": "Famille lors d’une balade en tracteur au village",
+        "title": "Tracteur au village"
+      },
+      {
+        "alt": "Voyageurs dégustant des noix de coco royales avec un hôte local",
+        "title": "Hospitalité locale"
+      },
+      {
+        "alt": "Famille explorant des sentiers ruraux",
+        "title": "Sentiers de campagne"
+      },
+      {
+        "alt": "Campagne historique près des villages du Triangle culturel",
+        "title": "Campagne historique"
+      }
+    ]
   },
   {
     "slug": "cycling-trails",
@@ -77,6 +244,30 @@
     "seo": {
       "metaTitle": "Pistes cyclables au Sri Lanka | Expériences | Hai Sri Lanka",
       "metaDescription": "Parcourez la campagne du Sri Lanka à vélo avec les sentiers guidés Hai Sri Lanka, un rythme familial et des routes pittoresques des hautes terres."
-    }
+    },
+    "highlights": [
+      "Sentiers guidés dans la verdure",
+      "Rythme adapté aux familles",
+      "Campagne pittoresque et routes sous la canopée",
+      "Un équilibre actif lors des voyages de luxe"
+    ],
+    "images": [
+      {
+        "alt": "Famille à vélo sur un sentier tropical",
+        "title": "Vélo en famille"
+      },
+      {
+        "alt": "Voyageurs lors d’une balade à vélo",
+        "title": "Balade à vélo"
+      },
+      {
+        "alt": "Paysages des hautes terres pour des journées actives",
+        "title": "Hautes terres actives"
+      },
+      {
+        "alt": "Paysages ruraux le long des itinéraires à vélo",
+        "title": "Routes rurales"
+      }
+    ]
   }
 ]

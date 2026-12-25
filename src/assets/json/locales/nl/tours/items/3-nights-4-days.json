@@ -9,20 +9,20 @@
   "travelStyle": "Cultuur",
   "highlights": [
     {
-      "title": "Pinnawala and Kandy evening",
-      "description": "A cultural first day toward the hills, with time for Pinnawala and a Kandy evening of lake views and a traditional dance show."
+      "title": "Pinnawala en een avond in Kandy",
+      "description": "Een culturele eerste dag richting de heuvels, met tijd voor Pinnawala en een avond in Kandy met uitzicht op het meer en een traditionele dansshow."
     },
     {
-      "title": "Temple of the Tooth and tea country",
-      "description": "Visit the sacred temple in Kandy, then climb into tea estates and highland scenery on the way toward Ella."
+      "title": "Tempel van de Tand en theeland",
+      "description": "Bezoek de heilige tempel in Kandy en klim daarna door theeplantages en hooglandlandschap richting Ella."
     },
     {
-      "title": "Scenic train and Yala safari",
-      "description": "A hill country train window, Ravana Falls, and a jeep safari in Yala for leopards, elephants, and wild coast scrub."
+      "title": "Schilderachtige trein en Yala safari",
+      "description": "Een treinraam door het heuvelland, de Ravana watervallen en een jeepsafari in Yala met luipaarden, olifanten en wilde kustvegetatie."
     },
     {
-      "title": "South coast finale",
-      "description": "Mirissa whale watching, Galle Fort, a turtle hatchery, and Bentota before your hotel or airport drop."
+      "title": "Afsluiting aan de zuidkust",
+      "description": "Walvissen spotten in Mirissa, Galle Fort, een schildpaddenkwekerij en Bentota voordat u naar uw hotel of de luchthaven wordt gebracht."
     }
   ],
   "included": [
@@ -45,30 +45,186 @@
   },
   "itinerary": [
     {
-      "title": "Luchthaven/hotel to Kandy",
-      "description": "Reis landinwaarts richting Kandy met klassieke culturele stops: olifanten in Pinnawala, geuren van kruidentuinen, uitzicht op het meer en een avond Kandyan dans."
+      "title": "Luchthaven/hotel → Kandy",
+      "description": "Reis landinwaarts richting Kandy met klassieke culturele stops: olifanten in Pinnawala, geuren van kruidentuinen, uitzicht op het meer en een avond Kandyan dans.",
+      "highlights": [
+        "Olifantenweeshuis Pinnawala",
+        "Specerijentuin",
+        "Rit langs het bovenmeer",
+        "Culturele dans in Kandy",
+        "Edelsteenmuseum"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Gasten tijdens een olifantenbeleving bij Kandy"
+        }
+      ],
+      "accommodation": "Hotel in Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "'s Ochtends bij de Tempel van de Tandrelikwie, klim vervolgens naar het theeland met een fabrieksbezoek voordat u zich in Ella vestigt voor een rustige rondleiding door de stad."
+      "title": "Van Kandy naar Ella",
+      "description": "'s Ochtends bij de Tempel van de Tandrelikwie, klim vervolgens naar het theeland met een fabrieksbezoek voordat u zich in Ella vestigt voor een rustige rondleiding door de stad.",
+      "highlights": [
+        "Tempel van de Tandrelikwie",
+        "Bezoek aan de theefabriek",
+        "Stadstour Ella"
+      ],
+      "location": {
+        "region": "Provincie Uva"
+      },
+      "images": [
+        {
+          "alt": "Gezin bij de Nine Arch Bridge in Ella"
+        }
+      ],
+      "accommodation": "Hotel in Ella",
+      "locations": [
+        "Kandy",
+        "Theeland",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Rijd met de schilderachtige trein door de heuvels, pauzeer bij Ravana Falls en ga vervolgens verder naar Yala voor een middag- of avondsafari in het nationale park."
+      "title": "Van Ella naar Yala",
+      "description": "Rijd met de schilderachtige trein door de heuvels, pauzeer bij Ravana Falls en ga vervolgens verder naar Yala voor een middag- of avondsafari in het nationale park.",
+      "highlights": [
+        "Treinrit",
+        "Ravana watervallen",
+        "Safari in het Yala National Park"
+      ],
+      "location": {
+        "region": "Zuidelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Olifantenkudde gezien vanuit een safarijeep in Yala"
+        }
+      ],
+      "accommodation": "Hotel in Yala / Tissamaharama",
+      "locations": [
+        "Ella",
+        "Ravana watervallen",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Bentota to Hotel / luchthaven",
-      "description": "Kustfinale langs het zuiden: walvissen spotten in Mirissa of snorkelen met walvissen of zeeschildpadden, Galle Fort, een schildpaddenkwekerij en een Bentota bootsafari voordat u naar uw hotel of luchthaven wordt gebracht."
+      "title": "Yala → Bentota → Hotel / luchthaven",
+      "description": "Kustfinale langs het zuiden: walvissen spotten in Mirissa of snorkelen met walvissen of zeeschildpadden, Galle Fort, een schildpaddenkwekerij en een Bentota bootsafari voordat u naar uw hotel of luchthaven wordt gebracht.",
+      "highlights": [
+        "Walvissen spotten in Mirissa / snorkelen met walvissen of zeeschildpadden",
+        "Galle Fort",
+        "Schildpaddenkwekerij",
+        "Bootsafari in Bentota"
+      ],
+      "location": {
+        "region": "Zuidelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Bootsafari door de mangroven van de zuidkust",
+          "title": "Bootsafari in Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotel / luchthaven"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kan het reisschema worden aangepast?",
-      "answer": "Ja. We stemmen het tempo, de hotels en de ervaringen af ​​(bijvoorbeeld het ruilen van walvissen voor meer strandtijd) op basis van uw voorkeuren."
+      "answer": "Ja. We stemmen het tempo, de hotels en de ervaringen af (bijvoorbeeld het ruilen van walvissen voor meer strandtijd) op basis van uw voorkeuren."
     },
     {
       "question": "Is het spotten van walvissen seizoensgebonden?",
       "answer": "Het spotten van walvissen in Mirissa is doorgaans het beste van november tot april. Buiten het hoogseizoen raden we aan om te snorkelen met zeeschildpadden of andere kustalternatieven."
+    }
+  ],
+  "route": [
+    {
+      "name": "Luchthaven"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Heuvelland van Ella tijdens een privéreis van vier dagen door Sri Lanka",
+    "title": "3 nachten 4 dagen"
+  },
+  "gallery": [
+    {
+      "alt": "Kandy, culturele hoofdstad van het hoogland"
+    },
+    {
+      "alt": "Nine Arch Bridge en de heuvels van Ella"
+    },
+    {
+      "alt": "Wildsafari in het Yala National Park"
+    },
+    {
+      "alt": "Galle Fort aan de zuidkust"
+    },
+    {
+      "alt": "Stranden aan de zuidkust bij Bentota",
+      "title": "Zuidkust"
+    },
+    {
+      "alt": "Gasten wassen een olifant in de rivier",
+      "title": "Olifantenbeleving"
+    },
+    {
+      "alt": "Olifantenkudde gezien vanuit een safarijeep",
+      "title": "Safari olifanten"
+    },
+    {
+      "alt": "Gasten tijdens een bootsafari door de mangroven",
+      "title": "Bootsafari"
+    },
+    {
+      "alt": "Gezin bezoekt de Nine Arch Bridge in Ella"
+    }
+  ],
+  "location": {
+    "region": "Het hele eiland"
+  },
+  "images": [
+    {
+      "alt": "3 nachten 4 dagen",
+      "title": "3 nachten 4 dagen"
+    }
+  ],
+  "includes": [
+    "Privévoertuig met airconditioning",
+    "Professionele Engelstalige chauffeur",
+    "Verblijf en maaltijden van de chauffeur",
+    "Ophalen en terugbrengen",
+    "Brandstof en parkeerkosten",
+    "24 uursservice",
+    "Gratis flessenwater",
+    "4 sterrenhotel met halfpension"
+  ],
+  "excludes": [
+    "Toegangsprijzen",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Kan de reisroute worden aangepast?",
+      "answer": "Ja. We stemmen tempo, hotels en belevenissen af op uw wensen, bijvoorbeeld meer strandtijd in plaats van walvissen spotten."
+    },
+    {
+      "question": "Is walvissen spotten seizoensgebonden?",
+      "answer": "Walvissen spotten in Mirissa is meestal het best van november tot april. Buiten het hoogseizoen stellen we snorkelen met zeeschildpadden of andere kustactiviteiten voor."
     }
   ]
 }

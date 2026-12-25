@@ -9,20 +9,20 @@
   "travelStyle": "Dieren in het wild",
   "highlights": [
     {
-      "title": "Sigiriya and Pidurangala climbs",
-      "description": "Two classic Cultural Triangle ascents with time for village life and optional Ayurveda."
+      "title": "Beklimmingen van Sigiriya en Pidurangala",
+      "description": "Twee klassieke beklimmingen in de Culturele Driehoek met tijd voor dorpsleven en optioneel ayurveda."
     },
     {
-      "title": "Elephant safari in the dry zone",
-      "description": "Minneriya, Kaudulla, or Hurulu, seasonal herds on a private jeep outing."
+      "title": "Olifantensafari in de droge zone",
+      "description": "Minneriya, Kaudulla of Hurulu, seizoenskuddes tijdens een privé jeeptocht."
     },
     {
-      "title": "Tea country, Horton Plains and Ella train",
-      "description": "Cool climate trekking, estate landscapes, and one of Sri Lanka’s most loved rail windows."
+      "title": "Theeland, Horton Plains en de trein naar Ella",
+      "description": "Wandelen in een koel klimaat, plantagelandschappen en een van de geliefdste treinritten van Sri Lanka."
     },
     {
-      "title": "Yala, Mirissa whales and Galle Fort",
-      "description": "Safari, whale watching, and Dutch ramparts before Kalutara and your final drop."
+      "title": "Yala, walvissen bij Mirissa en Galle Fort",
+      "description": "Safari, walvissen spotten en Nederlandse wallen voor Kalutara en uw laatste transfer."
     }
   ],
   "included": [
@@ -45,44 +45,197 @@
   },
   "itinerary": [
     {
-      "title": "Luchthaven/hotel to Sigiriya",
-      "description": "Reis landinwaarts naar Sigiriya, beklim Lion Rock en geniet van een dorpstour voordat u gaat slapen."
+      "title": "Luchthaven/hotel → Sigiriya",
+      "description": "Reis landinwaarts naar Sigiriya, beklim Lion Rock en geniet van een dorpstour voordat u gaat slapen.",
+      "highlights": [
+        "Beklimming van de Sigiriya rots",
+        "Dorpstour"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Gasten bij de Sigiriya rots"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock of vergelijkbaar (HP)",
+      "locations": [
+        "Luchthaven / hotel",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya",
-      "description": "Uitzicht op de zonsopgang vanaf Pidurangala, een olifantensafari in Minneriya, Kaudulla of Hurulu Eco Park, en een optionele Ayurveda massage."
+      "description": "Uitzicht op de zonsopgang vanaf Pidurangala, een olifantensafari in Minneriya, Kaudulla of Hurulu Eco Park, en een optionele Ayurveda massage.",
+      "highlights": [
+        "Beklimming van de Pidurangala rots",
+        "Bezoek aan Minneriya / Kaudulla / Hurulu ecopark",
+        "Ayurvedische massage"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Olifanten in een ecopark in de Culturele Driehoek"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock of vergelijkbaar (HP)"
     },
     {
       "title": "Sigiriya Kandy",
-      "description": "Verlaat de Driehoek via de Dambulla grottempel, pauzeer bij een kruidentuin en edelstenenmuseum en geniet 's avonds van een Kandyan culturele dans."
+      "description": "Verlaat de Driehoek via de Dambulla grottempel, pauzeer bij een kruidentuin en edelstenenmuseum en geniet 's avonds van een Kandyan culturele dans.",
+      "highlights": [
+        "Grottempel van Dambulla",
+        "Specerijentuin",
+        "Edelsteenmuseum",
+        "Kandyaanse culturele dans"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Reizigers bij de grottempel van Dambulla"
+        }
+      ],
+      "accommodation": "Hotel Topaz of vergelijkbaar (HP)"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "'s Ochtends bij de Tempel van de Tand, klim dan richting de theeheuvels met de Ambuluwawa toren, een plantage- en fabrieksbezoek en een stadstour door Nuwara Eliya."
+      "title": "Van Kandy naar Nuwara Eliya",
+      "description": "'s Ochtends bij de Tempel van de Tand, klim dan richting de theeheuvels met de Ambuluwawa toren, een plantage- en fabrieksbezoek en een stadstour door Nuwara Eliya.",
+      "highlights": [
+        "Tempel van de Tandrelikwie",
+        "Ambuluwawa Tower",
+        "Theeplantage en theefabriek",
+        "Stadstour"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Theeplantages bij Nuwara Eliya",
+          "title": "Theeland"
+        }
+      ],
+      "accommodation": "Oakray Summer Hill Breeze of vergelijkbaar (HP)"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Vroege trektocht in het Horton Plains National Park en dan verder naar Ella met een schilderachtige trein door de heuvels."
+      "title": "Van Nuwara Eliya naar Ella",
+      "description": "Vroege trektocht in het Horton Plains National Park en dan verder naar Ella met een schilderachtige trein door de heuvels.",
+      "highlights": [
+        "Wandeling in het Horton Plains National Park",
+        "Treinrit"
+      ],
+      "location": {
+        "region": "Provincie Uva"
+      },
+      "images": [
+        {
+          "alt": "Gezin geniet van het heuvelland van Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze of vergelijkbaar (HP)"
     },
     {
       "title": "Ella",
-      "description": "Een ontspannen Ella dag - lichte stadstour in de ochtend, daarna vrije tijd om tot rust te komen in de heuvels."
+      "description": "Een ontspannen Ella dag - lichte stadstour in de ochtend, daarna vrije tijd om tot rust te komen in de heuvels.",
+      "highlights": [
+        "Stadstour",
+        "Ontspannen de rest van de dag"
+      ],
+      "location": {
+        "region": "Provincie Uva"
+      },
+      "images": [
+        {
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze of vergelijkbaar (HP)"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Daal af richting de vlaktes met een stop bij Ravana Falls, en vervolgens een middag- of avondsafari in Yala National Park."
+      "title": "Van Ella naar Yala",
+      "description": "Daal af richting de vlaktes met een stop bij Ravana Falls, en vervolgens een middag- of avondsafari in Yala National Park.",
+      "highlights": [
+        "Ravana waterval",
+        "Safari in het Yala National Park"
+      ],
+      "location": {
+        "region": "Zuidelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Wildsafari in het Yala National Park"
+        }
+      ],
+      "accommodation": "Chaarya Resort and Spa of vergelijkbaar (HP)",
+      "locations": [
+        "Ella",
+        "Ravana watervallen",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Mirissa",
-      "description": "Kustdag in Mirissa to walvissen spotten, snorkelen met walvissen of zeeschildpadden, kajakken en strandtijd."
+      "title": "Van Yala naar Mirissa",
+      "description": "Kustdag in Mirissa, walvissen spotten, snorkelen met walvissen of zeeschildpadden, kajakken en strandtijd.",
+      "highlights": [
+        "Walvissen spotten in Mirissa",
+        "Snorkelen met walvissen of zeeschildpadden",
+        "Kajakken",
+        "Ontspannen op het strand"
+      ],
+      "location": {
+        "region": "Zuidelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Stranden aan de zuidkust bij Mirissa"
+        }
+      ],
+      "accommodation": "Mandara Resort of vergelijkbaar (HP)"
     },
     {
-      "title": "Mirissa to Galle to Kalutara",
-      "description": "Verken Galle Fort, bezoek een schildpaddenkwekerij en geniet van een Bentota boottocht voordat u overnacht in Kalutara."
+      "title": "Mirissa naar Galle en verder naar Kalutara",
+      "description": "Verken Galle Fort, bezoek een schildpaddenkwekerij en geniet van een Bentota boottocht voordat u overnacht in Kalutara.",
+      "highlights": [
+        "Galle Fort",
+        "Schildpaddenkwekerij",
+        "Boottocht in Bentota"
+      ],
+      "location": {
+        "region": "Westelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Boottocht langs de zuidwestkust",
+          "title": "Boottocht in Bentota"
+        }
+      ],
+      "accommodation": "Kamili Beach Hotel of vergelijkbaar (HP)"
     },
     {
       "title": "Kalutara",
-      "description": "Een stadstour door Colombo volgens uw schema, daarna privé aflevering naar de luchthaven of uw hotel."
+      "description": "Een stadstour door Colombo volgens uw schema, daarna privé aflevering naar de luchthaven of uw hotel.",
+      "highlights": [
+        "Stadstour Colombo",
+        "Afzetten op de luchthaven / bij het hotel"
+      ],
+      "location": {
+        "region": "Westelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Colombo voor vertrek naar de luchthaven"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Luchthaven / hotel"
+      ]
     }
   ],
   "faqs": [
@@ -96,7 +249,99 @@
     },
     {
       "question": "Kan het reisschema worden aangepast?",
-      "answer": "Ja. We stemmen het tempo, de hotels en de ervaringen af ​​op uw voorkeuren."
+      "answer": "Ja. We stemmen het tempo, de hotels en de ervaringen af op uw voorkeuren."
+    }
+  ],
+  "route": [
+    {
+      "name": "Luchthaven"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Klassieke Ceylon landschappen tijdens een privéreis van tien dagen",
+    "title": "10 dagen klassiek Ceylon"
+  },
+  "gallery": [
+    {
+      "alt": "Gasten bij de Sigiriya rots"
+    },
+    {
+      "alt": "Reizigers met gids bij de grottempel van Dambulla",
+      "title": "Grottempel van Dambulla"
+    },
+    {
+      "alt": "Theeplantages in het hoogland",
+      "title": "Theeland"
+    },
+    {
+      "alt": "Gezin bezoekt de Nine Arch Bridge in Ella"
+    },
+    {
+      "alt": "Olifantenkudde gezien vanuit een safarijeep"
+    },
+    {
+      "alt": "Stranden aan de zuidkust bij Mirissa",
+      "title": "Kust van Mirissa"
+    },
+    {
+      "alt": "Gasten tijdens een bootsafari door de mangroven",
+      "title": "Bootsafari"
+    },
+    {
+      "alt": "Gezin tijdens een tractorrit door een dorp in Sri Lanka",
+      "title": "Dorpstour"
+    },
+    {
+      "alt": "Olifanten die baden in een rivier in Sri Lanka",
+      "title": "Olifanten bij de rivier"
+    },
+    {
+      "alt": "Galle Fort aan de zuidkust"
+    }
+  ],
+  "location": {
+    "region": "Het hele eiland"
+  },
+  "images": [
+    {
+      "alt": "10 dagen klassiek Ceylon",
+      "title": "10 dagen klassiek Ceylon"
+    }
+  ],
+  "includes": [
+    "Privévoertuig met airconditioning",
+    "Professionele Engelstalige chauffeur",
+    "Verblijf en maaltijden van de chauffeur",
+    "Ophalen en terugbrengen",
+    "Brandstof en parkeerkosten",
+    "24 uursservice",
+    "Gratis flessenwater",
+    "4 sterrenhotel met halfpension"
+  ],
+  "excludes": [
+    "Toegangsprijzen",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Zijn de hotels op basis van halfpension?",
+      "answer": "Ja. De overnachtingen zijn op basis van halfpension (HP), ontbijt en diner inbegrepen, in de genoemde of vergelijkbare hotels."
+    },
+    {
+      "question": "Is walvissen spotten seizoensgebonden?",
+      "answer": "Walvissen spotten in Mirissa is meestal het best van november tot april. Buiten het hoogseizoen stellen we snorkelen met zeeschildpadden of andere kustactiviteiten voor."
+    },
+    {
+      "question": "Kan de reisroute worden aangepast?",
+      "answer": "Ja. We stemmen tempo, hotels en belevenissen af op uw wensen."
     }
   ]
 }

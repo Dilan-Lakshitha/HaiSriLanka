@@ -7,7 +7,31 @@
     "seo": {
       "metaTitle": "Safari dzikiej przyrody na Sri Lance | Doświadczenia | Hai Sri Lanka",
       "metaDescription": "Prywatne safari wśród dzikich zwierząt z safari Hai Sri Lanka Yala, słoniami i starannie przeprowadzonymi porankami w parku."
-    }
+    },
+    "highlights": [
+      "Prywatne safari jeepem o świcie",
+      "Siedlisko lampartów i słoni w południowych parkach",
+      "Spokojne tempo z doświadczonymi tropicielami",
+      "Doskonale łączy się z pobytem na południowym wybrzeżu"
+    ],
+    "images": [
+      {
+        "alt": "Stado słoni widziane z jeepa safari",
+        "title": "Słonie na safari"
+      },
+      {
+        "alt": "Lampart odpoczywa na piaszczystej drodze",
+        "title": "Obserwacja lamparta"
+      },
+      {
+        "alt": "Słonie kąpiące się w rzece",
+        "title": "Słonie nad rzeką"
+      },
+      {
+        "alt": "Krajobraz Parku Narodowego Yala",
+        "title": "Krajobraz Yala"
+      }
+    ]
   },
   {
     "slug": "elephant-encounters",
@@ -17,7 +41,31 @@
     "seo": {
       "metaTitle": "Doświadczenia ze słoniem na Sri Lance | Hai Sri Lanka",
       "metaDescription": "Zaplanuj etyczne spotkania ze słoniami podczas kąpieli w Hai Sri Lanka, przejażdżek po lesie i chwil dzikiej przyrody w Trójkącie Kulturowym."
-    }
+    },
+    "highlights": [
+      "Kąpiele w rzece z przewodnikami",
+      "Przejażdżki na słoniach w lesie koło Sigiriyi",
+      "Tylko etyczni partnerzy, dla których dobrostan zwierząt jest najważniejszy",
+      "Niezapomniane dla rodzin i par"
+    ],
+    "images": [
+      {
+        "alt": "Goście kąpią słonia w rzece",
+        "title": "Kąpiel słoni"
+      },
+      {
+        "alt": "Para podczas przejażdżki na słoniu w lesie",
+        "title": "Przejażdżka przez las"
+      },
+      {
+        "alt": "Goście jadą na słoniu koło Sigiriyi",
+        "title": "Słonie z Sigiriyi"
+      },
+      {
+        "alt": "Słonie idące przez miasteczko na Sri Lance",
+        "title": "Słonie w mieście"
+      }
+    ]
   },
   {
     "slug": "temple-heritage",
@@ -27,7 +75,31 @@
     "seo": {
       "metaTitle": "Doświadczenia świątynne i dziedzictwo | Hai Sri Lanka",
       "metaDescription": "Odkryj świątynie i dziedzictwo Sri Lanki podczas prywatnych wycieczek Hai Sri Lanka Dambulla, Kandy i Trójkąta Kulturowego."
-    }
+    },
+    "highlights": [
+      "Świątynia w jaskiniach Dambulla i Złota Świątynia",
+      "Świątynia Zęba w Kandy",
+      "Święte miasta Trójkąta Kulturowego",
+      "Lokalni gospodarze opowiadają o zwyczajach i historii"
+    ],
+    "images": [
+      {
+        "alt": "Podróżni przy świątyni w jaskiniach Dambulla",
+        "title": "Jaskinie Dambulla"
+      },
+      {
+        "alt": "Złota Świątynia w Dambulli",
+        "title": "Złota Świątynia"
+      },
+      {
+        "alt": "Ceremonialne słonie przy Świątyni Zęba",
+        "title": "Kultura Kandy"
+      },
+      {
+        "alt": "Kompleks świątynny w Kandy",
+        "title": "Świątynie Kandy"
+      }
+    ]
   },
   {
     "slug": "mangrove-boat-safaris",
@@ -37,7 +109,31 @@
     "seo": {
       "metaTitle": "Safari łodzią namorzynową | Doświadczenia | Hai Sri Lanka",
       "metaDescription": "Prywatne safari łodzią namorzynową z cichymi kanałami Hai Sri Lanka, dziką przyrodą i dniami na wybrzeżu Galle."
-    }
+    },
+    "highlights": [
+      "Prywatne kanały wśród namorzyn",
+      "Ptaki i krajobraz laguny",
+      "Idealne połączenie z wycieczkami do Galle",
+      "Łagodna przygoda dla każdego"
+    ],
+    "images": [
+      {
+        "alt": "Goście na safari łodzią po namorzynach",
+        "title": "Łódź w namorzynach"
+      },
+      {
+        "alt": "Południowe wybrzeże koło Galle",
+        "title": "Południowe wybrzeże"
+      },
+      {
+        "alt": "Krajobrazy południowego wybrzeża",
+        "title": "Nadmorskie światło"
+      },
+      {
+        "alt": "Goście cieszą się dniem na wybrzeżu z przewodnikiem",
+        "title": "Dni na wybrzeżu"
+      }
+    ]
   },
   {
     "slug": "tuk-tuk-adventures",
@@ -47,7 +143,31 @@
     "seo": {
       "metaTitle": "Przygody Tuk Tuk na Sri Lance | Hai Sri Lanka",
       "metaDescription": "Prywatne przygody tuk tuk z lokalnymi trasami Hai Sri Lanka, elastycznymi przystankami w miastach i podróżami na świeżym powietrzu."
-    }
+    },
+    "highlights": [
+      "Przejażdżki na świeżym powietrzu po miastach i miasteczkach",
+      "Fotogeniczne lokalne dzielnice",
+      "Elastyczne przystanki z przewodnikiem",
+      "Świetny początek każdej wycieczki"
+    ],
+    "images": [
+      {
+        "alt": "Goście i przewodnik uśmiechnięci w tuk tuku",
+        "title": "Przejażdżka tuk tukiem"
+      },
+      {
+        "alt": "Miejskie widoki Kolombo na trasy tuk tukiem",
+        "title": "Miejskie trasy"
+      },
+      {
+        "alt": "Ulice Kandy i drogi wokół jeziora",
+        "title": "Przejażdżki po Kandy"
+      },
+      {
+        "alt": "Fort Galle i nadmorskie drogi",
+        "title": "Uliczki Galle"
+      }
+    ]
   },
   {
     "slug": "highland-scenic",
@@ -57,7 +177,30 @@
     "seo": {
       "metaTitle": "Górskie i malownicze atrakcje kolejowe | Hai Sri Lanka",
       "metaDescription": "Odkryj Ellę i krainę herbaty dzięki mostowi Dziewięciu Łuków Hai Sri Lanka, kolejom górskim i prywatnym trasom górskim."
-    }
+    },
+    "highlights": [
+      "Punkty widokowe na Nine Arch Bridge",
+      "Spacery po plantacjach herbaty i degustacje",
+      "Malownicze odcinki kolejowe na wyżynach",
+      "Butikowe noclegi w chłodnym klimacie"
+    ],
+    "images": [
+      {
+        "alt": "Rodzina przy Nine Arch Bridge w Elli"
+      },
+      {
+        "alt": "Nine Arch Bridge w herbacianej krainie Elli",
+        "title": "Wyżyny Elli"
+      },
+      {
+        "alt": "Plantacje herbaty na wyżynach",
+        "title": "Kraina herbaty"
+      },
+      {
+        "alt": "Nine Arch Bridge nad plantacjami herbaty",
+        "title": "Górskie krajobrazy"
+      }
+    ]
   },
   {
     "slug": "village-life",
@@ -67,7 +210,31 @@
     "seo": {
       "metaTitle": "Doświadczenia z życia na wsi na Sri Lance | Hai Sri Lanka",
       "metaDescription": "Poznaj życie na wsi na Sri Lance, korzystając z przejażdżek traktorem Hai Sri Lanka, lokalnych gospodarzy i wiejskiej gościnności."
-    }
+    },
+    "highlights": [
+      "Przejażdżki traktorem po wsi i okolicy",
+      "Lokalne posiłki i goszczące rodziny",
+      "Pola ryżowe i fotografia wiejska",
+      "Autentyczne tempo z dala od tłumów"
+    ],
+    "images": [
+      {
+        "alt": "Rodzina podczas przejażdżki traktorem po wiosce",
+        "title": "Wiejski traktor"
+      },
+      {
+        "alt": "Goście raczą się królewskimi kokosami z lokalnym gospodarzem",
+        "title": "Lokalna gościnność"
+      },
+      {
+        "alt": "Rodzina na wiejskich szlakach",
+        "title": "Wiejskie szlaki"
+      },
+      {
+        "alt": "Historyczna wieś w pobliżu wiosek Trójkąta Kulturowego",
+        "title": "Historyczna wieś"
+      }
+    ]
   },
   {
     "slug": "cycling-trails",
@@ -77,6 +244,30 @@
     "seo": {
       "metaTitle": "Szlaki rowerowe na Sri Lance | Doświadczenia | Hai Sri Lanka",
       "metaDescription": "Przejedź się rowerem po wiejskich terenach Sri Lanki szlakami z przewodnikiem Hai Sri Lanka, tempem przyjaznym rodzinom i malowniczymi górskimi szlakami."
-    }
+    },
+    "highlights": [
+      "Szlaki z przewodnikiem wśród zieleni",
+      "Tempo dopasowane do rodzin",
+      "Malownicza wieś i drogi pod koronami drzew",
+      "Aktywna równowaga w luksusowych podróżach"
+    ],
+    "images": [
+      {
+        "alt": "Rodzina na rowerach na tropikalnym szlaku",
+        "title": "Rodzinna jazda na rowerze"
+      },
+      {
+        "alt": "Goście na wycieczce rowerowej",
+        "title": "Wycieczka rowerowa"
+      },
+      {
+        "alt": "Górskie krajobrazy na aktywne dni",
+        "title": "Aktywne wyżyny"
+      },
+      {
+        "alt": "Wiejskie krajobrazy wzdłuż tras rowerowych",
+        "title": "Wiejskie trasy"
+      }
+    ]
   }
 ]

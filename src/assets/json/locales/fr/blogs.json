@@ -7,7 +7,12 @@
     "seo": {
       "metaTitle": "Meilleur moment pour visiter le Sri Lanka | Guide de voyage | Hai Sri Lanka",
       "metaDescription": "Découvrez le meilleur moment pour visiter le Sri Lanka par région, moussons, plages, hauts plateaux et faune grâce à Hai Sri Lanka Tours."
-    }
+    },
+    "images": [
+      {
+        "alt": "Littoral tropical du Sri Lanka pour planifier selon les saisons"
+      }
+    ]
   },
   {
     "slug": "what-to-pack-for-sri-lanka",
@@ -17,7 +22,12 @@
     "seo": {
       "metaTitle": "Quoi emporter pour le Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Emballer les essentiels pour les temples, les hauts plateaux, les safaris et les voyages à la plage au Sri Lanka."
-    }
+    },
+    "images": [
+      {
+        "alt": "L’essentiel pour un voyage au Sri Lanka"
+      }
+    ]
   },
   {
     "slug": "why-private-tours-matter",
@@ -27,17 +37,27 @@
     "seo": {
       "metaTitle": "Pourquoi les visites privées sont importantes au Sri Lanka | Hai Sri Lanka",
       "metaDescription": "Découvrez pourquoi les circuits privés au Sri Lanka offrent un meilleur rythme, une meilleure intimité et une meilleure flexibilité."
-    }
+    },
+    "images": [
+      {
+        "alt": "Voyage privé à travers les paysages du Sri Lanka"
+      }
+    ]
   },
   {
     "slug": "ella-nine-arch-bridge-guide",
     "title": "Ella et le pont aux neuf arches : un guide doux des Highlands",
     "excerpt": "Comment voir le pont emblématique d'Ella, les pentes de thé et les matinées fraîches sans se presser.",
-    "content": "Ella se trouve dans les hauts plateaux du Sri Lanka, avec un air plus frais, des pentes vert thé, des cafés avec vue sur la vallée et le célèbre pont aux neuf arches qui récompense la patience plus que les points de contrôle.\n\nArrivez en train panoramique lorsque le timing fonctionne, ou en véhicule privé lorsque le confort compte plus que la romance. Quoi qu'il en soit, laissez de l'espace dans la journée : les points de vue des ponts changent avec les nuages ​​et la foule, et les meilleures images apparaissent souvent entre les rushes.\n\nAssociez Ella à une promenade dans une plantation de thé, au Little Adam's Peak pour une vue large ou à un arrêt en cascade s'il vous reste de l'énergie. Les soirées sont propices au repos, les villes des collines invitent à se coucher tôt et à se lever tôt.\n\nSur les itinéraires de plusieurs jours, Ella suit souvent Kandy ou Nuwara Eliya et précède le sud. Cette séquence maintient le climat progressif et les paysages variés sans longs kilomètres morts.\n\nDemandez à votre hôte le timing des points de vue et les points d'arrêt respectueux. Le pont est magnifique ; le calme qui l'entoure est ce qui transforme un arrêt photo en un souvenir.",
+    "content": "Ella se trouve dans les hauts plateaux du Sri Lanka, avec un air plus frais, des pentes vert thé, des cafés avec vue sur la vallée et le célèbre pont aux neuf arches qui récompense la patience plus que les points de contrôle.\n\nArrivez en train panoramique lorsque le timing fonctionne, ou en véhicule privé lorsque le confort compte plus que la romance. Quoi qu'il en soit, laissez de l'espace dans la journée : les points de vue des ponts changent avec les nuages et la foule, et les meilleures images apparaissent souvent entre les rushes.\n\nAssociez Ella à une promenade dans une plantation de thé, au Little Adam's Peak pour une vue large ou à un arrêt en cascade s'il vous reste de l'énergie. Les soirées sont propices au repos, les villes des collines invitent à se coucher tôt et à se lever tôt.\n\nSur les itinéraires de plusieurs jours, Ella suit souvent Kandy ou Nuwara Eliya et précède le sud. Cette séquence maintient le climat progressif et les paysages variés sans longs kilomètres morts.\n\nDemandez à votre hôte le timing des points de vue et les points d'arrêt respectueux. Le pont est magnifique ; le calme qui l'entoure est ce qui transforme un arrêt photo en un souvenir.",
     "seo": {
       "metaTitle": "Guide du pont Ella et Nine Arch | Revue | Hai Sri Lanka",
       "metaDescription": "Planifiez Ella et le pont aux neuf arches avec le rythme des hautes terres de Hai Sri Lanka, la région du thé et des conseils sur les itinéraires privés."
-    }
+    },
+    "images": [
+      {
+        "alt": "Nine Arch Bridge au pays du thé d’Ella"
+      }
+    ]
   },
   {
     "slug": "yala-safari-tips-private-jeep",
@@ -47,7 +67,12 @@
     "seo": {
       "metaTitle": "Conseils pour les safaris à Yala | Guide privé en jeep | Hai Sri Lanka",
       "metaDescription": "Conseils pratiques sur le safari à Yala pour les matinées en jeep privée, le rythme, l'emballage et l'étiquette de la faune de Hai Sri Lanka."
-    }
+    },
+    "images": [
+      {
+        "alt": "Paysage sauvage du parc national de Yala"
+      }
+    ]
   },
   {
     "slug": "temple-etiquette-sri-lanka",
@@ -57,6 +82,11 @@
     "seo": {
       "metaTitle": "L'étiquette du temple au Sri Lanka | Revue | Hai Sri Lanka",
       "metaDescription": "Un guide respectueux sur l'étiquette du temple en matière de tenue vestimentaire du Sri Lanka, de photographie et de rythme calme pour les visites de sites sacrés."
-    }
+    },
+    "images": [
+      {
+        "alt": "Architecture des temples à Kandy, Sri Lanka"
+      }
+    ]
   }
 ]

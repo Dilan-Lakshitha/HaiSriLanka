@@ -17,15 +17,15 @@
       <h1>{{ tour().title }}</h1>
       <p class="tour-hero__lead">{{ tour().shortDescription }}</p>
       <p class="tour-hero__price">
-        From
+        {{ 'ui.from' | transloco }}
         {{ fromPrice() | currency: tour().currency : 'symbol' : '1.0-0' }}
-        <span>per person</span>
+        <span>{{ 'ui.perPerson' | transloco }}</span>
       </p>
       <div class="tour-hero__actions">
-        <a appUiButton variant="primary" href="#tour-booking">Book Now</a>
+        <a appUiButton variant="primary" href="#tour-booking">{{ 'ui.bookNow' | transloco }}</a>
         @if (galleryCount() > 0) {
           <button type="button" class="tour-hero__gallery" (click)="openGallery.emit()">
-            Gallery ({{ galleryCount() }} Photos)
+            {{ 'ui.galleryPhotos' | transloco: { count: galleryCount() } }}
           </button>
         }
         <a
@@ -33,7 +33,7 @@
           variant="ghost"
           [routerLink]="['/', lang(), tour().category === 'day' ? 'day-tours' : 'multi-day-tours']"
         >
-          All tours
+          {{ 'ui.allTours' | transloco }}
         </a>
       </div>
     </div>

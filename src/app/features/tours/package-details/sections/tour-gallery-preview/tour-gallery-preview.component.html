@@ -2,13 +2,13 @@
   <section class="gallery-preview" aria-labelledby="gallery-preview-title" appReveal>
     <div class="gallery-preview__head">
       <div>
-        <h2 id="gallery-preview-title">Gallery</h2>
+        <h2 id="gallery-preview-title">{{ 'ui.gallery' | transloco }}</h2>
         <p class="gallery-preview__meta">
-          <strong>{{ total() }}</strong> photos · select a thumbnail to preview
+          <strong>{{ total() }}</strong> {{ 'ui.galleryHint' | transloco }}
         </p>
       </div>
       <button type="button" class="gallery-preview__open-all" (click)="openLightbox(0)">
-        View all {{ total() }}
+        {{ 'ui.viewAllCount' | transloco: { count: total() } }}
       </button>
     </div>
 
@@ -18,7 +18,7 @@
           <button
             type="button"
             class="gallery-preview__nav gallery-preview__nav--prev"
-            aria-label="Previous photo"
+            [attr.aria-label]="'ui.previousPhoto' | transloco"
             (click)="prevImage()"
           >
             <span aria-hidden="true">‹</span>
@@ -40,7 +40,7 @@
             decoding="async"
           />
           <span class="gallery-preview__hero-cta">
-            Open lightbox · {{ activeIndex() + 1 }}/{{ total() }}
+            {{ 'ui.openLightbox' | transloco }} · {{ activeIndex() + 1 }}/{{ total() }}
           </span>
         </button>
 
@@ -48,7 +48,7 @@
           <button
             type="button"
             class="gallery-preview__nav gallery-preview__nav--next"
-            aria-label="Next photo"
+            [attr.aria-label]="'ui.nextPhoto' | transloco"
             (click)="nextImage()"
           >
             <span aria-hidden="true">›</span>
@@ -62,7 +62,7 @@
         <button
           type="button"
           class="gallery-preview__rail-arrow gallery-preview__rail-arrow--prev"
-          aria-label="Scroll thumbnails left"
+          [attr.aria-label]="'ui.scrollLeft' | transloco"
           (click)="scrollThumbs(-1)"
         >
           <span aria-hidden="true">‹</span>
@@ -103,7 +103,7 @@
         <button
           type="button"
           class="gallery-preview__rail-arrow gallery-preview__rail-arrow--next"
-          aria-label="Scroll thumbnails right"
+          [attr.aria-label]="'ui.scrollRight' | transloco"
           (click)="scrollThumbs(1)"
         >
           <span aria-hidden="true">›</span>

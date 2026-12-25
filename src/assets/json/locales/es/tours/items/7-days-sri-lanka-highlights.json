@@ -45,32 +45,141 @@
   },
   "itinerary": [
     {
-      "title": "Aeropuerto / Hotel to Sigiriya",
-      "description": "Viaje tierra adentro a Sigiriya. Suba Pidurangala, haga un tour de pueblo y relájese con un masaje Ayurveda antes de pasar la noche en Sigiriya."
+      "title": "Aeropuerto / Hotel → Sigiriya",
+      "description": "Viaje tierra adentro a Sigiriya. Suba Pidurangala, haga un tour de pueblo y relájese con un masaje Ayurveda antes de pasar la noche en Sigiriya.",
+      "highlights": [
+        "Subida a la roca de Pidurangala",
+        "Visita a la aldea",
+        "Masaje ayurvédico"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Viajeros cerca de la roca de Sigiriya"
+        }
+      ],
+      "accommodation": "Hotel en Sigiriya",
+      "locations": [
+        "Aeropuerto / hotel",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya",
-      "description": "Suba la Roca del León de Sigiriya y luego un safari en jeep en Minneriya, Kaudulla o Hurulu Eco Park. Noche en el mismo hotel."
+      "description": "Suba la Roca del León de Sigiriya y luego un safari en jeep en Minneriya, Kaudulla o Hurulu Eco Park. Noche en el mismo hotel.",
+      "highlights": [
+        "Subida a la roca de Sigiriya",
+        "Safari en Minneriya / Kaudulla / ecoparque de Hurulu"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Elefantes en un ecoparque del Triángulo Cultural"
+        }
+      ],
+      "accommodation": "Hotel en Sigiriya"
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Salga del Triángulo por el Templo de las Cuevas de Dambulla y el jardín de especias de Matale, luego Upper Lake Drive, museo de gemas, danza cultural kandyan y el Templo del Diente."
+      "title": "De Sigiriya a Kandy",
+      "description": "Salga del Triángulo por el Templo de las Cuevas de Dambulla y el jardín de especias de Matale, luego Upper Lake Drive, museo de gemas, danza cultural kandyan y el Templo del Diente.",
+      "highlights": [
+        "Templo de la cueva de Dambulla",
+        "Jardín de especias de Matale",
+        "Paseo por el lago superior",
+        "Museo de las gemas",
+        "Danza cultural kandyana",
+        "Templo de la Reliquia del Diente"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Viajeros en el templo de la cueva de Dambulla"
+        }
+      ],
+      "accommodation": "Hotel en Kandy"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Suba hacia las colinas del té con la torre Ambuluwawa, una plantación y fábrica de té, y un city tour de Nuwara Eliya."
+      "title": "De Kandy a Nuwara Eliya",
+      "description": "Suba hacia las colinas del té con la torre Ambuluwawa, una plantación y fábrica de té, y un city tour de Nuwara Eliya.",
+      "highlights": [
+        "Ambuluwawa Tower",
+        "Plantación y fábrica de té",
+        "Recorrido por la ciudad"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Visita a una plantación y fábrica de té",
+          "title": "Plantación de té"
+        }
+      ],
+      "accommodation": "Hotel en Nuwara Eliya"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Trekking temprano en el Parque Nacional Horton Plains y luego tren panorámico hasta Ella."
+      "title": "De Nuwara Eliya a Ella",
+      "description": "Trekking temprano en el Parque Nacional Horton Plains y luego tren panorámico hasta Ella.",
+      "highlights": [
+        "Caminata en el Parque Nacional de Horton Plains (a primera hora)",
+        "Viaje en tren"
+      ],
+      "location": {
+        "region": "Provincia de Uva"
+      },
+      "images": [
+        {
+          "alt": "Familia disfrutando de las tierras altas de Ella"
+        }
+      ],
+      "accommodation": "Hotel en Ella"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Baje hacia las llanuras con parada en las cataratas Ravana y luego un safari en el Parque Nacional de Yala."
+      "title": "De Ella a Yala",
+      "description": "Baje hacia las llanuras con parada en las cataratas Ravana y luego un safari en el Parque Nacional de Yala.",
+      "highlights": [
+        "Cascada de Ravana",
+        "Safari en el Parque Nacional de Yala"
+      ],
+      "location": {
+        "region": "Provincia del Sur"
+      },
+      "images": [
+        {
+          "alt": "Safari en jeep en el Parque Nacional de Yala"
+        }
+      ],
+      "accommodation": "Hotel en Yala",
+      "locations": [
+        "Ella",
+        "Cascadas de Ravana",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Aeropuerto / Hotel",
-      "description": "Final costero: avistamiento de ballenas o snorkel con ballenas o tortugas en Mirissa, Galle Fort, paseo en barco en Bentota y criadero de tortugas antes del traslado al aeropuerto o hotel."
+      "title": "Yala → Aeropuerto / Hotel",
+      "description": "Final costero: avistamiento de ballenas o snorkel con ballenas o tortugas en Mirissa, Galle Fort, paseo en barco en Bentota y criadero de tortugas antes del traslado al aeropuerto o hotel.",
+      "highlights": [
+        "Avistamiento de ballenas en Mirissa o esnórquel con ballenas o tortugas marinas",
+        "Galle Fort",
+        "Paseo en barco en Bentota",
+        "Criadero de tortugas"
+      ],
+      "location": {
+        "region": "Provincia del Sur"
+      },
+      "images": [
+        {
+          "alt": "Safari en barco por los manglares de la costa sur",
+          "title": "Paseo en barco en Bentota"
+        }
+      ]
     }
   ],
   "faqs": [
@@ -81,6 +190,105 @@
     {
       "question": "¿El avistamiento de ballenas es de temporada?",
       "answer": "En Mirissa suele ser mejor de noviembre a abril. Fuera de temporada sugerimos snorkel con tortugas marinas u otras alternativas en la costa."
+    }
+  ],
+  "route": [
+    {
+      "name": "Aeropuerto"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Lo mejor de Sri Lanka en un itinerario privado de siete días",
+    "title": "7 días lo mejor de Sri Lanka"
+  },
+  "gallery": [
+    {
+      "alt": "Viajeros en un safari en barco por los manglares de Sri Lanka",
+      "title": "Safari en barco por los manglares"
+    },
+    {
+      "alt": "Viajeros con guía en el templo de la cueva de Dambulla",
+      "title": "Templo de la cueva de Dambulla"
+    },
+    {
+      "alt": "Viajeros en el Templo Dorado de Dambulla",
+      "title": "Templo Dorado de Dambulla"
+    },
+    {
+      "alt": "Familia visitando el Nine Arch Bridge en Ella"
+    },
+    {
+      "alt": "Familia en un paseo en tractor por una aldea de Sri Lanka",
+      "title": "Paseo en tractor por la aldea"
+    },
+    {
+      "alt": "Familia en bicicleta por un sendero tropical en Sri Lanka",
+      "title": "Aventura en bicicleta"
+    },
+    {
+      "alt": "Viajeros y guía sonriendo en un tuk tuk",
+      "title": "Momentos en tuk tuk"
+    },
+    {
+      "alt": "Viajeros bañando a un elefante en el río",
+      "title": "Baño de elefantes"
+    },
+    {
+      "alt": "Viajeros montando un elefante cerca de la roca de Sigiriya",
+      "title": "Experiencia con elefantes en Sigiriya"
+    },
+    {
+      "alt": "Manada de elefantes vista desde un jeep de safari",
+      "title": "Elefantes de safari"
+    },
+    {
+      "alt": "Elefantes bañándose en un río de Sri Lanka",
+      "title": "Elefantes en el río"
+    },
+    {
+      "alt": "Elefantes caminando por una ciudad de Sri Lanka",
+      "title": "Procesión de elefantes"
+    }
+  ],
+  "location": {
+    "region": "Toda la isla"
+  },
+  "images": [
+    {
+      "alt": "7 días lo mejor de Sri Lanka",
+      "title": "7 días lo mejor de Sri Lanka"
+    }
+  ],
+  "includes": [
+    "Vehículo privado con aire acondicionado",
+    "Conductor profesional de habla inglesa",
+    "Alojamiento y comidas del conductor",
+    "Recogida y traslado de regreso",
+    "Combustible y aparcamiento",
+    "Servicio las 24 horas",
+    "Agua embotellada gratuita",
+    "Hotel de 4 estrellas con media pensión"
+  ],
+  "excludes": [
+    "Entradas",
+    "Almuerzo"
+  ],
+  "faq": [
+    {
+      "question": "¿Se puede personalizar el itinerario?",
+      "answer": "Sí. Adaptamos el ritmo, los hoteles y las experiencias a sus preferencias, por ejemplo tiempo para ayurveda o el horario del safari."
+    },
+    {
+      "question": "¿El avistamiento de ballenas es estacional?",
+      "answer": "El avistamiento de ballenas en Mirissa suele ser mejor de noviembre a abril. Fuera de temporada sugerimos esnórquel con tortugas marinas u otras alternativas costeras."
     }
   ]
 }

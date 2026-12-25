@@ -9,20 +9,20 @@
   "travelStyle": "Animali selvatici",
   "highlights": [
     {
-      "title": "Sigiriya and Pidurangala climbs",
-      "description": "Two classic Cultural Triangle ascents with time for village life and optional Ayurveda."
+      "title": "Salite a Sigiriya e Pidurangala",
+      "description": "Due salite classiche nel Triangolo Culturale con tempo per la vita di villaggio e ayurveda facoltativo."
     },
     {
-      "title": "Elephant safari in the dry zone",
-      "description": "Minneriya, Kaudulla, or Hurulu, seasonal herds on a private jeep outing."
+      "title": "Safari degli elefanti nella zona secca",
+      "description": "Minneriya, Kaudulla o Hurulu, branchi stagionali durante un’uscita privata in jeep."
     },
     {
-      "title": "Tea country, Horton Plains and Ella train",
-      "description": "Cool climate trekking, estate landscapes, and one of Sri Lanka’s most loved rail windows."
+      "title": "Regione del tè, Horton Plains e treno per Ella",
+      "description": "Trekking al fresco, paesaggi di piantagioni e uno dei tratti ferroviari più amati dello Sri Lanka."
     },
     {
-      "title": "Yala, Mirissa whales and Galle Fort",
-      "description": "Safari, whale watching, and Dutch ramparts before Kalutara and your final drop."
+      "title": "Yala, balene di Mirissa e forte di Galle",
+      "description": "Safari, avvistamento delle balene e bastioni olandesi prima di Kalutara e del trasferimento finale."
     }
   ],
   "included": [
@@ -45,50 +45,204 @@
   },
   "itinerary": [
     {
-      "title": "Aeroporto/Hotel to Sigiriya",
-      "description": "Viaggia nell'entroterra fino a Sigiriya, scala la Roccia del Leone e goditi un tour del villaggio prima di sistemarti per la notte."
+      "title": "Aeroporto/Hotel → Sigiriya",
+      "description": "Viaggia nell'entroterra fino a Sigiriya, scala la Roccia del Leone e goditi un tour del villaggio prima di sistemarti per la notte.",
+      "highlights": [
+        "Salita alla rocca di Sigiriya",
+        "Visita al villaggio"
+      ],
+      "location": {
+        "region": "Provincia Centrale"
+      },
+      "images": [
+        {
+          "alt": "Ospiti vicino alla rocca di Sigiriya"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock o simile (MP)",
+      "locations": [
+        "Aeroporto / hotel",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya",
-      "description": "Vista dell'alba da Pidurangala, un safari con gli elefanti a Minneriya, Kaudulla o Hurulu Eco Park e un massaggio ayurvedico opzionale."
+      "description": "Vista dell'alba da Pidurangala, un safari con gli elefanti a Minneriya, Kaudulla o Hurulu Eco Park e un massaggio ayurvedico opzionale.",
+      "highlights": [
+        "Salita alla roccia di Pidurangala",
+        "Visita a Minneriya / Kaudulla / eco parco di Hurulu",
+        "Massaggio ayurvedico"
+      ],
+      "location": {
+        "region": "Provincia Centrale"
+      },
+      "images": [
+        {
+          "alt": "Elefanti in un eco parco del Triangolo Culturale"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock o simile (MP)"
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Lascia il Triangolo passando per il Tempio rupestre di Dambulla, fai una pausa in un giardino delle spezie e in un museo di gemme, quindi goditi una danza culturale Kandyan la sera."
+      "title": "Da Sigiriya a Kandy",
+      "description": "Lascia il Triangolo passando per il Tempio rupestre di Dambulla, fai una pausa in un giardino delle spezie e in un museo di gemme, quindi goditi una danza culturale Kandyan la sera.",
+      "highlights": [
+        "Tempio rupestre di Dambulla",
+        "Giardino delle spezie",
+        "Museo delle gemme",
+        "Danza culturale kandyana"
+      ],
+      "location": {
+        "region": "Provincia Centrale"
+      },
+      "images": [
+        {
+          "alt": "Viaggiatori al tempio rupestre di Dambulla"
+        }
+      ],
+      "accommodation": "Hotel Topaz o simile (MP)"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Mattinata al Tempio della Reliquia del Dente, poi salita verso le colline del tè con la Torre Ambuluwawa, visita alla piantagione e alla fabbrica e tour della città di Nuwara Eliya."
+      "title": "Da Kandy a Nuwara Eliya",
+      "description": "Mattinata al Tempio della Reliquia del Dente, poi salita verso le colline del tè con la Torre Ambuluwawa, visita alla piantagione e alla fabbrica e tour della città di Nuwara Eliya.",
+      "highlights": [
+        "Tempio della Reliquia del Dente",
+        "Ambuluwawa Tower",
+        "Piantagione e fabbrica di tè",
+        "Tour della città"
+      ],
+      "location": {
+        "region": "Provincia Centrale"
+      },
+      "images": [
+        {
+          "alt": "Piantagioni di tè vicino a Nuwara Eliya",
+          "title": "Regione del tè"
+        }
+      ],
+      "accommodation": "Oakray Summer Hill Breeze o simile (MP)"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Trekking anticipato nel Parco Nazionale di Horton Plains, quindi proseguimento per Ella con il treno panoramico attraverso le colline."
+      "title": "Da Nuwara Eliya a Ella",
+      "description": "Trekking anticipato nel Parco Nazionale di Horton Plains, quindi proseguimento per Ella con il treno panoramico attraverso le colline.",
+      "highlights": [
+        "Trekking nel Parco Nazionale di Horton Plains",
+        "Viaggio in treno"
+      ],
+      "location": {
+        "region": "Provincia di Uva"
+      },
+      "images": [
+        {
+          "alt": "Famiglia che si gode l’altopiano di Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze o simile (MP)"
     },
     {
       "title": "Ella",
-      "description": "Una giornata rilassante a Ella: leggero tour della città al mattino, poi tempo libero per rilassarsi sulle colline."
+      "description": "Una giornata rilassante a Ella: leggero tour della città al mattino, poi tempo libero per rilassarsi sulle colline.",
+      "highlights": [
+        "Tour della città",
+        "Relax per il resto della giornata"
+      ],
+      "location": {
+        "region": "Provincia di Uva"
+      },
+      "images": [
+        {
+          "alt": "Nine Arch Bridge a Ella",
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze o simile (MP)"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Scendi verso le pianure con una sosta alle Ravana Falls, poi un safari pomeridiano o serale nel Parco Nazionale di Yala."
+      "title": "Da Ella a Yala",
+      "description": "Scendi verso le pianure con una sosta alle Ravana Falls, poi un safari pomeridiano o serale nel Parco Nazionale di Yala.",
+      "highlights": [
+        "Cascata di Ravana",
+        "Safari nel Parco Nazionale di Yala"
+      ],
+      "location": {
+        "region": "Provincia Meridionale"
+      },
+      "images": [
+        {
+          "alt": "Safari naturalistico nel Parco Nazionale di Yala"
+        }
+      ],
+      "accommodation": "Chaarya Resort and Spa o simile (MP)",
+      "locations": [
+        "Ella",
+        "Cascate di Ravana",
+        "Yala"
+      ]
     },
     {
       "title": "Yala Mirissa",
-      "description": "Giornata costiera a Mirissa: osservazione delle balene, snorkeling con balene o tartarughe marine, kayak e tempo in spiaggia."
+      "description": "Giornata costiera a Mirissa: osservazione delle balene, snorkeling con balene o tartarughe marine, kayak e tempo in spiaggia.",
+      "highlights": [
+        "Avvistamento delle balene a Mirissa",
+        "Snorkeling con balene o tartarughe marine",
+        "Kayak",
+        "Relax in spiaggia"
+      ],
+      "location": {
+        "region": "Provincia Meridionale"
+      },
+      "images": [
+        {
+          "alt": "Spiagge della costa sud vicino a Mirissa"
+        }
+      ],
+      "accommodation": "Mandara Resort o simile (MP)"
     },
     {
-      "title": "Mirissa to Galle to Kalutara",
-      "description": "Esplora il forte di Galle, visita un vivaio di tartarughe e goditi un giro in barca a Bentota prima di pernottare a Kalutara."
+      "title": "Mirissa verso Galle e poi Kalutara",
+      "description": "Esplora il forte di Galle, visita un vivaio di tartarughe e goditi un giro in barca a Bentota prima di pernottare a Kalutara.",
+      "highlights": [
+        "Galle Fort",
+        "Centro di schiusa delle tartarughe",
+        "Giro in barca a Bentota"
+      ],
+      "location": {
+        "region": "Provincia Occidentale"
+      },
+      "images": [
+        {
+          "alt": "Giro in barca lungo la costa sud occidentale",
+          "title": "Giro in barca a Bentota"
+        }
+      ],
+      "accommodation": "Kamili Beach Hotel o simile (MP)"
     },
     {
       "title": "Kalutara",
-      "description": "Un tour della città di Colombo programmato secondo il tuo programma, quindi trasferimento privato all'aeroporto o al tuo hotel."
+      "description": "Un tour della città di Colombo programmato secondo il tuo programma, quindi trasferimento privato all'aeroporto o al tuo hotel.",
+      "highlights": [
+        "Tour di Colombo",
+        "Trasferimento in aeroporto / hotel"
+      ],
+      "location": {
+        "region": "Provincia Occidentale"
+      },
+      "images": [
+        {
+          "alt": "Colombo prima della partenza in aeroporto"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Aeroporto / hotel"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Gli hotel offrono la mezza pensione?",
-      "answer": "SÌ. I pernottamenti sono in HB (mezza pensione) to colazione e cena incluse to presso gli hotel indicati o similari."
+      "answer": "SÌ. I pernottamenti sono in HB (mezza pensione), colazione e cena incluse, presso gli hotel indicati o similari."
     },
     {
       "question": "L'osservazione delle balene è stagionale?",
@@ -97,6 +251,98 @@
     {
       "question": "L'itinerario è personalizzabile?",
       "answer": "SÌ. Personalizziamo ritmi, hotel ed esperienze in base alle tue preferenze."
+    }
+  ],
+  "route": [
+    {
+      "name": "Aeroporto"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Paesaggi classici di Ceylon in un tour privato di dieci giorni",
+    "title": "10 giorni Ceylon classico"
+  },
+  "gallery": [
+    {
+      "alt": "Ospiti vicino alla rocca di Sigiriya"
+    },
+    {
+      "alt": "Viaggiatori con la guida al tempio rupestre di Dambulla",
+      "title": "Tempio rupestre di Dambulla"
+    },
+    {
+      "alt": "Piantagioni di tè sugli altopiani",
+      "title": "Regione del tè"
+    },
+    {
+      "alt": "Famiglia in visita al Nine Arch Bridge di Ella"
+    },
+    {
+      "alt": "Branco di elefanti visto da una jeep da safari"
+    },
+    {
+      "alt": "Spiagge della costa sud vicino a Mirissa",
+      "title": "Costa di Mirissa"
+    },
+    {
+      "alt": "Ospiti in un safari in barca tra le mangrovie",
+      "title": "Safari in barca"
+    },
+    {
+      "alt": "Famiglia in giro in trattore in un villaggio dello Sri Lanka",
+      "title": "Visita al villaggio"
+    },
+    {
+      "alt": "Elefanti che fanno il bagno in un fiume dello Sri Lanka",
+      "title": "Elefanti al fiume"
+    },
+    {
+      "alt": "Forte di Galle sulla costa sud"
+    }
+  ],
+  "location": {
+    "region": "Tutta l’isola"
+  },
+  "images": [
+    {
+      "alt": "10 giorni Ceylon classico",
+      "title": "10 giorni Ceylon classico"
+    }
+  ],
+  "includes": [
+    "Veicolo privato con aria condizionata",
+    "Autista professionista di lingua inglese",
+    "Alloggio e pasti dell’autista",
+    "Prelievo e riaccompagnamento",
+    "Carburante e parcheggi",
+    "Servizio 24 ore su 24",
+    "Acqua in bottiglia gratuita",
+    "Hotel 4 stelle con mezza pensione"
+  ],
+  "excludes": [
+    "Biglietti d’ingresso",
+    "Pranzo"
+  ],
+  "faq": [
+    {
+      "question": "Gli hotel sono in mezza pensione?",
+      "answer": "Sì. I pernottamenti sono in mezza pensione (MP), con colazione e cena incluse, negli hotel indicati o simili."
+    },
+    {
+      "question": "L’avvistamento delle balene è stagionale?",
+      "answer": "L’avvistamento delle balene a Mirissa è di solito migliore da novembre ad aprile. Fuori stagione suggeriamo snorkeling con le tartarughe marine o altre alternative costiere."
+    },
+    {
+      "question": "L’itinerario può essere personalizzato?",
+      "answer": "Sì. Adattiamo ritmo, hotel ed esperienze alle vostre preferenze."
     }
   ]
 }

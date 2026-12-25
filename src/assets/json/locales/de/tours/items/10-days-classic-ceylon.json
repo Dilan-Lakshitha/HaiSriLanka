@@ -1,28 +1,28 @@
 {
   "title": "10-tägiges klassisches Ceylon mit 4 STERNE Hotels und privatem Transport",
-  "seoTitle": "10-tägiges klassisches Ceylon mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+  "seoTitle": "10-tägiges klassisches Ceylon mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
   "metaDescription": "Private 9 Nächte / 10 Tage Sri Lanka Tour: Sigiriya, Kandy, Nuwara Eliya, Ella, Yala, Mirissa, Galle und Kalutara mit Halbpensionshotels.",
-  "shortDescription": "Sigiriya an die Südküste in zehn Tagen to Teehügel, Safari und Strand mit 4 Sterne Hotels und einem privaten Fahrer.",
+  "shortDescription": "Sigiriya an die Südküste in zehn Tagen, Teehügel, Safari und Strand mit 4 Sterne Hotels und einem privaten Fahrer.",
   "overview": "Eine klassische zehntägige Privatreise durch die beliebtesten Regionen Sri Lankas. Von Sigiriya und Pidurangala nach Kandy, zum Teeland Nuwara Eliya, in die Horton Plains und eine malerische Zugfahrt nach Ella, dann Yala Safari und die Südküste.\nWalbeobachtungen in Mirissa, Galle Fort, Bentota und Kalutara runden die Route ab, mit Halbpension in handverlesenen Hotels, damit Sie ohne täglichen Logistikstress tiefer reisen können.",
   "description": "Eine klassische zehntägige Privatreise durch die beliebtesten Regionen Sri Lankas. Von Sigiriya und Pidurangala nach Kandy, zum Teeland Nuwara Eliya, in die Horton Plains und eine malerische Zugfahrt nach Ella, dann Yala Safari und die Südküste.\nWalbeobachtungen in Mirissa, Galle Fort, Bentota und Kalutara runden die Route ab, mit Halbpension in handverlesenen Hotels, damit Sie ohne täglichen Logistikstress tiefer reisen können.",
   "duration": "10 Tage / 9 Nächte",
   "travelStyle": "Tierwelt",
   "highlights": [
     {
-      "title": "Sigiriya and Pidurangala climbs",
-      "description": "Two classic Cultural Triangle ascents with time for village life and optional Ayurveda."
+      "title": "Aufstiege auf Sigiriya und Pidurangala",
+      "description": "Zwei klassische Aufstiege im Kulturdreieck mit Zeit für das Dorfleben und optionalem Ayurveda."
     },
     {
-      "title": "Elephant safari in the dry zone",
-      "description": "Minneriya, Kaudulla, or Hurulu, seasonal herds on a private jeep outing."
+      "title": "Elefantensafari in der Trockenzone",
+      "description": "Minneriya, Kaudulla oder Hurulu, saisonale Herden bei einer privaten Jeeptour."
     },
     {
-      "title": "Tea country, Horton Plains and Ella train",
-      "description": "Cool climate trekking, estate landscapes, and one of Sri Lanka’s most loved rail windows."
+      "title": "Teeland, Horton Plains und Zug nach Ella",
+      "description": "Wandern im kühlen Klima, Teeplantagen und eine der beliebtesten Zugstrecken Sri Lankas."
     },
     {
-      "title": "Yala, Mirissa whales and Galle Fort",
-      "description": "Safari, whale watching, and Dutch ramparts before Kalutara and your final drop."
+      "title": "Yala, Wale vor Mirissa und Galle Fort",
+      "description": "Safari, Walbeobachtung und holländische Wälle vor Kalutara und Ihrem letzten Transfer."
     }
   ],
   "included": [
@@ -40,49 +40,202 @@
     "Mittagessen"
   ],
   "seo": {
-    "metaTitle": "10-tägiges klassisches Ceylon mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+    "metaTitle": "10-tägiges klassisches Ceylon mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
     "metaDescription": "Private 9 Nächte / 10 Tage Sri Lanka Tour: Sigiriya, Kandy, Nuwara Eliya, Ella, Yala, Mirissa, Galle und Kalutara mit Halbpensionshotels."
   },
   "itinerary": [
     {
-      "title": "Flughafen/Hotel to Sigiriya",
-      "description": "Reisen Sie ins Landesinnere nach Sigiriya, besteigen Sie den Löwenfelsen und genießen Sie einen Dorfrundgang, bevor Sie sich für die Nacht einrichten."
+      "title": "Flughafen/Hotel → Sigiriya",
+      "description": "Reisen Sie ins Landesinnere nach Sigiriya, besteigen Sie den Löwenfelsen und genießen Sie einen Dorfrundgang, bevor Sie sich für die Nacht einrichten.",
+      "highlights": [
+        "Besteigung des Sigiriya Felsens",
+        "Dorftour"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Gäste nahe dem Sigiriya Felsen"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock oder ähnlich (HP)",
+      "locations": [
+        "Flughafen / Hotel",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya",
-      "description": "Blick auf den Sonnenaufgang von Pidurangala, eine Elefantensafari in Minneriya, Kaudulla oder Hurulu Eco Park und eine optionale Ayurveda Massage."
+      "description": "Blick auf den Sonnenaufgang von Pidurangala, eine Elefantensafari in Minneriya, Kaudulla oder Hurulu Eco Park und eine optionale Ayurveda Massage.",
+      "highlights": [
+        "Besteigung des Pidurangala Felsens",
+        "Besuch von Minneriya / Kaudulla / Hurulu Ökopark",
+        "Ayurveda Massage"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Elefanten in einem Ökopark im Kulturdreieck"
+        }
+      ],
+      "accommodation": "Kassapa Lions Rock oder ähnlich (HP)"
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Verlassen Sie das Dreieck über den Dambulla Höhlentempel, machen Sie eine Pause in einem Gewürzgarten und einem Edelsteinmuseum und genießen Sie am Abend einen kulturellen Kandy Tanz."
+      "title": "Von Sigiriya nach Kandy",
+      "description": "Verlassen Sie das Dreieck über den Dambulla Höhlentempel, machen Sie eine Pause in einem Gewürzgarten und einem Edelsteinmuseum und genießen Sie am Abend einen kulturellen Kandy Tanz.",
+      "highlights": [
+        "Dambulla Höhlentempel",
+        "Gewürzgarten",
+        "Edelsteinmuseum",
+        "Kandy Kulturtanz"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Reisende am Dambulla Höhlentempel"
+        }
+      ],
+      "accommodation": "Hotel Topaz oder ähnlich (HP)"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Morgens im Tempel der Zahnreliquie, dann Aufstieg zu den Teehügeln mit Ambuluwawa Turm, Besichtigung einer Plantage und Fabrik sowie einer Stadtrundfahrt durch Nuwara Eliya."
+      "title": "Von Kandy nach Nuwara Eliya",
+      "description": "Morgens im Tempel der Zahnreliquie, dann Aufstieg zu den Teehügeln mit Ambuluwawa Turm, Besichtigung einer Plantage und Fabrik sowie einer Stadtrundfahrt durch Nuwara Eliya.",
+      "highlights": [
+        "Tempel der Zahnreliquie",
+        "Ambuluwawa Tower",
+        "Teeplantage und Teefabrik",
+        "Stadtrundfahrt"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Teeplantagen bei Nuwara Eliya",
+          "title": "Teeland"
+        }
+      ],
+      "accommodation": "Oakray Summer Hill Breeze oder ähnlich (HP)"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Frühe Wanderung im Horton Plains Nationalpark, dann Weiterfahrt nach Ella mit dem malerischen Zug durch die Hügel."
+      "title": "Von Nuwara Eliya nach Ella",
+      "description": "Frühe Wanderung im Horton Plains Nationalpark, dann Weiterfahrt nach Ella mit dem malerischen Zug durch die Hügel.",
+      "highlights": [
+        "Wanderung im Horton Plains Nationalpark",
+        "Zugfahrt"
+      ],
+      "location": {
+        "region": "Provinz Uva"
+      },
+      "images": [
+        {
+          "alt": "Familie genießt das Hochland von Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze oder ähnlich (HP)"
     },
     {
       "title": "Ella",
-      "description": "Ein entspannter Ella Tag to leichte Stadtrundfahrt am Morgen, dann Freizeit zum Entspannen in den Hügeln."
+      "description": "Ein entspannter Ella Tag, leichte Stadtrundfahrt am Morgen, dann Freizeit zum Entspannen in den Hügeln.",
+      "highlights": [
+        "Stadtrundfahrt",
+        "Entspannung für den Rest des Tages"
+      ],
+      "location": {
+        "region": "Provinz Uva"
+      },
+      "images": [
+        {
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "La Ella Breeze oder ähnlich (HP)"
     },
     {
-      "title": "Ella to Yala",
-      "description": "Steigen Sie hinab in die Ebene mit einem Stopp an den Ravana Wasserfällen und unternehmen Sie anschließend eine Nachmittags- oder Abendsafari im Yala Nationalpark."
+      "title": "Von Ella nach Yala",
+      "description": "Steigen Sie hinab in die Ebene mit einem Stopp an den Ravana Wasserfällen und unternehmen Sie anschließend eine Nachmittags- oder Abendsafari im Yala Nationalpark.",
+      "highlights": [
+        "Ravana Wasserfall",
+        "Safari im Yala Nationalpark"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Wildtiersafari im Yala Nationalpark"
+        }
+      ],
+      "accommodation": "Chaarya Resort and Spa oder ähnlich (HP)",
+      "locations": [
+        "Ella",
+        "Ravana Fälle",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Mirissa",
-      "description": "Küstentag in Mirissa to Walbeobachtung, Schnorcheln mit Walen oder Meeresschildkröten, Kajakfahren und Zeit am Strand."
+      "title": "Von Yala nach Mirissa",
+      "description": "Küstentag in Mirissa, Walbeobachtung, Schnorcheln mit Walen oder Meeresschildkröten, Kajakfahren und Zeit am Strand.",
+      "highlights": [
+        "Walbeobachtung in Mirissa",
+        "Schnorcheln mit Walen oder Meeresschildkröten",
+        "Kajakfahren",
+        "Entspannung am Strand"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Strände der Südküste bei Mirissa"
+        }
+      ],
+      "accommodation": "Mandara Resort oder ähnlich (HP)"
     },
     {
-      "title": "Mirissa to Galle to Kalutara",
-      "description": "Erkunden Sie das Galle Fort, besuchen Sie eine Schildkrötenbrutstätte und genießen Sie eine Bentota Bootsfahrt, bevor Sie in Kalutara übernachten."
+      "title": "Mirissa nach Galle und weiter nach Kalutara",
+      "description": "Erkunden Sie das Galle Fort, besuchen Sie eine Schildkrötenbrutstätte und genießen Sie eine Bentota Bootsfahrt, bevor Sie in Kalutara übernachten.",
+      "highlights": [
+        "Galle Fort",
+        "Schildkrötenstation",
+        "Bootsfahrt in Bentota"
+      ],
+      "location": {
+        "region": "Westprovinz"
+      },
+      "images": [
+        {
+          "alt": "Bootsfahrt an der Südwestküste",
+          "title": "Bootsfahrt in Bentota"
+        }
+      ],
+      "accommodation": "Kamili Beach Hotel oder ähnlich (HP)"
     },
     {
       "title": "Kalutara",
-      "description": "Eine auf Ihren Zeitplan abgestimmte Stadtrundfahrt durch Colombo, anschließend privater Rücktransfer zum Flughafen oder Ihrem Hotel."
+      "description": "Eine auf Ihren Zeitplan abgestimmte Stadtrundfahrt durch Colombo, anschließend privater Rücktransfer zum Flughafen oder Ihrem Hotel.",
+      "highlights": [
+        "Stadtrundfahrt Colombo",
+        "Transfer zum Flughafen / Hotel"
+      ],
+      "location": {
+        "region": "Westprovinz"
+      },
+      "images": [
+        {
+          "alt": "Colombo vor dem Abflug"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Flughafen / Hotel"
+      ]
     }
   ],
   "faqs": [
@@ -97,6 +250,98 @@
     {
       "question": "Kann die Reiseroute individuell angepasst werden?",
       "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse an Ihre Vorlieben an."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flughafen"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Klassische Ceylon Landschaften auf einer zehntägigen Privatreise",
+    "title": "10 Tage klassisches Ceylon"
+  },
+  "gallery": [
+    {
+      "alt": "Gäste nahe dem Sigiriya Felsen"
+    },
+    {
+      "alt": "Reisende mit Guide am Dambulla Höhlentempel",
+      "title": "Dambulla Höhlentempel"
+    },
+    {
+      "alt": "Teeplantagen im Hochland",
+      "title": "Teeland"
+    },
+    {
+      "alt": "Familie besucht die Nine Arch Bridge in Ella"
+    },
+    {
+      "alt": "Elefantenherde vom Safarijeep aus"
+    },
+    {
+      "alt": "Strände der Südküste bei Mirissa",
+      "title": "Küste von Mirissa"
+    },
+    {
+      "alt": "Gäste auf einer Mangroven Bootssafari",
+      "title": "Bootssafari"
+    },
+    {
+      "alt": "Familie bei einer Traktorfahrt durchs Dorf in Sri Lanka",
+      "title": "Dorftour"
+    },
+    {
+      "alt": "Elefanten beim Baden in einem Fluss in Sri Lanka",
+      "title": "Elefanten am Fluss"
+    },
+    {
+      "alt": "Galle Fort an der Südküste"
+    }
+  ],
+  "location": {
+    "region": "Auf der ganzen Insel"
+  },
+  "images": [
+    {
+      "alt": "10 Tage klassisches Ceylon",
+      "title": "10 Tage klassisches Ceylon"
+    }
+  ],
+  "includes": [
+    "Klimatisierter Privatwagen",
+    "Englischsprachiger professioneller Fahrer",
+    "Unterkunft und Verpflegung des Fahrers",
+    "Abholung und Rücktransfer",
+    "Kraftstoff und Parkgebühren",
+    "Service rund um die Uhr",
+    "Kostenloses Flaschenwasser",
+    "4 Sterne Hotel mit Halbpension"
+  ],
+  "excludes": [
+    "Eintrittsgelder",
+    "Mittagessen"
+  ],
+  "faq": [
+    {
+      "question": "Sind die Hotels mit Halbpension?",
+      "answer": "Ja. Die Übernachtungen sind mit Halbpension (HP), Frühstück und Abendessen inklusive, in den genannten oder gleichwertigen Hotels."
+    },
+    {
+      "question": "Ist die Walbeobachtung saisonabhängig?",
+      "answer": "Walbeobachtung in Mirissa ist meist von November bis April am besten. Außerhalb der Hauptsaison empfehlen wir Schnorcheln mit Meeresschildkröten oder andere Alternativen an der Küste."
+    },
+    {
+      "question": "Kann die Reiseroute angepasst werden?",
+      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse an Ihre Wünsche an."
     }
   ]
 }

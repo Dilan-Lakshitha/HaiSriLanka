@@ -29,6 +29,7 @@ import {
   formatInternationalPhone,
   type PhoneCountry,
 } from '../../../../../core/constants/phone-countries';
+import { TranslocoPipe, TranslocoService } from '@jsverse/transloco';
 
 /** 1–6 = priced group; 7 = 7+ travelers (contact us) */
 type TravelerOption = PricedTravelerCount | 7;
@@ -36,7 +37,7 @@ type TravelerOption = PricedTravelerCount | 7;
 @Component({
   selector: 'app-tour-booking',
   standalone: true,
-  imports: [CurrencyPipe, AsyncPipe, FormsModule, UiButtonComponent],
+  imports: [TranslocoPipe, CurrencyPipe, AsyncPipe, FormsModule, UiButtonComponent],
   templateUrl: './tour-booking.component.html',
   styleUrl: './tour-booking.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -50,6 +51,7 @@ export class TourBookingComponent implements OnInit {
   private readonly company = inject(CompanyService);
   private readonly locale = inject(LocaleService);
   private readonly router = inject(Router);
+  private readonly transloco = inject(TranslocoService);
 
   readonly travelerOptions: TravelerOption[] = [1, 2, 3, 4, 5, 6, 7];
   readonly phoneCountries = PHONE_COUNTRIES;
@@ -108,7 +110,22 @@ export class TourBookingComponent implements OnInit {
   }
 
   dialOptionLabel(item: PhoneCountry): string {
-    return `${item.dial} ${item.name}`;
+    return `${item.dial} ${this.localCountryName(item)}`;
+  }
+
+  /** Country name in the page language; the English name is still what we submit. */
+  countryLabel(name: string): string {
+    const match = this.phoneCountries.find((c) => c.name === name);
+    return match ? this.localCountryName(match) : name;
+  }
+
+  private localCountryName(item: PhoneCountry): string {
+    try {
+      const names = new Intl.DisplayNames([this.locale.activeLang()], { type: 'region' });
+      return names.of(item.iso) || item.name;
+    } catch {
+      return item.name;
+    }
   }
 
   onDialCodeChange(dial: string): void {
@@ -212,7 +229,7 @@ export class TourBookingComponent implements OnInit {
             status: res.status || 'confirmed',
             message:
               res.message ||
-              'Booking request received. Confirmation emails have been sent to you and our team.',
+              this.transloco.translate('ui.bookingReceived'),
             travelersCount,
             primaryTraveler,
           });
@@ -229,7 +246,7 @@ export class TourBookingComponent implements OnInit {
               status: 'pending',
               message:
                 (typeof err.error?.message === 'string' && err.error.message) ||
-                'Booking accepted. Our team will confirm by email or WhatsApp.',
+                this.transloco.translate('ui.bookingAccepted'),
               travelersCount,
               primaryTraveler,
             });
@@ -239,7 +256,7 @@ export class TourBookingComponent implements OnInit {
             typeof err.error?.message === 'string' ? err.error.message : null;
           this.errorMessage.set(
             apiMessage ||
-              'Could not complete your booking right now. Please try WhatsApp or email us directly.',
+              this.transloco.translate('ui.bookingError'),
           );
         },
       });

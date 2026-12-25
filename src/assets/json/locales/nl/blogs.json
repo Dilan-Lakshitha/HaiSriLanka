@@ -7,7 +7,12 @@
     "seo": {
       "metaTitle": "Beste tijd om Sri Lanka te bezoeken | Reisgids | Hoi Sri Lanka",
       "metaDescription": "Ontdek de beste tijd om Sri Lanka te bezoeken per regio, moessons, stranden, hooglanden en dieren in het wild van Hai Sri Lanka Tours."
-    }
+    },
+    "images": [
+      {
+        "alt": "Tropische kust van Sri Lanka voor reisplanning per seizoen"
+      }
+    ]
   },
   {
     "slug": "what-to-pack-for-sri-lanka",
@@ -17,7 +22,12 @@
     "seo": {
       "metaTitle": "Wat moet je inpakken voor Sri Lanka | Hoi Sri Lanka",
       "metaDescription": "Essentiële zaken inpakken voor tempels, hooglanden, safari's en strandreizen in Sri Lanka."
-    }
+    },
+    "images": [
+      {
+        "alt": "Reisbenodigdheden voor een reis naar Sri Lanka"
+      }
+    ]
   },
   {
     "slug": "why-private-tours-matter",
@@ -27,7 +37,12 @@
     "seo": {
       "metaTitle": "Waarom privérondleidingen belangrijk zijn in Sri Lanka | Hoi Sri Lanka",
       "metaDescription": "Ontdek waarom privérondreizen door Sri Lanka een beter tempo, privacy en flexibiliteit bieden."
-    }
+    },
+    "images": [
+      {
+        "alt": "Privé reizen door het schilderachtige Sri Lanka"
+      }
+    ]
   },
   {
     "slug": "ella-nine-arch-bridge-guide",
@@ -37,17 +52,27 @@
     "seo": {
       "metaTitle": "Ella & Nine Arch Bridge gids | Journaal | Hoi Sri Lanka",
       "metaDescription": "Plan Ella en de Negenbogenbrug met Hai Sri Lanka hoogland, theeland en privéroutetips."
-    }
+    },
+    "images": [
+      {
+        "alt": "Nine Arch Bridge in het theeland van Ella"
+      }
+    ]
   },
   {
     "slug": "yala-safari-tips-private-jeep",
     "title": "Yala Safari Tips voor een privé jeepochtend",
     "excerpt": "Wat je kunt verwachten bij het eerste lichte tempo, inpakken en hoe privé jeeps het gevoel veranderen.",
-    "content": "Een Yala ochtend begint vroeg. Goed licht, koelere temperaturen en actieve dieren in het wild belonen de reizigers die bereid zijn wakker te worden voordat het park druk aanvoelt.\n\nPrivéjeeps veranderen alles: je kunt aan de rand van een lagune blijven hangen, rustig van positie veranderen en de konvooimentaliteit overslaan die waarnemingen in verkeer verandert. Voor het communiceren van voorkeuren met uw trackervogels, luipaardfocus of landschapsfotografie is ander geduld nodig.\n\nKleed u in laagjes die u kunt afpellen, neem een ​​verrekijker, water en een zachte tas mee die niet rammelt. Zachte schoenen helpen als je even stapt voor een goed uitzicht, hoewel de meeste magie zittend plaatsvindt.\n\nStilte is een vaardigheid. Telefoons op mute, zachte stemmen en beperkte bewegingsvrijheid houden de dieren dichterbij en de ochtenden vriendelijker.\n\nPlan na de rit een zachte middaglunch aan de zuidkust, rust uit of een strandwandeling. Safari energie is van voren geladen; de beste routes eren herstel als onderdeel van luxe.\n\nOp langere Hai Sri Lanka routes zijn een of twee zorgvuldig getimede parkochtenden beter dan stapelritten totdat de vermoeidheid het wonder doet verdwijnen.",
+    "content": "Een Yala ochtend begint vroeg. Goed licht, koelere temperaturen en actieve dieren in het wild belonen de reizigers die bereid zijn wakker te worden voordat het park druk aanvoelt.\n\nPrivéjeeps veranderen alles: je kunt aan de rand van een lagune blijven hangen, rustig van positie veranderen en de konvooimentaliteit overslaan die waarnemingen in verkeer verandert. Voor het communiceren van voorkeuren met uw trackervogels, luipaardfocus of landschapsfotografie is ander geduld nodig.\n\nKleed u in laagjes die u kunt afpellen, neem een verrekijker, water en een zachte tas mee die niet rammelt. Zachte schoenen helpen als je even stapt voor een goed uitzicht, hoewel de meeste magie zittend plaatsvindt.\n\nStilte is een vaardigheid. Telefoons op mute, zachte stemmen en beperkte bewegingsvrijheid houden de dieren dichterbij en de ochtenden vriendelijker.\n\nPlan na de rit een zachte middaglunch aan de zuidkust, rust uit of een strandwandeling. Safari energie is van voren geladen; de beste routes eren herstel als onderdeel van luxe.\n\nOp langere Hai Sri Lanka routes zijn een of twee zorgvuldig getimede parkochtenden beter dan stapelritten totdat de vermoeidheid het wonder doet verdwijnen.",
     "seo": {
       "metaTitle": "Yala Safari tips | Privé Jeepgids | Hoi Sri Lanka",
       "metaDescription": "Praktische Yala safaritips voor privé jeepochtenden, pacing, inpakken en natuuretiquette uit Hai Sri Lanka."
-    }
+    },
+    "images": [
+      {
+        "alt": "Wildlandschap in het Yala National Park"
+      }
+    ]
   },
   {
     "slug": "temple-etiquette-sri-lanka",
@@ -57,6 +82,11 @@
     "seo": {
       "metaTitle": "Tempeletiquette in Sri Lanka | Journaal | Hoi Sri Lanka",
       "metaDescription": "Een respectvolle gids voor tempeletiquette in Sri Lanka, kleding, fotografie en rustig tempo voor bezoeken aan heilige plaatsen."
-    }
+    },
+    "images": [
+      {
+        "alt": "Tempelarchitectuur in Kandy, Sri Lanka"
+      }
+    ]
   }
 ]

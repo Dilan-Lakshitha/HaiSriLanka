@@ -1,12 +1,12 @@
 @if (breadcrumb.items().length) {
-  <nav class="breadcrumb" aria-label="Breadcrumb">
+  <nav class="breadcrumb" [attr.aria-label]="'ui.breadcrumb' | transloco">
     <ol class="breadcrumb__list">
       @for (item of breadcrumb.items(); track item.label; let last = $last) {
         <li class="breadcrumb__item">
           @if (item.url && !last) {
-            <a [routerLink]="item.url">{{ item.label }}</a>
+            <a [routerLink]="item.url">{{ labelKey(item.label) ? (labelKey(item.label)! | transloco) : item.label }}</a>
           } @else {
-            <span [attr.aria-current]="last ? 'page' : null">{{ item.label }}</span>
+            <span [attr.aria-current]="last ? 'page' : null">{{ labelKey(item.label) ? (labelKey(item.label)! | transloco) : item.label }}</span>
           }
         </li>
       }

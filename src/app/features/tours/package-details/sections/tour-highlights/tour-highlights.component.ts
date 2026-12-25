@@ -5,11 +5,12 @@ import {
   highlightTitle,
   type TourHighlightItem,
 } from '../../../../../core/models/tour.model';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-tour-highlights',
   standalone: true,
-  imports: [RevealDirective],
+  imports: [TranslocoPipe, RevealDirective],
   templateUrl: './tour-highlights.component.html',
   styleUrl: './tour-highlights.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

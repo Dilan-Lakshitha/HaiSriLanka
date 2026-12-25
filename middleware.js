@@ -25,6 +25,7 @@ import {
   STRIP_QUERY_PARAMS,
   indexableLocalesFor,
   resolvePageContent,
+  NOINDEX_PREFIXES,
   shouldNoIndex,
 } from './seo-indexability.js';
 
@@ -115,7 +116,14 @@ export default async function middleware(request) {
   }
 
   const parsed = parsePath(pathname);
-  const isNotFoundPage = parsed.rest === 'not-found';
+  // Any path that is not a real page (not in seo-index and not a private booking route)
+  // answers 404, so Google drops it instead of keeping a 200 noindex soft duplicate.
+  const isPrivateRoute = NOINDEX_PREFIXES.some(
+    (p) => parsed.rest === p || parsed.rest.startsWith(`${p}/`),
+  );
+  const isNotFoundPage =
+    parsed.rest === 'not-found' ||
+    (!isPrivateRoute && !indexableLocalesFor(seoIndex, parsed.rest));
   const pathBlocked = shouldNoIndex(parsed.rest);
 
   const indexRes = await fetch(new URL('/index.html', request.url), {
@@ -246,7 +254,15 @@ function resolveCanonicalPath(pathname) {
   }
 
   if (/\.html$/i.test(pathname)) {
-    return LEGACY_HTML[lower] || '/en';
+    if (LEGACY_HTML[lower]) {
+      return LEGACY_HTML[lower];
+    }
+    // /en/day-tours.html → /en/day-tours when that page exists.
+    const stripped = parsePath(lower.replace(/\.html$/, ''));
+    if (stripped.hasLang && indexableLocalesFor(seoIndex, stripped.rest)) {
+      return stripped.rest ? `/${stripped.lang}/${stripped.rest}` : `/${stripped.lang}`;
+    }
+    return '/en';
   }
 
   if (pathname.includes('.')) {
@@ -269,6 +285,24 @@ function resolveCanonicalPath(pathname) {
 
   if (!parsed.hasLang) {
     return `/en${pathname}`;
+  }
+
+  // /EN/Day-Tours → /en/day-tours (one 301, lowercase is the only real URL).
+  if (pathname !== lower) {
+    const lowered = parsePath(lower);
+    if (!lowered.rest || indexableLocalesFor(seoIndex, lowered.rest)) {
+      return lowered.rest ? `/${lowered.lang}/${lowered.rest}` : `/${lowered.lang}`;
+    }
+  }
+
+  // Old /tour/<slug> or /tours/<slug> links → the real day or multi day tour page.
+  const oldTour = /^tours?\/([a-z0-9-]+)$/.exec(parsed.rest);
+  if (oldTour) {
+    for (const hub of ['day-tour', 'multi-day-tour']) {
+      if (indexableLocalesFor(seoIndex, `${hub}/${oldTour[1]}`)) {
+        return `/${parsed.lang}/${hub}/${oldTour[1]}`;
+      }
+    }
   }
 
   const cleanedRest = normalizeRest(parsed.rest);
@@ -351,6 +385,28 @@ function buildJsonLd(content, lang, rest, canonicalPath) {
   };
 }
 
+/**
+ * The cookie banner in index.html is English until Angular boots. Put the page
+ * language text in the first byte HTML so crawlers and users never see mixed text.
+ */
+function localizeConsentBanner(html, lang) {
+  const dict = I18N[lang];
+  if (!dict || lang === 'en') return html;
+  const consent = dict.consent || {};
+  const text = {
+    title: consent.title,
+    body: consent.body,
+    privacy: consent.privacy || (dict.nav && dict.nav.privacy),
+    essential: consent.essential,
+    acceptAll: consent.acceptAll,
+  };
+  return html.replace(
+    /(<(p|span|a|button)\b[^>]*\bdata-i18n="(title|body|privacy|essential|acceptAll)"[^>]*>)([\s\S]*?)(<\/\2\s*>)/g,
+    (match, open, _tag, key, _inner, close) =>
+      text[key] ? `${open}${escapeHtml(text[key])}${close}` : match,
+  );
+}
+
 function injectDocument(html, seo) {
   const canonicalPath =
     seo.canonicalPath || (seo.rest ? `/${seo.lang}/${seo.rest}` : `/${seo.lang}`);
@@ -389,6 +445,7 @@ function injectDocument(html, seo) {
     `<meta name="description" content="${escapeHtml(seo.description)}">`,
   );
   html = html.replace(/href="\/en\/privacy"/g, `href="/${seo.lang}/privacy"`);
+  html = localizeConsentBanner(html, seo.lang);
 
   html = html.replace(/<link[^>]+rel=["']canonical["'][^>]*>/gi, '');
   html = html.replace(/<meta[^>]+name=["']robots["'][^>]*>/gi, '');

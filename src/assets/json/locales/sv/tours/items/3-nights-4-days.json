@@ -9,20 +9,20 @@
   "travelStyle": "Kultur",
   "highlights": [
     {
-      "title": "Pinnawala and Kandy evening",
-      "description": "A cultural first day toward the hills, with time for Pinnawala and a Kandy evening of lake views and a traditional dance show."
+      "title": "Pinnawala och kväll i Kandy",
+      "description": "En kulturell första dag mot bergen, med tid för Pinnawala och en kväll i Kandy med sjöutsikt och traditionell dansuppvisning."
     },
     {
-      "title": "Temple of the Tooth and tea country",
-      "description": "Visit the sacred temple in Kandy, then climb into tea estates and highland scenery on the way toward Ella."
+      "title": "Tandtemplet och teodlingarna",
+      "description": "Besök det heliga templet i Kandy och fortsätt sedan upp genom teplantager och höglandslandskap mot Ella."
     },
     {
-      "title": "Scenic train and Yala safari",
-      "description": "A hill country train window, Ravana Falls, and a jeep safari in Yala for leopards, elephants, and wild coast scrub."
+      "title": "Naturskön tågresa och Yala safari",
+      "description": "Ett tågfönster i höglandet, Ravanafallen och en jeepsafari i Yala med leoparder, elefanter och vild kustbuskmark."
     },
     {
-      "title": "South coast finale",
-      "description": "Mirissa whale watching, Galle Fort, a turtle hatchery, and Bentota before your hotel or airport drop."
+      "title": "Avslutning på sydkusten",
+      "description": "Valskådning i Mirissa, Galle Fort, en sköldpaddsstation och Bentota innan du lämnas vid hotellet eller flygplatsen."
     }
   ],
   "included": [
@@ -45,30 +45,186 @@
   },
   "itinerary": [
     {
-      "title": "Flygplats/hotell to Kandy",
-      "description": "Res in i landet mot Kandy med klassiska kulturstopp - elefanter vid Pinnawala, kryddträdgårdsdofter, sjöutsikt och en kväll med Kandyandans."
+      "title": "Flygplats/hotell → Kandy",
+      "description": "Res in i landet mot Kandy med klassiska kulturstopp - elefanter vid Pinnawala, kryddträdgårdsdofter, sjöutsikt och en kväll med Kandyandans.",
+      "highlights": [
+        "Elefantbarnhemmet i Pinnawala",
+        "Kryddträdgård",
+        "Tur längs övre sjön",
+        "Kulturdans i Kandy",
+        "Ädelstensmuseum"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Gäster på en elefantupplevelse nära Kandy"
+        }
+      ],
+      "accommodation": "Hotell i Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Morgon vid Temple of the Tooth Relic, klättra sedan in i telandet med ett fabriksbesök innan du slår dig ner i Ella för en lugn stadsrundtur."
+      "title": "Från Kandy till Ella",
+      "description": "Morgon vid Temple of the Tooth Relic, klättra sedan in i telandet med ett fabriksbesök innan du slår dig ner i Ella för en lugn stadsrundtur.",
+      "highlights": [
+        "Tandreliktemplet",
+        "Besök i tefabriken",
+        "Stadsrundtur i Ella"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Familj vid Nine Arch Bridge i Ella"
+        }
+      ],
+      "accommodation": "Hotell i Ella",
+      "locations": [
+        "Kandy",
+        "Teodlingarna",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Åk det natursköna tåget genom kullarna, pausa vid Ravana Falls och fortsätt sedan till Yala för en eftermiddags- eller kvällssafari i nationalparken."
+      "title": "Från Ella till Yala",
+      "description": "Åk det natursköna tåget genom kullarna, pausa vid Ravana Falls och fortsätt sedan till Yala för en eftermiddags- eller kvällssafari i nationalparken.",
+      "highlights": [
+        "Tågresa",
+        "Ravanafallen",
+        "Safari i Yala nationalpark"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Elefanthjord sedd från en safarijeep i Yala"
+        }
+      ],
+      "accommodation": "Hotell i Yala / Tissamaharama",
+      "locations": [
+        "Ella",
+        "Ravanafallen",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Bentota to Hotell / Flygplats",
-      "description": "Kustfinal längs söder: Mirissa valskådning eller snorkling med valar eller havssköldpaddor, Galle Fort, ett sköldpaddskläckeri och en Bentota båtsafari innan du lämnar ditt hotell eller flygplats."
+      "title": "Yala → Bentota → Hotell / Flygplats",
+      "description": "Kustfinal längs söder: Mirissa valskådning eller snorkling med valar eller havssköldpaddor, Galle Fort, ett sköldpaddskläckeri och en Bentota båtsafari innan du lämnar ditt hotell eller flygplats.",
+      "highlights": [
+        "Valskådning i Mirissa / snorkling med valar eller havssköldpaddor",
+        "Galle Fort",
+        "Sköldpaddskläckeri",
+        "Båtsafari i Bentota"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Båtsafari genom sydkustens mangrove",
+          "title": "Båtsafari i Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotell / flygplats"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kan resplanen anpassas?",
-      "answer": "Ja. Vi skräddarsyr tempo, hotell och upplevelser to till exempel att byta valskådning mot mer strandtid to efter dina önskemål."
+      "answer": "Ja. Vi skräddarsyr tempo, hotell och upplevelser, till exempel att byta valskådning mot mer strandtid, efter dina önskemål."
     },
     {
       "question": "Är valskådning säsongsbetonad?",
       "answer": "Mirissa valskådning är vanligtvis bäst från november till april. Utanför högsäsong föreslår vi snorkling med havssköldpaddor eller andra kustnära alternativ."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flygplats"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Höglandet kring Ella på en privat fyradagarsresa på Sri Lanka",
+    "title": "3 nätter 4 dagar"
+  },
+  "gallery": [
+    {
+      "alt": "Kandy, höglandets kulturhuvudstad"
+    },
+    {
+      "alt": "Nine Arch Bridge och kullarna kring Ella"
+    },
+    {
+      "alt": "Viltsafari i Yala nationalpark"
+    },
+    {
+      "alt": "Galle Fort på sydkusten"
+    },
+    {
+      "alt": "Sydkustens stränder nära Bentota",
+      "title": "Sydkusten"
+    },
+    {
+      "alt": "Gäster som badar en elefant i floden",
+      "title": "Elefantupplevelse"
+    },
+    {
+      "alt": "Elefanthjord sedd från en safarijeep",
+      "title": "Elefanter på safari"
+    },
+    {
+      "alt": "Gäster på båtsafari i mangroven",
+      "title": "Båtsafari"
+    },
+    {
+      "alt": "Familj som besöker Nine Arch Bridge i Ella"
+    }
+  ],
+  "location": {
+    "region": "Hela ön"
+  },
+  "images": [
+    {
+      "alt": "3 nätter 4 dagar",
+      "title": "3 nätter 4 dagar"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Förarens boende och måltider",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten",
+    "4 stjärnigt hotell med halvpension"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Kan resplanen anpassas?",
+      "answer": "Ja. Vi anpassar tempo, hotell och upplevelser efter dina önskemål, till exempel mer strandtid i stället för valskådning."
+    },
+    {
+      "question": "Är valskådning säsongsbunden?",
+      "answer": "Valskådning i Mirissa är oftast bäst från november till april. Utanför högsäsong föreslår vi snorkling med havssköldpaddor eller andra aktiviteter vid kusten."
     }
   ]
 }

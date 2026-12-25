@@ -10,19 +10,19 @@
   "highlights": [
     {
       "title": "Sigiriya or Pidurangala",
-      "description": "Climb Lion Rock or the quieter Pidurangala ridge, with village life or an elephant safari option in the Cultural Triangle."
+      "description": "Suba la Roca del León o la cresta más tranquila de Pidurangala, con vida de aldea o un safari de elefantes en el Triángulo Cultural."
     },
     {
-      "title": "Dambulla, spice and Kandy culture",
-      "description": "Cave temples, a spice garden stop, and a Kandyan cultural evening as you travel into the hill capital."
+      "title": "Dambulla, especias y cultura de Kandy",
+      "description": "Templos en cuevas, una parada en un jardín de especias y una velada cultural kandyana camino de la capital de las colinas."
     },
     {
-      "title": "Temple of the Tooth, tea and Ella",
-      "description": "Sacred Kandy, tea country roads, and arrival in Ella’s cool highlands."
+      "title": "Templo del Diente, té y Ella",
+      "description": "La sagrada Kandy, carreteras por la región del té y llegada a las frescas tierras altas de Ella."
     },
     {
-      "title": "Train, Yala and the south coast",
-      "description": "A scenic rail segment, Yala safari, then Mirissa, Galle Fort, and Bentota to close the circuit."
+      "title": "Tren, Yala y la costa sur",
+      "description": "Un tramo de tren panorámico, safari en Yala y después Mirissa, el fuerte de Galle y Bentota para cerrar el circuito."
     }
   ],
   "included": [
@@ -45,24 +45,116 @@
   },
   "itinerary": [
     {
-      "title": "BIA / Hotel to Sigiriya",
-      "description": "Viaje tierra adentro hasta Sigiriya para realizar un recorrido por el pueblo o un safari en elefante en Minneriya, Kaudulla o Hurulu Eco Park, además de Pidurangala o Lion Rock."
+      "title": "Aeropuerto BIA / hotel a Sigiriya",
+      "description": "Viaje tierra adentro hasta Sigiriya para realizar un recorrido por el pueblo o un safari en elefante en Minneriya, Kaudulla o Hurulu Eco Park, además de Pidurangala o Lion Rock.",
+      "highlights": [
+        "Visita a la aldea o safari en Minneriya / Kaudulla / ecoparque",
+        "Roca de Pidurangala / Roca del León"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Viajeros cerca de la roca de Sigiriya"
+        }
+      ],
+      "accommodation": "Hotel en Sigiriya",
+      "locations": [
+        "Aeropuerto BIA / hotel",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya Kandy",
-      "description": "Salga del Triángulo a través del Templo de la Cueva de Dambulla y el Jardín de Especias Matale, luego visite un museo de gemas y disfrute de un baile cultural de Kandy por la noche."
+      "description": "Salga del Triángulo a través del Templo de la Cueva de Dambulla y el Jardín de Especias Matale, luego visite un museo de gemas y disfrute de un baile cultural de Kandy por la noche.",
+      "highlights": [
+        "Visita al templo de la cueva de Dambulla",
+        "Jardín de especias de Matale",
+        "Museo de las gemas",
+        "Danza cultural de Kandy"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Viajeros en el templo de la cueva de Dambulla"
+        }
+      ],
+      "accommodation": "Hotel en Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Por la mañana, en el Templo de la Reliquia del Diente, luego suba a la región del té para visitar una plantación y una fábrica antes de un recorrido por la ciudad de Ella."
+      "title": "De Kandy a Ella",
+      "description": "Por la mañana, en el Templo de la Reliquia del Diente, luego suba a la región del té para visitar una plantación y una fábrica antes de un recorrido por la ciudad de Ella.",
+      "highlights": [
+        "Templo de la Reliquia del Diente",
+        "Visita a la plantación y fábrica de té",
+        "Recorrido por Ella"
+      ],
+      "location": {
+        "region": "Provincia de Uva"
+      },
+      "images": [
+        {
+          "alt": "Familia en el Nine Arch Bridge de Ella"
+        }
+      ],
+      "accommodation": "Hotel en Ella",
+      "locations": [
+        "Kandy",
+        "Región del té",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Viaja en el tren panorámico a través de las colinas, haz una pausa en las cataratas Ravana y luego continúa hasta Yala para realizar un safari en el parque nacional."
+      "title": "De Ella a Yala",
+      "description": "Viaja en el tren panorámico a través de las colinas, haz una pausa en las cataratas Ravana y luego continúa hasta Yala para realizar un safari en el parque nacional.",
+      "highlights": [
+        "Viaje en tren",
+        "Cascada de Ravana",
+        "Safari en el Parque Nacional de Yala"
+      ],
+      "location": {
+        "region": "Provincia del Sur"
+      },
+      "images": [
+        {
+          "alt": "Safari de fauna en el Parque Nacional de Yala"
+        }
+      ],
+      "accommodation": "Hotel en Yala",
+      "locations": [
+        "Ella",
+        "Cascadas de Ravana",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Dejar",
-      "description": "Final costero con avistamiento de ballenas y delfines en Mirissa, el fuerte holandés de Galle, un criadero de tortugas y un safari en barco Bentota antes de regresar a su hotel o al aeropuerto."
+      "title": "De Yala a Dejar",
+      "description": "Final costero con avistamiento de ballenas y delfines en Mirissa, el fuerte holandés de Galle, un criadero de tortugas y un safari en barco Bentota antes de regresar a su hotel o al aeropuerto.",
+      "highlights": [
+        "Avistamiento de delfines y ballenas en Mirissa",
+        "Galle Dutch Fort",
+        "Criadero de tortugas",
+        "Safari en barco en Bentota",
+        "Traslado al hotel / aeropuerto"
+      ],
+      "location": {
+        "region": "Provincia del Sur"
+      },
+      "images": [
+        {
+          "alt": "Safari en barco por la costa sur",
+          "title": "Safari en barco en Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotel / aeropuerto"
+      ]
     }
   ],
   "faqs": [
@@ -73,6 +165,87 @@
     {
       "question": "¿El avistamiento de ballenas es estacional?",
       "answer": "La observación de delfines y ballenas en Mirissa suele ser mejor de noviembre a abril. Fuera de temporada alta sugerimos otras alternativas costeras."
+    }
+  ],
+  "route": [
+    {
+      "name": "Aeropuerto"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Roca de Sigiriya en un itinerario privado de cinco días por Sri Lanka",
+    "title": "4 noches 5 días"
+  },
+  "gallery": [
+    {},
+    {
+      "alt": "Viajeros en el templo de la cueva de Dambulla camino de Kandy"
+    },
+    {
+      "alt": "Familia en el Nine Arch Bridge de Ella"
+    },
+    {
+      "alt": "Safari de fauna en el Parque Nacional de Yala"
+    },
+    {
+      "alt": "Safari en barco en la costa sur cerca de Galle y Bentota",
+      "title": "Costa sur"
+    },
+    {
+      "alt": "Viajeros bañando a un elefante en el río",
+      "title": "Experiencia con elefantes"
+    },
+    {
+      "alt": "Elefantes bañándose en un río de Sri Lanka",
+      "title": "Elefantes en el río"
+    },
+    {
+      "alt": "Familia en un paseo en tractor por una aldea de Sri Lanka",
+      "title": "Visita a la aldea"
+    },
+    {
+      "alt": "Viajeros y guía sonriendo en un tuk tuk",
+      "title": "Momentos en tuk tuk"
+    }
+  ],
+  "location": {
+    "region": "Toda la isla"
+  },
+  "images": [
+    {
+      "alt": "4 noches 5 días",
+      "title": "4 noches 5 días"
+    }
+  ],
+  "includes": [
+    "Vehículo privado con aire acondicionado",
+    "Conductor profesional de habla inglesa",
+    "Alojamiento y comidas del conductor",
+    "Recogida y traslado de regreso",
+    "Combustible y aparcamiento",
+    "Servicio las 24 horas",
+    "Agua embotellada gratuita",
+    "Hotel de 4 estrellas con media pensión"
+  ],
+  "excludes": [
+    "Entradas",
+    "Almuerzo"
+  ],
+  "faq": [
+    {
+      "question": "¿Se puede personalizar el itinerario?",
+      "answer": "Sí. Adaptamos el ritmo, los hoteles y las experiencias a sus preferencias, por ejemplo elegir entre visita a la aldea o safari de elefantes el día 1."
+    },
+    {
+      "question": "¿El avistamiento de ballenas es estacional?",
+      "answer": "El avistamiento de delfines y ballenas en Mirissa suele ser mejor de noviembre a abril. Fuera de temporada sugerimos otras alternativas costeras."
     }
   ]
 }

@@ -21,7 +21,7 @@ import { UiContainerComponent } from '../../shared/ui/container/ui-container.com
 
 const HERO: ImageAsset = {
   src: '/assets/images/hero/carousel-nine-arch-ella.webp',
-  alt: 'Nine Arch Bridge in Ella, Sri Lanka',
+  alt: 'ui.altFaq',
   width: 1920,
   height: 1080,
 };

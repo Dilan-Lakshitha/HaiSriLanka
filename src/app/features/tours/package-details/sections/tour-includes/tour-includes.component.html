@@ -1,9 +1,9 @@
 <section class="includes" aria-labelledby="includes-title" appReveal>
-  <h2 id="includes-title" class="visually-hidden">Included and excluded</h2>
+  <h2 id="includes-title" class="visually-hidden">{{ 'ui.includedExcluded' | transloco }}</h2>
   <div class="includes__grid">
     <div>
-      <h3>Included</h3>
-      <p class="includes__hint">Already in your tour price</p>
+      <h3>{{ 'ui.included' | transloco }}</h3>
+      <p class="includes__hint">{{ 'ui.includedHint' | transloco }}</p>
       <ul>
         @for (item of includes(); track item) {
           <li>{{ item }}</li>
@@ -11,7 +11,7 @@
       </ul>
     </div>
     <div>
-      <h3>Excluded</h3>
+      <h3>{{ 'ui.excluded' | transloco }}</h3>
       <ul>
         @for (item of excludes(); track item) {
           <li>{{ item }}</li>

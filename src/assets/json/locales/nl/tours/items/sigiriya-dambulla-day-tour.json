@@ -48,8 +48,75 @@
   "itinerary": [
     {
       "title": "Sigiriya, Dambulla & Habarana",
-      "description": "Ochtendophaling en privé Cultuurdriehoek dag: Sigiriya Leeuwenrots, grottempel Dambulla en Gouden Boeddha, dorpssafari Habarana en olifantensafari in het ecopark. ’s Avonds terug naar het hotel."
+      "description": "Ochtendophaling en privé Cultuurdriehoek dag: Sigiriya Leeuwenrots, grottempel Dambulla en Gouden Boeddha, dorpssafari Habarana en olifantensafari in het ecopark. ’s Avonds terug naar het hotel.",
+      "highlights": [
+        "Leeuwenrots Sigiriya, beklimming van de vesting",
+        "Grottempel van Dambulla en Gouden Boeddha",
+        "Dorpssafari in Habarana",
+        "Olifantensafari bij Habarana in het ecopark"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Reizigers bij de Gouden Tempel in Dambulla"
+        }
+      ],
+      "optionalActivities": [
+        "Optioneel: extra tijd in de watertuinen van Sigiriya of een koffiestop in Habarana"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Sigiriya",
+    "Dambulla",
+    "Habarana",
+    "Centrale Provincie"
+  ],
+  "heroImage": {
+    "alt": "Leeuwenrotsvesting Sigiriya tijdens een dagtour door de Culturele Driehoek",
+    "title": "Dagtour Sigiriya"
+  },
+  "gallery": [
+    {
+      "alt": "Leeuwenrotsvesting Sigiriya boven de jungle"
+    },
+    {
+      "alt": "Gasten bij de Gouden Tempel van Dambulla met het enorme Boeddhabeeld",
+      "title": "Grottempel van Dambulla en Gouden Boeddha"
+    },
+    {
+      "alt": "Reizigers met gids bij de grottempel van Dambulla",
+      "title": "Grottempel van Dambulla"
+    },
+    {
+      "alt": "Dorpssafari in Habarana met een traditionele ossenkar",
+      "title": "Dorpssafari in Habarana"
+    },
+    {
+      "alt": "Wilde olifanten tijdens een ecopark safari in Habarana"
+    }
+  ],
+  "location": {
+    "region": "Centrale Provincie"
+  },
+  "images": [
+    {
+      "title": "Dagtour Sigiriya en Dambulla"
+    }
+  ],
+  "includes": [
+    "Privévoertuig met airconditioning",
+    "Professionele Engelstalige chauffeur",
+    "Ophalen en terugbrengen",
+    "Brandstof en parkeerkosten",
+    "24 uursservice",
+    "Gratis flessenwater"
+  ],
+  "excludes": [
+    "Toegangsprijzen",
+    "Lunch"
+  ]
 }

@@ -21,11 +21,13 @@ import { BlogCardComponent } from '../../../shared/cards/blog-card/blog-card.com
 import { BreadcrumbComponent } from '../../../shared/components/breadcrumb/breadcrumb.component';
 import { UiButtonComponent } from '../../../shared/ui/button/ui-button.component';
 import { UiContainerComponent } from '../../../shared/ui/container/ui-container.component';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-blog-list-page',
   standalone: true,
   imports: [
+    TranslocoPipe,
     AsyncPipe,
     NgOptimizedImage,
     RouterLink,

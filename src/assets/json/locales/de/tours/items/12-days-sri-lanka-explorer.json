@@ -1,28 +1,28 @@
 {
   "title": "12-tägige Inselerkundung mit 4 STERNE Hotels und privatem Transport",
-  "seoTitle": "12-tägige Inselerkundung mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+  "seoTitle": "12-tägige Inselerkundung mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
   "metaDescription": "Private 12-tägige Sri Lanka Tour: Wilpattu Safari, Sigiriya, Trincomalee Wale, Kandy, Teeland, Ella, Galle und Kalutara.",
-  "shortDescription": "Wilpattu, Ostküste, Hochland und Süden in zwölf Tagen to 4 Sterne Hotels und privater Transport durchweg.",
-  "overview": "Eine elftägige private Erkundungstour von Wilpattu und dem Kulturdreieck bis zur Ostküste von Trincomalee, wo Sie Delfine und Wale beobachten, tauchen und schnorcheln können.\nKehren Sie über Dambulla und Kandy ins Landesinnere zurück, steigen Sie in das Teeland und nach Ella auf, fahren Sie dann durch Galle, Schildkrötenaufzuchtstationen und Bentota, bevor Sie eine Stadtrundfahrt durch Colombo und den Abflug vom Flughafen unternehmen to Tierwelt, Kultur, Ostküste und Südküste in einer gemütlichen Runde.",
-  "description": "Eine elftägige private Erkundungstour von Wilpattu und dem Kulturdreieck bis zur Ostküste von Trincomalee, wo Sie Delfine und Wale beobachten, tauchen und schnorcheln können.\nKehren Sie über Dambulla und Kandy ins Landesinnere zurück, steigen Sie in das Teeland und nach Ella auf, fahren Sie dann durch Galle, Schildkrötenaufzuchtstationen und Bentota, bevor Sie eine Stadtrundfahrt durch Colombo und den Abflug vom Flughafen unternehmen to Tierwelt, Kultur, Ostküste und Südküste in einer gemütlichen Runde.",
+  "shortDescription": "Wilpattu, Ostküste, Hochland und Süden in zwölf Tagen, 4 Sterne Hotels und privater Transport durchweg.",
+  "overview": "Eine elftägige private Erkundungstour von Wilpattu und dem Kulturdreieck bis zur Ostküste von Trincomalee, wo Sie Delfine und Wale beobachten, tauchen und schnorcheln können.\nKehren Sie über Dambulla und Kandy ins Landesinnere zurück, steigen Sie in das Teeland und nach Ella auf, fahren Sie dann durch Galle, Schildkrötenaufzuchtstationen und Bentota, bevor Sie eine Stadtrundfahrt durch Colombo und den Abflug vom Flughafen unternehmen, Tierwelt, Kultur, Ostküste und Südküste in einer gemütlichen Runde.",
+  "description": "Eine elftägige private Erkundungstour von Wilpattu und dem Kulturdreieck bis zur Ostküste von Trincomalee, wo Sie Delfine und Wale beobachten, tauchen und schnorcheln können.\nKehren Sie über Dambulla und Kandy ins Landesinnere zurück, steigen Sie in das Teeland und nach Ella auf, fahren Sie dann durch Galle, Schildkrötenaufzuchtstationen und Bentota, bevor Sie eine Stadtrundfahrt durch Colombo und den Abflug vom Flughafen unternehmen, Tierwelt, Kultur, Ostküste und Südküste in einer gemütlichen Runde.",
   "duration": "12 Tage / 11 Nächte",
   "travelStyle": "Tierwelt",
   "highlights": [
     {
-      "title": "Wilpattu and dry zone safaris",
-      "description": "Wild lakes at Wilpattu, then Minneriya or Kaudulla for elephants in the Cultural Triangle."
+      "title": "Safaris in Wilpattu und der Trockenzone",
+      "description": "Wilde Seen in Wilpattu, dann Minneriya oder Kaudulla für Elefanten im Kulturdreieck."
     },
     {
-      "title": "Sigiriya, Pidurangala and Trincomalee",
-      "description": "Rock fortresses then the east coast for dolphins, whales, and marine days."
+      "title": "Sigiriya, Pidurangala und Trincomalee",
+      "description": "Felsenfestungen, dann die Ostküste für Delfine, Wale und Tage am Meer."
     },
     {
-      "title": "Kandy culture and highland tea",
-      "description": "The Temple of the Tooth, lake city, and a slow climb into Nuwara Eliya and Ella."
+      "title": "Kultur in Kandy und Tee aus dem Hochland",
+      "description": "Der Zahntempel, die Seestadt und ein langsamer Aufstieg nach Nuwara Eliya und Ella."
     },
     {
-      "title": "Ella, Galle Fort and Bentota",
-      "description": "Hill viewpoints, then the south coast, fort walls, turtles, and a beach close before Colombo."
+      "title": "Ella, Galle Fort und Bentota",
+      "description": "Aussichtspunkte in den Bergen, dann die Südküste, Festungsmauern, Schildkröten und ein Strandabschluss vor Colombo."
     }
   ],
   "included": [
@@ -40,67 +40,331 @@
     "Mittagessen"
   ],
   "seo": {
-    "metaTitle": "12-tägige Inselerkundung mit 4 STERNE Hotels und privatem Transport | Hallo Sri Lanka",
+    "metaTitle": "12-tägige Inselerkundung mit 4 STERNE Hotels und privatem Transport | Hai Sri Lanka",
     "metaDescription": "Private 12-tägige Sri Lanka Tour: Wilpattu Safari, Sigiriya, Trincomalee Wale, Kandy, Teeland, Ella, Galle und Kalutara."
   },
   "itinerary": [
     {
-      "title": "Flughafen / Hotel to Wilpattu",
-      "description": "Reisen Sie nach Norden nach Wilpattu für eine Safari in einem der ältesten und wildesten Nationalparks Sri Lankas und übernachten Sie dann in der Nähe von Wilpattu oder Anuradhapura."
+      "title": "Flughafen / Hotel → Wilpattu",
+      "description": "Reisen Sie nach Norden nach Wilpattu für eine Safari in einem der ältesten und wildesten Nationalparks Sri Lankas und übernachten Sie dann in der Nähe von Wilpattu oder Anuradhapura.",
+      "highlights": [
+        "Safari im Wilpattu Nationalpark"
+      ],
+      "location": {
+        "region": "Nordwestprovinz"
+      },
+      "images": [
+        {
+          "alt": "Wildtiersafari in Sri Lanka"
+        }
+      ],
+      "accommodation": "Hotel in Wilpattu / Anuradhapura",
+      "locations": [
+        "Flughafen / Hotel",
+        "Wilpattu"
+      ]
     },
     {
-      "title": "Wilpattu to Sigiriya",
-      "description": "Fahren Sie weiter nach Sigiriya, um den Löwenfelsen zu besteigen, einen Dorfrundgang zu genießen und bei einer Ayurveda Massage zu entspannen."
+      "title": "Von Wilpattu nach Sigiriya",
+      "description": "Fahren Sie weiter nach Sigiriya, um den Löwenfelsen zu besteigen, einen Dorfrundgang zu genießen und bei einer Ayurveda Massage zu entspannen.",
+      "highlights": [
+        "Besuch der Felsenfestung Sigiriya",
+        "Dorftour",
+        "Ayurveda Massage"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Gäste nahe dem Sigiriya Felsen"
+        }
+      ],
+      "accommodation": "Hotel in Sigiriya"
     },
     {
       "title": "Sigiriya",
-      "description": "Besteigen Sie Pidurangala für den Sonnenaufgang oder den Panoramablick und unternehmen Sie anschließend eine Elefantensafari in Minneriya, Kaudulla oder im Hurulu Eco Park."
+      "description": "Besteigen Sie Pidurangala für den Sonnenaufgang oder den Panoramablick und unternehmen Sie anschließend eine Elefantensafari in Minneriya, Kaudulla oder im Hurulu Eco Park.",
+      "highlights": [
+        "Besuch des Pidurangala Felsens",
+        "Safari in Minneriya / Kaudulla / Ökopark"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Elefanten in einem Ökopark im Kulturdreieck"
+        }
+      ],
+      "accommodation": "Hotel in Sigiriya"
     },
     {
-      "title": "Sigiriya to Trincomalee",
-      "description": "Überqueren Sie die Ostküste, um den Koneswaram Hindu Tempel und die Aussichtspunkte Lover’s Leap über dem Indischen Ozean zu besichtigen."
+      "title": "Von Sigiriya nach Trincomalee",
+      "description": "Überqueren Sie die Ostküste, um den Koneswaram Hindu Tempel und die Aussichtspunkte Lover’s Leap über dem Indischen Ozean zu besichtigen.",
+      "highlights": [
+        "Hindutempel Koneswaram",
+        "Lover’s Leap"
+      ],
+      "location": {
+        "region": "Ostprovinz"
+      },
+      "images": [
+        {
+          "alt": "Ostküste bei Trincomalee"
+        }
+      ],
+      "accommodation": "Hotel in Trincomalee"
     },
     {
       "title": "Trincomalee",
-      "description": "Ein ganzer Tag an der Ostküste zur Delfin- und Walbeobachtung, zum Tauchen und Schnorcheln in klarem Wasser."
+      "description": "Ein ganzer Tag an der Ostküste zur Delfin- und Walbeobachtung, zum Tauchen und Schnorcheln in klarem Wasser.",
+      "highlights": [
+        "Delfin und Walbeobachtung",
+        "Tauchen",
+        "Schnorcheln"
+      ],
+      "location": {
+        "region": "Ostprovinz"
+      },
+      "images": [
+        {
+          "alt": "Küstengewässer von Trincomalee für Walbeobachtung und Tauchen",
+          "title": "Aktivitäten an der Ostküste"
+        }
+      ],
+      "accommodation": "Hotel in Trincomalee"
     },
     {
-      "title": "Trincomalee to Kandy",
-      "description": "Rückkehr ins Landesinnere über den Dambulla Höhlentempel und den Matale Gewürzgarten, dann ein Edelsteinmuseum, den Upper Lake Drive und Kandyan Kulturtanz."
+      "title": "Von Trincomalee nach Kandy",
+      "description": "Rückkehr ins Landesinnere über den Dambulla Höhlentempel und den Matale Gewürzgarten, dann ein Edelsteinmuseum, den Upper Lake Drive und Kandyan Kulturtanz.",
+      "highlights": [
+        "Besuch des Dambulla Höhlentempels",
+        "Besuch des Gewürzgartens in Matale",
+        "Edelsteinmuseum",
+        "Fahrt am oberen See",
+        "Kandy Kulturtanz"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Reisende am Dambulla Höhlentempel"
+        }
+      ],
+      "accommodation": "Hotel in Kandy"
     },
     {
-      "title": "Kandy to Nuwara Eliya",
-      "description": "Morgens im Tempel der Zahnreliquie, dann Aufstieg in die Teehügel mit Ambuluwawa Turm, Besichtigung einer Plantage und Fabrik sowie einer Stadtrundfahrt durch Nuwara Eliya."
+      "title": "Von Kandy nach Nuwara Eliya",
+      "description": "Morgens im Tempel der Zahnreliquie, dann Aufstieg in die Teehügel mit Ambuluwawa Turm, Besichtigung einer Plantage und Fabrik sowie einer Stadtrundfahrt durch Nuwara Eliya.",
+      "highlights": [
+        "Besuch des Tempels der Zahnreliquie",
+        "Ambuluwawa Tower",
+        "Besuch von Teeplantage und Teefabrik",
+        "Stadtrundfahrt"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Teeplantagen bei Nuwara Eliya",
+          "title": "Teeland"
+        }
+      ],
+      "accommodation": "Hotel in Nuwara Eliya"
     },
     {
-      "title": "Nuwara Eliya to Ella",
-      "description": "Frühe Wanderung im Horton Plains Nationalpark, dann Weiterfahrt nach Ella mit dem malerischen Zug durch die Hügel."
+      "title": "Von Nuwara Eliya nach Ella",
+      "description": "Frühe Wanderung im Horton Plains Nationalpark, dann Weiterfahrt nach Ella mit dem malerischen Zug durch die Hügel.",
+      "highlights": [
+        "Wanderung im Horton Plains Nationalpark",
+        "Zugfahrt"
+      ],
+      "location": {
+        "region": "Provinz Uva"
+      },
+      "images": [
+        {
+          "alt": "Familie genießt das Hochland von Ella"
+        }
+      ],
+      "accommodation": "Hotel in Ella"
     },
     {
       "title": "Ella",
-      "description": "Ein entspannter Ella Tag to Stadtrundfahrt am Morgen, dann Freizeit zum Entspannen in den Hügeln."
+      "description": "Ein entspannter Ella Tag, Stadtrundfahrt am Morgen, dann Freizeit zum Entspannen in den Hügeln.",
+      "highlights": [
+        "Stadtrundfahrt Ella",
+        "Entspannung für den Rest des Tages"
+      ],
+      "location": {
+        "region": "Provinz Uva"
+      },
+      "images": [
+        {
+          "title": "Ella"
+        }
+      ],
+      "accommodation": "Hotel in Ella"
     },
     {
-      "title": "Ella to Galle",
-      "description": "Steigen Sie hinab zur Südküste mit einem Halt an den Ravana Falls und erkunden Sie anschließend das historische Galle Fort."
+      "title": "Von Ella nach Galle",
+      "description": "Steigen Sie hinab zur Südküste mit einem Halt an den Ravana Falls und erkunden Sie anschließend das historische Galle Fort.",
+      "highlights": [
+        "Ravana Wasserfall",
+        "Besuch des Galle Fort"
+      ],
+      "location": {
+        "region": "Südprovinz"
+      },
+      "images": [
+        {
+          "alt": "Ravana Fälle auf dem Weg an die Südküste",
+          "title": "Ravana Fälle"
+        }
+      ],
+      "accommodation": "Hotel in Galle",
+      "locations": [
+        "Ella",
+        "Ravana Fälle",
+        "Galle"
+      ]
     },
     {
-      "title": "Galle to Kalutara",
-      "description": "Besuchen Sie eine Schildkrötenbrutstätte und genießen Sie eine Bentota Bootsfahrt, bevor Sie in Kalutara übernachten."
+      "title": "Galle nach Kalutara",
+      "description": "Besuchen Sie eine Schildkrötenbrutstätte und genießen Sie eine Bentota Bootsfahrt, bevor Sie in Kalutara übernachten.",
+      "highlights": [
+        "Besuch einer Schildkrötenstation",
+        "Bootsfahrt in Bentota"
+      ],
+      "location": {
+        "region": "Westprovinz"
+      },
+      "images": [
+        {
+          "alt": "Bootsfahrt an der Südwestküste",
+          "title": "Bootsfahrt in Bentota"
+        }
+      ],
+      "accommodation": "Hotel in Kalutara"
     },
     {
-      "title": "Kalutara to Flughafen",
-      "description": "Eine auf Ihren Zeitplan abgestimmte Stadtrundfahrt durch Colombo, anschließend privater Transfer zum Flughafen."
+      "title": "Von Kalutara nach Flughafen",
+      "description": "Eine auf Ihren Zeitplan abgestimmte Stadtrundfahrt durch Colombo, anschließend privater Transfer zum Flughafen.",
+      "highlights": [
+        "Stadtrundfahrt Colombo",
+        "Transfer zum Flughafen"
+      ],
+      "location": {
+        "region": "Westprovinz"
+      },
+      "images": [
+        {
+          "alt": "Colombo vor dem Abflug"
+        }
+      ],
+      "locations": [
+        "Kalutara",
+        "Colombo",
+        "Flughafen"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kann die Reiseroute individuell angepasst werden?",
-      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse to einschließlich Safariparks und Meeresaktivitäten to an Ihre Vorlieben an."
+      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse, einschließlich Safariparks und Meeresaktivitäten, an Ihre Vorlieben an."
     },
     {
       "question": "Ist Walbeobachtung saisonabhängig?",
       "answer": "Die Wal- und Delfinbeobachtung in Trincomalee ist in der Regel von Mai bis Oktober am besten. Außerhalb der Hauptsaison empfehlen wir Schnorcheln, Tauchen oder andere Alternativen an der Küste."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flughafen"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Wildtiersafari auf einer zwölftägigen privaten Sri Lanka Reise",
+    "title": "12 Tage Sri Lanka Entdecker"
+  },
+  "gallery": [
+    {
+      "alt": "Safari Elefanten in einem Nationalpark Sri Lankas",
+      "title": "Wilpattu und Tierwelt"
+    },
+    {
+      "alt": "Gäste nahe dem Sigiriya Felsen"
+    },
+    {
+      "alt": "Elefanten in einem Ökopark im Kulturdreieck",
+      "title": "Elefantenversammlung"
+    },
+    {
+      "alt": "Reisende am Dambulla Höhlentempel"
+    },
+    {
+      "alt": "Familie an der Nine Arch Bridge in Ella"
+    },
+    {
+      "alt": "Bootssafari an der Südwestküste",
+      "title": "Bootsfahrt in Bentota"
+    },
+    {
+      "alt": "Dorftour in Sri Lanka",
+      "title": "Dorftour"
+    },
+    {
+      "alt": "Gäste unterwegs mit einem einheimischen Guide",
+      "title": "Momente vor Ort"
+    },
+    {
+      "alt": "Schildkrötenstation an der Südwestküste",
+      "title": "Schildkrötenstation"
+    }
+  ],
+  "location": {
+    "region": "Auf der ganzen Insel"
+  },
+  "images": [
+    {
+      "alt": "12 Tage Sri Lanka Entdecker",
+      "title": "12 Tage Sri Lanka Entdecker"
+    }
+  ],
+  "includes": [
+    "Klimatisierter Privatwagen",
+    "Englischsprachiger professioneller Fahrer",
+    "Unterkunft und Verpflegung des Fahrers",
+    "Abholung und Rücktransfer",
+    "Kraftstoff und Parkgebühren",
+    "Service rund um die Uhr",
+    "Kostenloses Flaschenwasser",
+    "4 Sterne Hotel mit Halbpension"
+  ],
+  "excludes": [
+    "Eintrittsgelder",
+    "Mittagessen"
+  ],
+  "faq": [
+    {
+      "question": "Kann die Reiseroute angepasst werden?",
+      "answer": "Ja. Wir passen Tempo, Hotels und Erlebnisse an Ihre Wünsche an, einschließlich Safariparks und Aktivitäten auf dem Meer."
+    },
+    {
+      "question": "Ist die Walbeobachtung saisonabhängig?",
+      "answer": "Wal und Delfinbeobachtung in Trincomalee ist meist von Mai bis Oktober am besten. Außerhalb der Hauptsaison empfehlen wir Schnorcheln, Tauchen oder andere Alternativen an der Küste."
     }
   ]
 }

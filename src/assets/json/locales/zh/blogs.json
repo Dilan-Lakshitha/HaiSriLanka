@@ -7,7 +7,12 @@
     "seo": {
       "metaTitle": "斯里兰卡最佳旅行时间 | 旅行指南 | Hai Sri Lanka",
       "metaDescription": "Hai Sri Lanka Tours 按地区解读斯里兰卡最佳旅行时间：季风、海滩、高地与野生动物。"
-    }
+    },
+    "images": [
+      {
+        "alt": "按季节规划行程的斯里兰卡热带海岸线"
+      }
+    ]
   },
   {
     "slug": "what-to-pack-for-sri-lanka",
@@ -17,7 +22,12 @@
     "seo": {
       "metaTitle": "斯里兰卡旅行打包清单 | Hai Sri Lanka",
       "metaDescription": "斯里兰卡寺庙、高地、游猎与海滩旅行必备物品。"
-    }
+    },
+    "images": [
+      {
+        "alt": "斯里兰卡之旅必备物品"
+      }
+    ]
   },
   {
     "slug": "why-private-tours-matter",
@@ -27,7 +37,12 @@
     "seo": {
       "metaTitle": "为什么在斯里兰卡选择私人游 | Hai Sri Lanka",
       "metaDescription": "了解为什么斯里兰卡私人游能带来更好的节奏、私密性与灵活性。"
-    }
+    },
+    "images": [
+      {
+        "alt": "私人游览风景如画的斯里兰卡"
+      }
+    ]
   },
   {
     "slug": "ella-nine-arch-bridge-guide",
@@ -37,7 +52,12 @@
     "seo": {
       "metaTitle": "埃拉与九拱桥指南 | 旅行日志 | Hai Sri Lanka",
       "metaDescription": "与 Hai Sri Lanka 规划埃拉与九拱桥之旅：高地节奏、茶乡与私人路线建议。"
-    }
+    },
+    "images": [
+      {
+        "alt": "埃拉茶乡的九拱桥"
+      }
+    ]
   },
   {
     "slug": "yala-safari-tips-private-jeep",
@@ -47,7 +67,12 @@
     "seo": {
       "metaTitle": "雅拉游猎贴士 | 私人吉普指南 | Hai Sri Lanka",
       "metaDescription": "Hai Sri Lanka 分享雅拉私人吉普游猎实用贴士：节奏、装备与野生动物礼仪。"
-    }
+    },
+    "images": [
+      {
+        "alt": "雅拉国家公园的野生风光"
+      }
+    ]
   },
   {
     "slug": "temple-etiquette-sri-lanka",
@@ -57,6 +82,11 @@
     "seo": {
       "metaTitle": "斯里兰卡寺庙礼仪 | 旅行日志 | Hai Sri Lanka",
       "metaDescription": "斯里兰卡寺庙礼仪指南：着装、拍照与参观圣地时的从容节奏。"
-    }
+    },
+    "images": [
+      {
+        "alt": "斯里兰卡康提的寺庙建筑"
+      }
+    ]
   }
 ]

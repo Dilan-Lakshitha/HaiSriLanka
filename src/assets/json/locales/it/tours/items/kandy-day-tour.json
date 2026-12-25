@@ -56,8 +56,82 @@
   "itinerary": [
     {
       "title": "Kandy: cultura, giardini, tè ed elefanti",
-      "description": "Ritiro al mattino e circuito privato: Pinnawala o parco elefanti, giardino delle spezie, piantagione e fabbrica di tè, Giardino Botanico di Peradeniya, Tempio del Dente o Nelligala, e laboratorio di batik e sari. Rientro in hotel la sera."
+      "description": "Ritiro al mattino e circuito privato: Pinnawala o parco elefanti, giardino delle spezie, piantagione e fabbrica di tè, Giardino Botanico di Peradeniya, Tempio del Dente o Nelligala, e laboratorio di batik e sari. Rientro in hotel la sera.",
+      "highlights": [
+        "Tempio del Dente o tempio di Nelligala",
+        "Giardino Botanico Nazionale di Peradeniya",
+        "Visita a piantagione e fabbrica di tè",
+        "Orfanotrofio degli elefanti di Pinnawala o attività al parco degli elefanti",
+        "Giardino ayurvedico di erbe e spezie di Ceylon",
+        "Laboratorio di batik e sari di Ceylon"
+      ],
+      "location": {
+        "region": "Provincia Centrale"
+      },
+      "images": [
+        {
+          "alt": "Tempio della Reliquia del Dente a Kandy",
+          "title": "Tempio del Dente"
+        }
+      ],
+      "optionalActivities": [
+        "Facoltativo: tempio di Nelligala al posto del Tempio del Dente",
+        "Facoltativo: attività al parco degli elefanti al posto di Pinnawala"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Kandy",
+    "Peradeniya",
+    "Pinnawala",
+    "Provincia Centrale"
+  ],
+  "heroImage": {
+    "alt": "Tempio della Reliquia del Dente a Kandy in un tour privato giornaliero",
+    "title": "Escursione di un giorno a Kandy"
+  },
+  "gallery": [
+    {
+      "alt": "Processione cerimoniale al Tempio del Dente a Kandy",
+      "title": "Tempio del Dente"
+    },
+    {
+      "alt": "Tempio della Sacra Reliquia del Dente a Kandy illuminato di notte",
+      "title": "Tempio del Dente di notte"
+    },
+    {
+      "alt": "Ospiti in visita a una piantagione di tè vicino a Kandy",
+      "title": "Piantagione e fabbrica di tè"
+    },
+    {
+      "alt": "Elefanti lungo il fiume vicino a Pinnawala",
+      "title": "Elefanti di Pinnawala"
+    },
+    {
+      "alt": "Ospiti con gli elefanti in un parco lungo il fiume",
+      "title": "Attività al parco degli elefanti"
+    }
+  ],
+  "location": {
+    "region": "Provincia Centrale"
+  },
+  "images": [
+    {
+      "alt": "Tempio della Reliquia del Dente a Kandy",
+      "title": "Escursione di un giorno a Kandy"
+    }
+  ],
+  "includes": [
+    "Veicolo privato con aria condizionata",
+    "Autista professionista di lingua inglese",
+    "Prelievo e riaccompagnamento",
+    "Carburante e parcheggi",
+    "Servizio 24 ore su 24",
+    "Acqua in bottiglia gratuita"
+  ],
+  "excludes": [
+    "Biglietti d’ingresso",
+    "Pranzo"
+  ]
 }

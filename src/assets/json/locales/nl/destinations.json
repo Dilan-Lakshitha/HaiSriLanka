@@ -7,7 +7,31 @@
     "seo": {
       "metaTitle": "Reisgids voor Galle | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Plan uw bezoek aan Galle met fortwandelingen in Hai Sri Lanka, stranden, mangrovesafari's en samengestelde excursies langs de zuidkust."
-    }
+    },
+    "region": "Zuidelijke Provincie",
+    "highlights": [
+      "Wallen van Galle Fort en uitzicht op de vuurtoren",
+      "Boetiekstraatjes en Nederlandse koloniale steegjes",
+      "Stranden en bootsafari’s door de mangroven in de buurt",
+      "Makkelijke dagtour of kuststop tijdens een rondreis"
+    ],
+    "images": [
+      {
+        "alt": "Klokkentoren van Galle Fort en de zuidkust"
+      },
+      {
+        "alt": "Landschap aan de zuidkust bij Galle",
+        "title": "Zuidkust"
+      },
+      {
+        "alt": "Gasten tijdens een bootsafari door de mangroven bij de zuidkust",
+        "title": "Mangroveboot"
+      },
+      {
+        "alt": "Gasten op ontdekking met een lokale gids",
+        "title": "Lokale momenten"
+      }
+    ]
   },
   {
     "slug": "sigiriya",
@@ -17,7 +41,31 @@
     "seo": {
       "metaTitle": "Sigiriya reisgids | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Ontdek Sigiriya met Hai Sri Lanka Tours Lion Rock, tuinen, Dambulla en culturele driehoeksreizen."
-    }
+    },
+    "region": "Centrale Provincie",
+    "highlights": [
+      "Beklimming van de rotsvesting Sigiriya",
+      "Watertuinen en frescogalerijen",
+      "Grottempel van Dambulla vlakbij",
+      "De Culturele Driehoek in rustig tempo met privégidsen"
+    ],
+    "images": [
+      {
+        "alt": "Rotsvesting Sigiriya boven de jungle"
+      },
+      {
+        "alt": "Gasten bij de Sigiriya rots",
+        "title": "Sigiriya beleving"
+      },
+      {
+        "alt": "Reizigers bij de grottempel van Dambulla",
+        "title": "Grotten van Dambulla"
+      },
+      {
+        "alt": "Gouden Tempel in Dambulla",
+        "title": "Gouden Tempel"
+      }
+    ]
   },
   {
     "slug": "kandy",
@@ -27,7 +75,32 @@
     "seo": {
       "metaTitle": "Kandy reisgids | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Verken de Kandy tempel van de tand en de hooglandpoort met privérondleidingen door Hai Sri Lanka."
-    }
+    },
+    "region": "Centrale Provincie",
+    "highlights": [
+      "Tempel van de Heilige Tandrelikwie",
+      "Stadswandelingen langs het meer",
+      "Toegangspoort tot het theeland en Ella",
+      "Cultuurshows en marktochtenden"
+    ],
+    "images": [
+      {
+        "alt": "Tempel van de Heilige Tandrelikwie in Kandy",
+        "title": "Tempel in Kandy"
+      },
+      {
+        "alt": "Ceremoniële olifanten nabij de Tempel van de Tand",
+        "title": "Cultuur in Kandy"
+      },
+      {
+        "alt": "Gasten verkennen Kandy met een gids",
+        "title": "Stad verkennen"
+      },
+      {
+        "alt": "Theeland voorbij Kandy",
+        "title": "Wegen in het hoogland"
+      }
+    ]
   },
   {
     "slug": "yala",
@@ -37,7 +110,32 @@
     "seo": {
       "metaTitle": "Yala Nationaal Park | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Plan Yala safari ervaringen met privé jeeps van Hai Sri Lanka Tours, wilde dieren en zuidoostkustroutes."
-    }
+    },
+    "region": "Zuidelijke Provincie",
+    "highlights": [
+      "Privé jeepsafari’s bij het eerste licht",
+      "Leefgebied van luipaarden en olifanten",
+      "Lagunes en kustvegetatie",
+      "Combineert goed met verblijven aan de zuidkust"
+    ],
+    "images": [
+      {
+        "alt": "Safarilandschap in het Yala National Park",
+        "title": "Landschap in Yala"
+      },
+      {
+        "alt": "Olifantenkudde gezien vanuit een safarijeep",
+        "title": "Safari olifanten"
+      },
+      {
+        "alt": "Luipaard rust op een zandpad",
+        "title": "Luipaard in Yala"
+      },
+      {
+        "alt": "Olifanten die baden in een rivier",
+        "title": "Olifanten bij de rivier"
+      }
+    ]
   },
   {
     "slug": "ella",
@@ -47,7 +145,31 @@
     "seo": {
       "metaTitle": "Ella Reisgids | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Bezoek Ella met Hai Sri Lanka Nine Arch Bridge, theeland en privérondleidingen in de hooglanden."
-    }
+    },
+    "region": "Provincie Uva",
+    "highlights": [
+      "Uitkijkpunten bij de Nine Arch Bridge",
+      "Wandelingen door theeplantages in een koel klimaat",
+      "Schilderachtige treinreizen door het hoogland",
+      "Little Adam’s Peak en watervallen in de buurt"
+    ],
+    "images": [
+      {
+        "alt": "Nine Arch Bridge in het theeland van Ella"
+      },
+      {
+        "alt": "Gezin bezoekt de Nine Arch Bridge in Ella",
+        "title": "Ella met gasten"
+      },
+      {
+        "alt": "Theeplantages bij Ella",
+        "title": "Theeland"
+      },
+      {
+        "alt": "Nine Arch Bridge boven theeplantages",
+        "title": "Heuvelland van Ella"
+      }
+    ]
   },
   {
     "slug": "colombo",
@@ -57,7 +179,27 @@
     "seo": {
       "metaTitle": "Colombo Reisgids | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Ontdek Colombo met de stadscultuur van Hai Sri Lanka, kustavonden en privérondleidingen."
-    }
+    },
+    "region": "Westelijke Provincie",
+    "highlights": [
+      "Wandelingen langs Galle Face en de boulevard aan zee",
+      "Stadstempels, kerken en markten",
+      "Ideaal voor de nacht van aankomst of vertrek",
+      "Privé hoogtepunten van de stad zonder haast"
+    ],
+    "images": [
+      {
+        "alt": "Skyline en kust van Colombo"
+      },
+      {
+        "alt": "Gasten verkennen de stad met een gids",
+        "title": "Momenten met de stadsgids"
+      },
+      {
+        "alt": "Kustwegen ten zuiden van Colombo",
+        "title": "Aanrijden langs de kust"
+      }
+    ]
   },
   {
     "slug": "anuradhapura",
@@ -67,7 +209,27 @@
     "seo": {
       "metaTitle": "Anuradhapura reisgids | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Verken de heilige stad van Anuradhapura met privé culturele driehoeksrondleidingen in Hai Sri Lanka."
-    }
+    },
+    "region": "Noord Centrale Provincie",
+    "highlights": [
+      "Wandelingen door de heilige stad (UNESCO)",
+      "Iconische dagoba’s en kloosterruïnes",
+      "Heilige pelgrimsboom Sri Maha Bodhi",
+      "Rustig tempo in de Culturele Driehoek"
+    ],
+    "images": [
+      {
+        "alt": "Oude stoepa’s in Anuradhapura"
+      },
+      {
+        "alt": "Erfgoed van de Culturele Driehoek vlakbij in Polonnaruwa",
+        "title": "Culturele Driehoek"
+      },
+      {
+        "alt": "Dorpsleven op het platteland bij historische stadjes",
+        "title": "Reizen over het platteland"
+      }
+    ]
   },
   {
     "slug": "polonnaruwa",
@@ -77,7 +239,27 @@
     "seo": {
       "metaTitle": "Polonnaruwa Reisgids | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Bezoek Polonnaruwa met de middeleeuwse ruïnes van Hai Sri Lanka en privérondleidingen in de Culturele Driehoek."
-    }
+    },
+    "region": "Noord Centrale Provincie",
+    "highlights": [
+      "Middeleeuwse ruïnestad (UNESCO)",
+      "Rotstempels van Gal Vihara",
+      "Rustige stuwmeren en landelijk landschap",
+      "Ideale combinatie met de Culturele Driehoek"
+    ],
+    "images": [
+      {
+        "alt": "Oude ruïnes van Polonnaruwa"
+      },
+      {
+        "alt": "Historische landschappen van de Culturele Driehoek",
+        "title": "Culturele Driehoek"
+      },
+      {
+        "alt": "Sigiriya binnen bereik van de routes naar Polonnaruwa",
+        "title": "Sigiriya vlakbij"
+      }
+    ]
   },
   {
     "slug": "arugam-bay",
@@ -87,7 +269,27 @@
     "seo": {
       "metaTitle": "Reisgids voor Arugam Bay | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Plan Arugam Bay met de oostkust van Hai Sri Lanka, lagunes en langere privéroutes."
-    }
+    },
+    "region": "Oostelijke Provincie",
+    "highlights": [
+      "Surfstranden en kustcafés",
+      "Momenten met de boot op de lagune",
+      "Seizoenszon aan de oostkust",
+      "Ontspannen contrast met de erfgoedroutes"
+    ],
+    "images": [
+      {
+        "alt": "Strand en surfkust van Arugam Bay"
+      },
+      {
+        "alt": "Helder kustwater aan de kust van Sri Lanka",
+        "title": "Kustlicht"
+      },
+      {
+        "alt": "Kustlandschap van het eiland",
+        "title": "Reizen langs de kust"
+      }
+    ]
   },
   {
     "slug": "tea-country",
@@ -97,6 +299,31 @@
     "seo": {
       "metaTitle": "Reisgids voor het theeland | Bestemmingen | Hoi Sri Lanka",
       "metaDescription": "Verken het theeland van Sri Lanka met Hai Sri Lanka Nuwara Eliya, plantages en privérondleidingen door de hooglanden."
-    }
+    },
+    "region": "Centrale Provincie",
+    "highlights": [
+      "Wandelingen door theeplantages en proeverijen",
+      "Hooglandstadjes met een koel klimaat",
+      "Schilderachtige wegen richting Ella",
+      "Boutique verblijven in de heuvels"
+    ],
+    "images": [
+      {
+        "alt": "Theeplantages in het hoogland van Sri Lanka",
+        "title": "Theeland"
+      },
+      {
+        "alt": "Hooglandlandschap richting Ella",
+        "title": "Bruggen in het hoogland"
+      },
+      {
+        "alt": "Actief reizen door het groen van Sri Lanka",
+        "title": "Avontuur in het hoogland"
+      },
+      {
+        "alt": "Gezin geniet van een stop in het heuvelland",
+        "title": "Heuvelland voor gezinnen"
+      }
+    ]
   }
 ]

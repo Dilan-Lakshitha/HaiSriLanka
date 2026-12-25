@@ -1,7 +1,7 @@
 @if (highlights().length) {
   <section class="highlights" aria-labelledby="highlights-title" appReveal>
-    <p class="highlights__eyebrow">Highlights</p>
-    <h2 id="highlights-title">Places and moments on this tour</h2>
+    <p class="highlights__eyebrow">{{ 'ui.highlights' | transloco }}</p>
+    <h2 id="highlights-title">{{ 'ui.highlightsTitle' | transloco }}</h2>
     <ul>
       @for (item of highlights(); track titleOf(item)) {
         <li>

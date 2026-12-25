@@ -11,11 +11,12 @@ import {
 } from '@angular/core';
 import { DOCUMENT } from '@angular/common';
 import type { ImageAsset } from '../../core/models';
+import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
   selector: 'app-lightbox',
   standalone: true,
-  imports: [],
+  imports: [TranslocoPipe],
   templateUrl: './lightbox.component.html',
   styleUrl: './lightbox.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

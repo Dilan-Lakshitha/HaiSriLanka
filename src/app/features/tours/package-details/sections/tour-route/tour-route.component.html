@@ -1,7 +1,7 @@
 @if (stops().length) {
   <section class="route" aria-labelledby="route-title" appReveal>
-    <p class="route__eyebrow">Tour route</p>
-    <h2 id="route-title">Journey path</h2>
+    <p class="route__eyebrow">{{ 'ui.tourRoute' | transloco }}</p>
+    <h2 id="route-title">{{ 'ui.journeyPath' | transloco }}</h2>
     <ol class="route__path">
       @for (stop of stops(); track stop.name; let last = $last) {
         <li>
@@ -18,7 +18,7 @@
       target="_blank"
       rel="noopener noreferrer"
     >
-      Open Google Maps
+      {{ 'ui.openGoogleMaps' | transloco }}
     </a>
   </section>
 }

@@ -10,19 +10,19 @@
   "highlights": [
     {
       "title": "Sigiriya or Pidurangala",
-      "description": "Climb Lion Rock or the quieter Pidurangala ridge, with village life or an elephant safari option in the Cultural Triangle."
+      "description": "Bestig Lejonklippan eller den lugnare Pidurangalaåsen, med byliv eller elefantsafari i Kulturtriangeln."
     },
     {
-      "title": "Dambulla, spice and Kandy culture",
-      "description": "Cave temples, a spice garden stop, and a Kandyan cultural evening as you travel into the hill capital."
+      "title": "Dambulla, kryddor och kultur i Kandy",
+      "description": "Grottempel, ett stopp i en kryddträdgård och en kandysk kulturkväll på väg till höglandets huvudstad."
     },
     {
-      "title": "Temple of the Tooth, tea and Ella",
-      "description": "Sacred Kandy, tea country roads, and arrival in Ella’s cool highlands."
+      "title": "Tandtemplet, te och Ella",
+      "description": "Det heliga Kandy, vägar genom teodlingarna och ankomst till Ellas svala högland."
     },
     {
-      "title": "Train, Yala and the south coast",
-      "description": "A scenic rail segment, Yala safari, then Mirissa, Galle Fort, and Bentota to close the circuit."
+      "title": "Tåg, Yala och sydkusten",
+      "description": "En natursköntågsträcka, Yala safari och sedan Mirissa, Galle Fort och Bentota som avslutning på rundturen."
     }
   ],
   "included": [
@@ -45,34 +45,207 @@
   },
   "itinerary": [
     {
-      "title": "BIA / Hotell to Sigiriya",
-      "description": "Res inåt landet till Sigiriya för en bytur eller elefantsafari i Minneriya, Kaudulla eller Hurulu Eco Park, plus Pidurangala eller Lion Rock."
+      "title": "BIA / Hotell → Sigiriya",
+      "description": "Res inåt landet till Sigiriya för en bytur eller elefantsafari i Minneriya, Kaudulla eller Hurulu Eco Park, plus Pidurangala eller Lion Rock.",
+      "highlights": [
+        "Bytur eller safari i Minneriya / Kaudulla / ekopark",
+        "Pidurangalaklippan / Lejonklippan"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Gäster nära Sigiriyaklippan"
+        }
+      ],
+      "accommodation": "Hotell i Sigiriya",
+      "locations": [
+        "Flygplats BIA / hotell",
+        "Sigiriya"
+      ]
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Lämna triangeln via Dambulla Cave Temple och Matale Spice Garden, besök sedan ett ädelstensmuseum och njut av en Kandyan kulturell dans på kvällen."
+      "title": "Från Sigiriya till Kandy",
+      "description": "Lämna triangeln via Dambulla Cave Temple och Matale Spice Garden, besök sedan ett ädelstensmuseum och njut av en Kandyan kulturell dans på kvällen.",
+      "highlights": [
+        "Besök i Dambullas grottempel",
+        "Kryddträdgården i Matale",
+        "Ädelstensmuseum",
+        "Kulturdans i Kandy"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Resenärer vid Dambullas grottempel"
+        }
+      ],
+      "accommodation": "Hotell i Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Morgon vid Temple of the Tooth Relic, klättra sedan in i telandet för ett plantage- och fabriksbesök innan en rundtur i Ella."
+      "title": "Från Kandy till Ella",
+      "description": "Morgon vid Temple of the Tooth Relic, klättra sedan in i telandet för ett plantage- och fabriksbesök innan en rundtur i Ella.",
+      "highlights": [
+        "Tandreliktemplet",
+        "Besök på teplantagen och tefabriken",
+        "Stadsrundtur i Ella"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Familj vid Nine Arch Bridge i Ella"
+        }
+      ],
+      "accommodation": "Hotell i Ella",
+      "locations": [
+        "Kandy",
+        "Teodlingarna",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Åk det natursköna tåget genom kullarna, pausa vid Ravana Falls och fortsätt sedan till Yala för en safari i nationalparken."
+      "title": "Från Ella till Yala",
+      "description": "Åk det natursköna tåget genom kullarna, pausa vid Ravana Falls och fortsätt sedan till Yala för en safari i nationalparken.",
+      "highlights": [
+        "Tågresa",
+        "Ravanafallet",
+        "Safari i Yala nationalpark"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Viltsafari i Yala nationalpark"
+        }
+      ],
+      "accommodation": "Hotell i Yala",
+      "locations": [
+        "Ella",
+        "Ravanafallen",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Släpp av",
-      "description": "Kustfinal med Mirissa delfin- och valskådning, Galle Dutch Fort, ett sköldpaddskläckeri och en Bentota båtsafari innan avresa till ditt hotell eller flygplatsen."
+      "title": "Från Yala till Släpp av",
+      "description": "Kustfinal med Mirissa delfin- och valskådning, Galle Dutch Fort, ett sköldpaddskläckeri och en Bentota båtsafari innan avresa till ditt hotell eller flygplatsen.",
+      "highlights": [
+        "Delfin och valskådning i Mirissa",
+        "Galle Dutch Fort",
+        "Sköldpaddskläckeri",
+        "Båtsafari i Bentota",
+        "Avlämning vid hotell / flygplats"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Båtsafari längs sydkusten",
+          "title": "Båtsafari i Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotell / flygplats"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kan resplanen anpassas?",
-      "answer": "Ja. Vi skräddarsyr tempo, hotell och upplevelser to till exempel genom att välja bytur eller elefantsafari på dag 1 to efter dina önskemål."
+      "answer": "Ja. Vi skräddarsyr tempo, hotell och upplevelser, till exempel genom att välja bytur eller elefantsafari på dag 1, efter dina önskemål."
     },
     {
       "question": "Är valskådning säsongsbetonad?",
       "answer": "Mirissa delfin- och valskådning är vanligtvis bäst från november till april. Utanför högsäsong föreslår vi andra kustnära alternativ."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flygplats"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Sigiriyaklippan på en privat femdagarsresa på Sri Lanka",
+    "title": "4 nätter 5 dagar"
+  },
+  "gallery": [
+    {},
+    {
+      "alt": "Resenärer vid Dambullas grottempel på väg till Kandy"
+    },
+    {
+      "alt": "Familj vid Nine Arch Bridge i Ella"
+    },
+    {
+      "alt": "Viltsafari i Yala nationalpark"
+    },
+    {
+      "alt": "Båtsafari på sydkusten nära Galle och Bentota",
+      "title": "Sydkusten"
+    },
+    {
+      "alt": "Gäster som badar en elefant i floden",
+      "title": "Elefantupplevelse"
+    },
+    {
+      "alt": "Elefanter som badar i en flod på Sri Lanka",
+      "title": "Elefanter vid floden"
+    },
+    {
+      "alt": "Familj på traktortur i en by på Sri Lanka",
+      "title": "Bytur"
+    },
+    {
+      "alt": "Gäster och guide som ler i en tuktuk",
+      "title": "Tuktukstunder"
+    }
+  ],
+  "location": {
+    "region": "Hela ön"
+  },
+  "images": [
+    {
+      "alt": "4 nätter 5 dagar",
+      "title": "4 nätter 5 dagar"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Förarens boende och måltider",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten",
+    "4 stjärnigt hotell med halvpension"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Kan resplanen anpassas?",
+      "answer": "Ja. Vi anpassar tempo, hotell och upplevelser efter dina önskemål, till exempel val mellan bytur och elefantsafari dag 1."
+    },
+    {
+      "question": "Är valskådning säsongsbunden?",
+      "answer": "Delfin och valskådning i Mirissa är oftast bäst från november till april. Utanför högsäsong föreslår vi andra aktiviteter vid kusten."
     }
   ]
 }

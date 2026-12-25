@@ -56,8 +56,82 @@
   "itinerary": [
     {
       "title": "Kandy: Kultur, Gärten, Tee & Elefanten",
-      "description": "Morgendliche Hotelabholung, dann eine private Runde: Pinnawala oder Elefantenpark, Gewürzgarten, Teeplantage und Fabrik, Botanischer Garten Peradeniya, Zahntempel oder Nelligala sowie Batik- und Sariwerkstatt. Abends Rückfahrt zum Hotel."
+      "description": "Morgendliche Hotelabholung, dann eine private Runde: Pinnawala oder Elefantenpark, Gewürzgarten, Teeplantage und Fabrik, Botanischer Garten Peradeniya, Zahntempel oder Nelligala sowie Batik- und Sariwerkstatt. Abends Rückfahrt zum Hotel.",
+      "highlights": [
+        "Zahntempel oder Nelligala Tempel",
+        "Königlicher Botanischer Garten Peradeniya",
+        "Besuch von Teeplantage und Teefabrik",
+        "Elefantenwaisenhaus Pinnawala oder Aktivität im Elefantenpark",
+        "Ceylon Ayurveda Kräuter und Gewürzgarten",
+        "Ceylon Batik und Sari Manufaktur"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Tempel der Zahnreliquie in Kandy",
+          "title": "Zahntempel"
+        }
+      ],
+      "optionalActivities": [
+        "Optional: Nelligala Tempel statt Zahntempel",
+        "Optional: Aktivität im Elefantenpark statt Pinnawala"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Kandy",
+    "Peradeniya",
+    "Pinnawala",
+    "Zentralprovinz"
+  ],
+  "heroImage": {
+    "alt": "Tempel der Zahnreliquie in Kandy auf einer privaten Tagestour",
+    "title": "Kandy Tagestour"
+  },
+  "gallery": [
+    {
+      "alt": "Zeremonielle Prozession am Zahntempel in Kandy",
+      "title": "Zahntempel"
+    },
+    {
+      "alt": "Tempel der heiligen Zahnreliquie in Kandy, nachts beleuchtet",
+      "title": "Zahntempel bei Nacht"
+    },
+    {
+      "alt": "Gäste beim Besuch einer Teeplantage nahe Kandy",
+      "title": "Teeplantage und Teefabrik"
+    },
+    {
+      "alt": "Elefanten am Fluss bei Pinnawala",
+      "title": "Elefanten von Pinnawala"
+    },
+    {
+      "alt": "Gäste mit Elefanten in einem Park am Fluss",
+      "title": "Aktivität im Elefantenpark"
+    }
+  ],
+  "location": {
+    "region": "Zentralprovinz"
+  },
+  "images": [
+    {
+      "alt": "Tempel der Zahnreliquie in Kandy",
+      "title": "Kandy Tagestour"
+    }
+  ],
+  "includes": [
+    "Klimatisierter Privatwagen",
+    "Englischsprachiger professioneller Fahrer",
+    "Abholung und Rücktransfer",
+    "Kraftstoff und Parkgebühren",
+    "Service rund um die Uhr",
+    "Kostenloses Flaschenwasser"
+  ],
+  "excludes": [
+    "Eintrittsgelder",
+    "Mittagessen"
+  ]
 }

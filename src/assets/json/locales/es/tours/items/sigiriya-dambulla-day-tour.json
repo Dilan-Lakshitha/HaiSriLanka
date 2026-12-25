@@ -48,8 +48,75 @@
   "itinerary": [
     {
       "title": "Sigiriya, Dambulla y Habarana",
-      "description": "Recogida por la mañana y día privado: Roca del León de Sigiriya, Templo de las Cuevas de Dambulla y Buda Dorado, safari de aldea en Habarana y safari de elefantes en el eco parque. Regreso al hotel por la noche."
+      "description": "Recogida por la mañana y día privado: Roca del León de Sigiriya, Templo de las Cuevas de Dambulla y Buda Dorado, safari de aldea en Habarana y safari de elefantes en el eco parque. Regreso al hotel por la noche.",
+      "highlights": [
+        "Roca del León de Sigiriya, subida a la fortaleza",
+        "Templo de la cueva de Dambulla y Buda Dorado",
+        "Safari por la aldea de Habarana",
+        "Safari de elefantes en Habarana en el ecoparque"
+      ],
+      "location": {
+        "region": "Provincia Central"
+      },
+      "images": [
+        {
+          "alt": "Viajeros en el Templo Dorado de Dambulla"
+        }
+      ],
+      "optionalActivities": [
+        "Opcional: más tiempo en los jardines acuáticos de Sigiriya o una parada en un café de Habarana"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Sigiriya",
+    "Dambulla",
+    "Habarana",
+    "Provincia Central"
+  ],
+  "heroImage": {
+    "alt": "Fortaleza de la Roca del León de Sigiriya en una excursión al Triángulo Cultural",
+    "title": "Excursión de un día a Sigiriya"
+  },
+  "gallery": [
+    {
+      "alt": "Fortaleza de la Roca del León de Sigiriya sobre la selva"
+    },
+    {
+      "alt": "Viajeros en el Templo Dorado de Dambulla y su enorme estatua de Buda",
+      "title": "Templo de la cueva de Dambulla y Buda Dorado"
+    },
+    {
+      "alt": "Viajeros con guía en el templo de la cueva de Dambulla",
+      "title": "Templo de la cueva de Dambulla"
+    },
+    {
+      "alt": "Safari por la aldea de Habarana en carreta de bueyes tradicional",
+      "title": "Safari por la aldea de Habarana"
+    },
+    {
+      "alt": "Elefantes salvajes en un safari en el ecoparque de Habarana"
+    }
+  ],
+  "location": {
+    "region": "Provincia Central"
+  },
+  "images": [
+    {
+      "title": "Excursión de un día a Sigiriya y Dambulla"
+    }
+  ],
+  "includes": [
+    "Vehículo privado con aire acondicionado",
+    "Conductor profesional de habla inglesa",
+    "Recogida y traslado de regreso",
+    "Combustible y aparcamiento",
+    "Servicio las 24 horas",
+    "Agua embotellada gratuita"
+  ],
+  "excludes": [
+    "Entradas",
+    "Almuerzo"
+  ]
 }

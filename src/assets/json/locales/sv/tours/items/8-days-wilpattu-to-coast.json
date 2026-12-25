@@ -9,20 +9,20 @@
   "travelStyle": "Vilda djur och växter",
   "highlights": [
     {
-      "title": "Wilpattu and Kaudulla safaris",
-      "description": "Quieter lake forest jeep days for leopards and elephants, then Cultural Triangle wildlife at Kaudulla."
+      "title": "Safarier i Wilpattu och Kaudulla",
+      "description": "Lugnare jeepdagar bland sjöar och skogar för leoparder och elefanter, sedan Kulturtriangelns djurliv i Kaudulla."
     },
     {
-      "title": "Sigiriya, Pidurangala and Dambulla",
-      "description": "Rock climbs and golden cave temples with village time around Habarana and Sigiriya."
+      "title": "Sigiriya, Pidurangala och Dambulla",
+      "description": "Klippbestigningar och gyllene grottempel med tid i byarna kring Habarana och Sigiriya."
     },
     {
-      "title": "Kandy, tea hills and Ella",
-      "description": "Sacred temple culture, highland tea, Nine Arches, Little Adam’s Peak, and Ravana Falls."
+      "title": "Kandy, tekullar och Ella",
+      "description": "Helig tempelkultur, te från höglandet, Nine Arches, Little Adam’s Peak och Ravanafallen."
     },
     {
-      "title": "Mirissa, turtles and Galle Fort",
-      "description": "Whales or turtles, kayaking, then a south coast close at Galle Fort and Madu River."
+      "title": "Mirissa, sköldpaddor och Galle Fort",
+      "description": "Valar eller sköldpaddor, kajak och sedan en avslutning på sydkusten vid Galle Fort och Madufloden."
     }
   ],
   "included": [
@@ -45,36 +45,172 @@
   },
   "itinerary": [
     {
-      "title": "Flygplats/hotell to Wilpattu to Sigiriya",
-      "description": "Välkommen till Sri Lanka. Efter upphämtning från flygplatsen eller ditt hotell, resa till Wilpattu National Park - öns största och äldsta naturreservat, känd för sina naturliga sjöar (villus). Njut av en jeepsafari med chanser att upptäcka leoparder, elefanter, sengångsbjörnar, rådjur, krokodiler och ett rikt fågelliv i en fridfull, mindre trång park. Fortsätt till Sigiriya för över natten."
+      "title": "Flygplats/hotell → Wilpattu → Sigiriya",
+      "description": "Välkommen till Sri Lanka. Efter upphämtning från flygplatsen eller ditt hotell, resa till Wilpattu National Park - öns största och äldsta naturreservat, känd för sina naturliga sjöar (villus). Njut av en jeepsafari med chanser att upptäcka leoparder, elefanter, sengångsbjörnar, rådjur, krokodiler och ett rikt fågelliv i en fridfull, mindre trång park. Fortsätt till Sigiriya för över natten.",
+      "highlights": [
+        "Jeepsafari i Wilpattu nationalpark",
+        "Djurliv bland villus och djungellandskap"
+      ],
+      "location": {
+        "region": "Nordvästra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Viltsafari i en nationalpark på Sri Lanka"
+        }
+      ],
+      "accommodation": "Hotell i Sigiriya",
+      "locations": [
+        "Flygplats / hotell",
+        "Wilpattu",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya och Habarana",
-      "description": "Upplev bylivet i Hiriwadunna nära Habarana - en naturskön promenad förbi lerhus och risfält, en sjöbåttur och valfri traditionell matlagning. Vandra Pidurangala Rock för panoramautsikt över Sigiriya fästningen. Besök UNESCO Dambulla Cave Temple med antika väggmålningar och Buddha statyer, varva sedan av med Ayurveda på Athreya Spa i Sigiriya."
+      "description": "Upplev bylivet i Hiriwadunna nära Habarana - en naturskön promenad förbi lerhus och risfält, en sjöbåttur och valfri traditionell matlagning. Vandra Pidurangala Rock för panoramautsikt över Sigiriya fästningen. Besök UNESCO Dambulla Cave Temple med antika väggmålningar och Buddha statyer, varva sedan av med Ayurveda på Athreya Spa i Sigiriya.",
+      "highlights": [
+        "Bytur och båttur i Habarana / Hiriwadunna",
+        "Vandring upp på Pidurangalaklippan",
+        "Dambullas grottempel",
+        "Athreya ayurvedaspa"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Bytur nära Habarana",
+          "title": "Bytur"
+        }
+      ],
+      "accommodation": "Hotell i Sigiriya"
     },
     {
       "title": "Sigiriya",
-      "description": "Jeepsafari på morgonen i Kaudulla National Park för vilda elefantflockar runt reservoaren, plus rådjur, apor och fågelliv. Bestig sedan Sigiriya Lion Rock - UNESCOs citadell med fresker, spegelväggen, Lion's Paw Terrace och topputsikt över de gamla vattenträdgårdarna."
+      "description": "Jeepsafari på morgonen i Kaudulla National Park för vilda elefantflockar runt reservoaren, plus rådjur, apor och fågelliv. Bestig sedan Sigiriya Lion Rock - UNESCOs citadell med fresker, spegelväggen, Lion's Paw Terrace och topputsikt över de gamla vattenträdgårdarna.",
+      "highlights": [
+        "Safari i Kaudulla nationalpark",
+        "Sigiriya Lion Rock Fortress"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Gäster nära klippfästningen Sigiriya"
+        }
+      ],
+      "accommodation": "Hotell i Sigiriya"
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Res mot kullens huvudstad via Matales ört- och kryddträdgård. I Kandy besök Temple of the Sacred Tooth Relic, njut av en Kandyan kulturell dansshow på Kandy Lake Club, pausa vid Kandy Lake / utsiktspunkt och utforska Natural Gems and Gemmological Museum."
+      "title": "Från Sigiriya till Kandy",
+      "description": "Res mot kullens huvudstad via Matales ört- och kryddträdgård. I Kandy besök Temple of the Sacred Tooth Relic, njut av en Kandyan kulturell dansshow på Kandy Lake Club, pausa vid Kandy Lake / utsiktspunkt och utforska Natural Gems and Gemmological Museum.",
+      "highlights": [
+        "Matales ört och kryddträdgård",
+        "Templet för den heliga tandreliken",
+        "Kulturföreställning på Kandy Lake Club",
+        "Kandysjön och utsiktsplats",
+        "Gemmologiskt museum"
+      ],
+      "location": {
+        "region": "Centralprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Kulturella stopp på vägen till Kandy",
+          "title": "Kultur i Kandy"
+        }
+      ],
+      "accommodation": "Hotell i Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Klättra upp i höglandet via Ambuluwawa Tower för 360° bergsutsikt, stanna vid Ramboda Falls och besök ett tecenter/trädgård (Damro Labookellie / Blue Field) för att se Ceylon teproduktionen och smaka på en fräsch kopp innan du fortsätter till Ella."
+      "title": "Från Kandy till Ella",
+      "description": "Klättra upp i höglandet via Ambuluwawa Tower för 360° bergsutsikt, stanna vid Ramboda Falls och besök ett tecenter/trädgård (Damro Labookellie / Blue Field) för att se Ceylon teproduktionen och smaka på en fräsch kopp innan du fortsätter till Ella.",
+      "highlights": [
+        "Ambuluwawa Tower",
+        "Rambodafallet",
+        "Besök på teplantage och tefabrik"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Teplantager i Sri Lankas bergsområde",
+          "title": "Teodlingarna"
+        }
+      ],
+      "accommodation": "Hotell i Ella"
     },
     {
       "title": "Ella",
-      "description": "En hel Ella dag: besök den ikoniska Nine Arches Bridge, vandra Little Adam's Peak för utsikt över Ella Gap, stanna till vid Ravana Falls och njut av en naturskön tågresa genom tegårdar och dimmiga berg."
+      "description": "En hel Ella dag: besök den ikoniska Nine Arches Bridge, vandra Little Adam's Peak för utsikt över Ella Gap, stanna till vid Ravana Falls och njut av en naturskön tågresa genom tegårdar och dimmiga berg.",
+      "highlights": [
+        "Niobågarsbron",
+        "Little Adam’s Peak",
+        "Ravanafallen",
+        "Natursköna tågresan till Ella"
+      ],
+      "location": {
+        "region": "Uvaprovinsen"
+      },
+      "images": [
+        {
+          "alt": "Familj vid Nine Arch Bridge i Ella",
+          "title": "Niobågarsbron"
+        }
+      ],
+      "accommodation": "Hotell i Ella",
+      "locations": [
+        "Ella",
+        "Nine Arches",
+        "Ravanafallen"
+      ]
     },
     {
-      "title": "Ella to Mirissa to Yala",
-      "description": "Gå ner till sydkusten för Mirissas val- och delfinskådning, observera havssköldpaddor vid Turtle Beach och njut av en kajaksafari på kvällen mot Kamburugamuwa när kusten blir gyllene. Övernattning nära Yala."
+      "title": "Ella → Mirissa → Yala",
+      "description": "Gå ner till sydkusten för Mirissas val- och delfinskådning, observera havssköldpaddor vid Turtle Beach och njut av en kajaksafari på kvällen mot Kamburugamuwa när kusten blir gyllene. Övernattning nära Yala.",
+      "highlights": [
+        "Val och delfinskådning i Mirissa",
+        "Sköldpaddsstranden i Mirissa",
+        "Kajaksafari på kvällen i Mirissa"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Sydkusten nära Mirissa",
+          "title": "Mirissas kust"
+        }
+      ],
+      "accommodation": "Hotell i Yala"
     },
     {
-      "title": "Yala to Strand/flygplats",
-      "description": "Flexibel final: utforska Galle Dutch Fort, njut av en Madu River mangrovebåtsafari i Balapitiya och besök Turtle Hatchery i Hikkaduwa. Avsluta med en valfri strandvistelse (Hikkaduwa, Bentota eller Kalutara) eller avresa till flygplatsen."
+      "title": "Yala → Strand/flygplats",
+      "description": "Flexibel final: utforska Galle Dutch Fort, njut av en Madu River mangrovebåtsafari i Balapitiya och besök Turtle Hatchery i Hikkaduwa. Avsluta med en valfri strandvistelse (Hikkaduwa, Bentota eller Kalutara) eller avresa till flygplatsen.",
+      "highlights": [
+        "Galle Dutch Fort",
+        "Båtsafari på Madufloden",
+        "Sköldpaddskläckeriet i Hikkaduwa",
+        "Strandvistelse eller avlämning vid flygplatsen (valfritt)"
+      ],
+      "location": {
+        "region": "Södra provinsen"
+      },
+      "images": [
+        {
+          "alt": "Båtsafari i Madufloden stil på sydvästkusten",
+          "title": "Safari på Madufloden"
+        }
+      ],
+      "locations": [
+        "Galle",
+        "Balapitiya",
+        "Hikkaduwa",
+        "Bentota / Kalutara / flygplats"
+      ]
     }
   ],
   "faqs": [
@@ -89,6 +225,92 @@
     {
       "question": "Kan resplanen anpassas?",
       "answer": "Ja. Vi skräddarsyr tempo, hotell och upplevelser efter dina önskemål."
+    }
+  ],
+  "route": [
+    {
+      "name": "Flygplats"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Sigiriya och djurliv på en privat åttadagarsresa på Sri Lanka",
+    "title": "8 dagar från Wilpattu till kusten"
+  },
+  "gallery": [
+    {
+      "alt": "Elefanter på safari i en nationalpark på Sri Lanka"
+    },
+    {
+      "alt": "Gäster nära Sigiriyaklippan"
+    },
+    {
+      "alt": "Bytur nära Habarana",
+      "title": "Bytur"
+    },
+    {
+      "alt": "Resenärer vid Dambullas grottempel"
+    },
+    {
+      "alt": "Familj vid Nine Arch Bridge i Ella"
+    },
+    {
+      "alt": "Båtsafari på sydvästkusten",
+      "title": "Madufloden / kusten"
+    },
+    {
+      "alt": "Elefanter i ett lankesiskt landskap",
+      "title": "Djurliv"
+    },
+    {
+      "alt": "Gäster på upptäcktsfärd med en lokal guide",
+      "title": "Lokala stunder"
+    },
+    {
+      "alt": "Skydd av havssköldpaddor på sydkusten",
+      "title": "Sköldpaddskläckeri"
+    }
+  ],
+  "location": {
+    "region": "Hela ön"
+  },
+  "images": [
+    {
+      "alt": "8 dagar från Wilpattu till kusten",
+      "title": "8 dagar från Wilpattu till kusten"
+    }
+  ],
+  "includes": [
+    "Privat bil med luftkonditionering",
+    "Professionell engelsktalande förare",
+    "Förarens boende och måltider",
+    "Upphämtning och avlämning",
+    "Bränsle och parkeringsavgifter",
+    "Service dygnet runt",
+    "Gratis flaskvatten",
+    "4 stjärnigt hotell med halvpension"
+  ],
+  "excludes": [
+    "Inträdesavgifter",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Kan jag välja var dag 8 slutar?",
+      "answer": "Ja. Efter stoppen på sydkusten kan du fortsätta till ett strandhotell i Hikkaduwa, Bentota eller Kalutara, eller åka direkt till flygplatsen, precis som du vill."
+    },
+    {
+      "question": "Är valskådning säsongsbunden?",
+      "answer": "Val och delfinskådning i Mirissa är oftast bäst från november till april. Utanför högsäsong föreslår vi sköldpaddsskådning, kajak eller andra aktiviteter vid kusten."
+    },
+    {
+      "question": "Kan resplanen anpassas?",
+      "answer": "Ja. Vi anpassar tempo, hotell och upplevelser efter dina önskemål."
     }
   ]
 }

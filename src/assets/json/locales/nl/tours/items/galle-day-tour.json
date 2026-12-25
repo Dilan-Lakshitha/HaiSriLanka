@@ -21,7 +21,7 @@
       "description": "Een rustige vaartocht door mangrovekanalen, met watervogels en andere rivierfauna."
     },
     {
-      "title": "Tsunami Memorial",
+      "title": "Tsunamimonument",
       "description": "Stop bij het memorial om te leren over de tsunami van 2004 en de impact op Sri Lanka."
     },
     {
@@ -48,13 +48,112 @@
   "itinerary": [
     {
       "title": "Zuidkust: schildpadden, Bentota, memorial en Galle Fort",
-      "description": "Ochtendophalen en rit naar het zuiden. Schildpaddenstation, boot op de Bentota, Tsunami Memorial en UNESCO Galle Dutch Fort voor terugkeer in de avond."
+      "description": "Ochtendophalen en rit naar het zuiden. Schildpaddenstation, boot op de Bentota, Tsunami Memorial en UNESCO Galle Dutch Fort voor terugkeer in de avond.",
+      "highlights": [
+        "Zeeschildpaddenkwekerij, bezoek over bescherming en schildpadsoorten",
+        "Boottocht op de Bentota rivier, mangroven en dieren",
+        "Tsunamimonument, geschiedenis van de tsunami van 2004",
+        "Nederlands fort van Galle, UNESCO wallen en uitzicht op zee"
+      ],
+      "location": {
+        "region": "Zuidelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Klokkentoren en wallen van Galle Fort",
+          "title": "Klokkentoren van Galle Fort"
+        }
+      ],
+      "locations": [
+        "Zeeschildpaddenkwekerij",
+        "Bentota rivier",
+        "Tsunamimonument",
+        "Galle Dutch Fort"
+      ],
+      "optionalActivities": [
+        "Optioneel: koffiestop in Galle Fort of extra tijd op de wallen"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Is dit een privétour?",
       "answer": "Ja. Alle Hai Sri Lanka dagtochten zijn privé voor uw groep."
+    }
+  ],
+  "destinations": [
+    "Galle",
+    "Galle Fort",
+    "Bentota",
+    "Zuidelijke Provincie"
+  ],
+  "route": [
+    {
+      "name": "Zeeschildpaddenkwekerij"
+    },
+    {
+      "name": "Bentota rivier"
+    },
+    {
+      "name": "Tsunamimonument"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Klokkentoren en wallen van Galle Fort tijdens een privé dagtour",
+    "title": "Dagtour Galle"
+  },
+  "gallery": [
+    {
+      "alt": "Historische stenen klokkentoren in Galle Fort met bezoekers op de wallen",
+      "title": "Klokkentoren van Galle Fort"
+    },
+    {
+      "alt": "Gasten bij de vuurtoren van Galle op de wallen van het Nederlandse fort bij zonsondergang",
+      "title": "Vuurtoren van Galle"
+    },
+    {
+      "alt": "Interieur van de Nederlands Hervormde Kerk in Galle Fort",
+      "title": "Nederlands Hervormde Kerk"
+    },
+    {
+      "alt": "Historische Nederlandse grafstenen in de Groote Kerk in Galle Fort",
+      "title": "Grafstenen van de Hollandse kerk"
+    },
+    {
+      "alt": "Zeeschildpadden in een kwekerij aan de zuidkust",
+      "title": "Zeeschildpaddenkwekerij"
+    },
+    {
+      "alt": "Boottocht door de mangroven van de zuidkust",
+      "title": "Boottocht op de Bentota rivier"
+    }
+  ],
+  "location": {
+    "region": "Zuidelijke Provincie"
+  },
+  "images": [
+    {
+      "alt": "Klokkentoren en wallen van Galle Fort",
+      "title": "Dagtour Galle"
+    }
+  ],
+  "includes": [
+    "Privévoertuig met airconditioning",
+    "Professionele Engelstalige chauffeur",
+    "Ophalen en terugbrengen",
+    "Brandstof en parkeerkosten",
+    "24 uursservice",
+    "Gratis flessenwater"
+  ],
+  "excludes": [
+    "Toegangsprijzen",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Is dit een privétour?",
+      "answer": "Ja. Alle dagtours van Hai Sri Lanka zijn privé voor uw groep."
     }
   ]
 }

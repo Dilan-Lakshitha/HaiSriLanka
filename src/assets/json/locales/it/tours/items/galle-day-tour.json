@@ -48,13 +48,112 @@
   "itinerary": [
     {
       "title": "Costa sud: tartarughe, Bentota, memoriale e Forte di Galle",
-      "description": "Ritiro al mattino e trasferimento a sud. Nursery di tartarughe, battello sul Bentota, Memoriale dello tsunami e Forte olandese UNESCO di Galle prima del ritorno serale."
+      "description": "Ritiro al mattino e trasferimento a sud. Nursery di tartarughe, battello sul Bentota, Memoriale dello tsunami e Forte olandese UNESCO di Galle prima del ritorno serale.",
+      "highlights": [
+        "Centro di schiusa delle tartarughe marine, visita di tutela e specie di tartarughe",
+        "Giro in barca sul fiume Bentota, mangrovie e fauna",
+        "Memoriale dello tsunami, storia dello tsunami del 2004",
+        "Forte olandese di Galle, bastioni UNESCO e vista sull’oceano"
+      ],
+      "location": {
+        "region": "Provincia Meridionale"
+      },
+      "images": [
+        {
+          "alt": "Torre dell’orologio e bastioni del forte di Galle",
+          "title": "Torre dell’orologio del forte di Galle"
+        }
+      ],
+      "locations": [
+        "Centro di schiusa delle tartarughe marine",
+        "Fiume Bentota",
+        "Memoriale dello tsunami",
+        "Galle Dutch Fort"
+      ],
+      "optionalActivities": [
+        "Facoltativo: sosta in un caffè nel forte di Galle o più tempo sui bastioni"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "È un tour privato?",
-      "answer": "SÌ. Tutti i tour giornalieri di Hai Sri Lanka sono privati ​​per il tuo gruppo."
+      "answer": "SÌ. Tutti i tour giornalieri di Hai Sri Lanka sono privati per il tuo gruppo."
+    }
+  ],
+  "destinations": [
+    "Galle",
+    "Galle Fort",
+    "Bentota",
+    "Provincia Meridionale"
+  ],
+  "route": [
+    {
+      "name": "Centro di schiusa delle tartarughe marine"
+    },
+    {
+      "name": "Fiume Bentota"
+    },
+    {
+      "name": "Memoriale dello tsunami"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Torre dell’orologio e bastioni del forte di Galle in un tour privato giornaliero",
+    "title": "Escursione di un giorno a Galle"
+  },
+  "gallery": [
+    {
+      "alt": "Storica torre dell’orologio in pietra del forte di Galle con visitatori sui bastioni",
+      "title": "Torre dell’orologio del forte di Galle"
+    },
+    {
+      "alt": "Ospiti al faro di Galle sui bastioni del forte olandese al tramonto",
+      "title": "Faro di Galle"
+    },
+    {
+      "alt": "Interno della chiesa riformata olandese del forte di Galle",
+      "title": "Chiesa riformata olandese"
+    },
+    {
+      "alt": "Antiche lapidi olandesi nella Groote Kerk del forte di Galle",
+      "title": "Lapidi della chiesa olandese"
+    },
+    {
+      "alt": "Tartarughe marine in un centro sulla costa sud",
+      "title": "Centro di schiusa delle tartarughe marine"
+    },
+    {
+      "alt": "Giro in barca tra le mangrovie della costa sud",
+      "title": "Giro in barca sul fiume Bentota"
+    }
+  ],
+  "location": {
+    "region": "Provincia Meridionale"
+  },
+  "images": [
+    {
+      "alt": "Torre dell’orologio e bastioni del forte di Galle",
+      "title": "Escursione di un giorno a Galle"
+    }
+  ],
+  "includes": [
+    "Veicolo privato con aria condizionata",
+    "Autista professionista di lingua inglese",
+    "Prelievo e riaccompagnamento",
+    "Carburante e parcheggi",
+    "Servizio 24 ore su 24",
+    "Acqua in bottiglia gratuita"
+  ],
+  "excludes": [
+    "Biglietti d’ingresso",
+    "Pranzo"
+  ],
+  "faq": [
+    {
+      "question": "È un tour privato?",
+      "answer": "Sì. Tutte le escursioni giornaliere di Hai Sri Lanka sono private per il vostro gruppo."
     }
   ]
 }

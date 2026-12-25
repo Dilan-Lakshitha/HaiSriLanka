@@ -1,7 +1,7 @@
 <section class="itinerary" aria-labelledby="itinerary-title" appReveal>
   <header class="itinerary__intro">
-    <p class="itinerary__eyebrow">Day by day</p>
-    <h2 id="itinerary-title">Itinerary</h2>
+    <p class="itinerary__eyebrow">{{ 'ui.dayByDay' | transloco }}</p>
+    <h2 id="itinerary-title">{{ 'ui.itinerary' | transloco }}</h2>
   </header>
 
   <ol class="itinerary__timeline">
@@ -17,18 +17,18 @@
         <article class="itinerary__card">
           <div class="itinerary__collapsed">
             <div class="itinerary__copy">
-              <p class="itinerary__day-label">Day {{ day.day }}</p>
+              <p class="itinerary__day-label">{{ 'ui.day' | transloco: { n: day.day } }}</p>
               <h3>{{ day.title }}</h3>
               <dl class="itinerary__meta">
                 @if (locationsLabel(day)) {
                   <div>
-                    <dt>Locations</dt>
+                    <dt>{{ 'ui.locations' | transloco }}</dt>
                     <dd>{{ locationsLabel(day) }}</dd>
                   </div>
                 }
                 @if (day.accommodation) {
                   <div>
-                    <dt>Accommodation</dt>
+                    <dt>{{ 'ui.accommodation' | transloco }}</dt>
                     <dd>{{ day.accommodation }}</dd>
                   </div>
                 }
@@ -62,7 +62,7 @@
               [attr.aria-expanded]="isExpanded(day.day)"
               (click)="toggle(day.day)"
             >
-              {{ isExpanded(day.day) ? 'Collapse' : 'Expand' }}
+              {{ (isExpanded(day.day) ? 'ui.collapse' : 'ui.expand') | transloco }}
             </button>
           </div>
 
@@ -72,7 +72,7 @@
 
               @if (day.highlights?.length) {
                 <div>
-                  <h4>Highlights</h4>
+                  <h4>{{ 'ui.highlights' | transloco }}</h4>
                   <ul>
                     @for (item of day.highlights!; track item) {
                       <li>{{ item }}</li>
@@ -83,7 +83,7 @@
 
               @if (day.optionalActivities?.length) {
                 <div>
-                  <h4>Optional activities</h4>
+                  <h4>{{ 'ui.optional' | transloco }}</h4>
                   <ul>
                     @for (item of day.optionalActivities!; track item) {
                       <li>{{ item }}</li>

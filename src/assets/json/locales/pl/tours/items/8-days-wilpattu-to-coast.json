@@ -2,27 +2,27 @@
   "title": "8-dniowy Wilpattu na wybrzeże z 4 gwiazdkowymi hotelami i prywatnym transportem",
   "seoTitle": "8-dniowy Wilpattu na wybrzeże z 4 gwiazdkowymi hotelami i prywatnym transportem | Hai Sri Lanka",
   "metaDescription": "Prywatna 8-dniowa wycieczka po Sri Lance: safari Wilpattu, Sigiriya, słonie Kaudulla, Kandy, wzgórza Ella, Mirissa, Fort Galle i plaże południowego wybrzeża.",
-  "shortDescription": "Wilpattu na południowe wybrzeże w osiem dni to dzika przyroda, kultura i plaża z pobytami 4 gwiazdkowymi i prywatnym transportem.",
-  "overview": "Ośmiodniowa prywatna podróż rozpoczynająca się od dzikich jezior Wilpattu to spokojniejszego krajobrazu safari słynącego z lampartów i bogatej różnorodności biologicznej to następnie do Sigiriya, życia w wiosce Habarana, słoni Kaudulla i przestoju w Ajurwedzie.\nKontynuuj podróż do świętej świątyni w Kandy i pokazów kulturalnych, wspinaj się przez Ambuluwawę i krainę herbaty do Ella, aby zobaczyć Dziewięć Łuków i Mały Szczyt Adama, a następnie Mirissa, aby zobaczyć wieloryby, żółwie i pływać kajakiem. Zakończ elastycznie w Forcie Galle, rzece Madu i wybranym przez Ciebie noclegu na plaży lub na lotnisku.",
-  "description": "Ośmiodniowa prywatna podróż rozpoczynająca się od dzikich jezior Wilpattu to spokojniejszego krajobrazu safari słynącego z lampartów i bogatej różnorodności biologicznej to następnie do Sigiriya, życia w wiosce Habarana, słoni Kaudulla i przestoju w Ajurwedzie.\nKontynuuj podróż do świętej świątyni w Kandy i pokazów kulturalnych, wspinaj się przez Ambuluwawę i krainę herbaty do Ella, aby zobaczyć Dziewięć Łuków i Mały Szczyt Adama, a następnie Mirissa, aby zobaczyć wieloryby, żółwie i pływać kajakiem. Zakończ elastycznie w Forcie Galle, rzece Madu i wybranym przez Ciebie noclegu na plaży lub na lotnisku.",
+  "shortDescription": "Wilpattu na południowe wybrzeże w osiem dni: dzika przyroda, kultura i plaża z pobytami 4 gwiazdkowymi i prywatnym transportem.",
+  "overview": "Ośmiodniowa prywatna podróż rozpoczynająca się od dzikich jezior Wilpattu, spokojniejszego krajobrazu safari słynącego z lampartów i bogatej różnorodności biologicznej, a następnie do Sigiriya, życia w wiosce Habarana, słoni Kaudulla i przestoju w Ajurwedzie.\nKontynuuj podróż do świętej świątyni w Kandy i pokazów kulturalnych, wspinaj się przez Ambuluwawę i krainę herbaty do Ella, aby zobaczyć Dziewięć Łuków i Mały Szczyt Adama, a następnie Mirissa, aby zobaczyć wieloryby, żółwie i pływać kajakiem. Zakończ elastycznie w Forcie Galle, rzece Madu i wybranym przez Ciebie noclegu na plaży lub na lotnisku.",
+  "description": "Ośmiodniowa prywatna podróż rozpoczynająca się od dzikich jezior Wilpattu, spokojniejszego krajobrazu safari słynącego z lampartów i bogatej różnorodności biologicznej, a następnie do Sigiriya, życia w wiosce Habarana, słoni Kaudulla i przestoju w Ajurwedzie.\nKontynuuj podróż do świętej świątyni w Kandy i pokazów kulturalnych, wspinaj się przez Ambuluwawę i krainę herbaty do Ella, aby zobaczyć Dziewięć Łuków i Mały Szczyt Adama, a następnie Mirissa, aby zobaczyć wieloryby, żółwie i pływać kajakiem. Zakończ elastycznie w Forcie Galle, rzece Madu i wybranym przez Ciebie noclegu na plaży lub na lotnisku.",
   "duration": "8 dni / 7 nocy",
   "travelStyle": "Dzika przyroda",
   "highlights": [
     {
-      "title": "Wilpattu and Kaudulla safaris",
-      "description": "Quieter lake forest jeep days for leopards and elephants, then Cultural Triangle wildlife at Kaudulla."
+      "title": "Safari w Wilpattu i Kaudulli",
+      "description": "Spokojniejsze dni w jeepie wśród jezior i lasów z lampartami i słoniami, a potem przyroda Trójkąta Kulturowego w Kaudulli."
     },
     {
-      "title": "Sigiriya, Pidurangala and Dambulla",
-      "description": "Rock climbs and golden cave temples with village time around Habarana and Sigiriya."
+      "title": "Sigiriya, Pidurangala i Dambulla",
+      "description": "Wspinaczki na skały i złote świątynie w jaskiniach oraz czas w wiosce wokół Habarany i Sigiriyi."
     },
     {
-      "title": "Kandy, tea hills and Ella",
-      "description": "Sacred temple culture, highland tea, Nine Arches, Little Adam’s Peak, and Ravana Falls."
+      "title": "Kandy, herbaciane wzgórza i Ella",
+      "description": "Kultura świętych świątyń, herbata z wyżyn, Nine Arches, Little Adam’s Peak i wodospad Ravana."
     },
     {
-      "title": "Mirissa, turtles and Galle Fort",
-      "description": "Whales or turtles, kayaking, then a south coast close at Galle Fort and Madu River."
+      "title": "Mirissa, żółwie i fort Galle",
+      "description": "Wieloryby lub żółwie, kajaki, a na koniec południowe wybrzeże z fortem Galle i rzeką Madu."
     }
   ],
   "included": [
@@ -45,42 +45,178 @@
   },
   "itinerary": [
     {
-      "title": "Lotnisko/Hotel to Wilpattu to Sigiriya",
-      "description": "Witamy na Sri Lance. Po odbiorze z lotniska lub hotelu udaj się do Parku Narodowego Wilpattu to największego i najstarszego rezerwatu dzikiej przyrody na wyspie, słynącego z naturalnych jezior (kosmków). Wybierz się na safari jeepem z szansą na zobaczenie lampartów, słoni, leniwców, jeleni, krokodyli i bogatego ptactwa w spokojnym, mniej zatłoczonym parku. Dalszy nocleg w drodze do Sigiriya."
+      "title": "Lotnisko/Hotel → Wilpattu → Sigiriya",
+      "description": "Witamy na Sri Lance. Po odbiorze z lotniska lub hotelu udaj się do Parku Narodowego Wilpattu, największego i najstarszego rezerwatu dzikiej przyrody na wyspie, słynącego z naturalnych jezior (kosmków). Wybierz się na safari jeepem z szansą na zobaczenie lampartów, słoni, leniwców, jeleni, krokodyli i bogatego ptactwa w spokojnym, mniej zatłoczonym parku. Dalszy nocleg w drodze do Sigiriya.",
+      "highlights": [
+        "Safari jeepem w Parku Narodowym Wilpattu",
+        "Dzika przyroda wśród villu i dżungli"
+      ],
+      "location": {
+        "region": "Prowincja Północno Zachodnia"
+      },
+      "images": [
+        {
+          "alt": "Safari przyrodnicze w parku narodowym na Sri Lance"
+        }
+      ],
+      "accommodation": "Hotel w Sigiriyi",
+      "locations": [
+        "Lotnisko / hotel",
+        "Wilpattu",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya i Habarana",
-      "description": "Poznaj życie w wiosce Hiriwadunna w pobliżu Habarana, malowniczy spacer obok glinianych domów i pól ryżowych, rejs łodzią po jeziorze i opcjonalnie tradycyjna kuchnia. Wejdź na skałę Pidurangala, skąd roztacza się panoramiczny widok na twierdzę Sigiriya. Odwiedź wpisaną na Listę Światowego Dziedzictwa UNESCO świątynię w jaskini Dambulla ze starożytnymi malowidłami ściennymi i posągami Buddy, a następnie zrelaksuj się w Ajurwedzie w Athreya Spa w Sigiriya."
+      "description": "Poznaj życie w wiosce Hiriwadunna w pobliżu Habarana, malowniczy spacer obok glinianych domów i pól ryżowych, rejs łodzią po jeziorze i opcjonalnie tradycyjna kuchnia. Wejdź na skałę Pidurangala, skąd roztacza się panoramiczny widok na twierdzę Sigiriya. Odwiedź wpisaną na Listę Światowego Dziedzictwa UNESCO świątynię w jaskini Dambulla ze starożytnymi malowidłami ściennymi i posągami Buddy, a następnie zrelaksuj się w Ajurwedzie w Athreya Spa w Sigiriya.",
+      "highlights": [
+        "Wizyta w wiosce i rejs łodzią w Habaranie / Hiriwadunnie",
+        "Wędrówka na skałę Pidurangala",
+        "Świątynia w jaskiniach Dambulla",
+        "Ajurwedyjskie spa Athreya"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Wycieczka po wiosce koło Habarany",
+          "title": "Wycieczka po wiosce"
+        }
+      ],
+      "accommodation": "Hotel w Sigiriyi"
     },
     {
       "title": "Sigirija",
-      "description": "Poranne safari jeepem w Parku Narodowym Kaudulla, podczas którego można zobaczyć stada dzikich słoni wokół zbiornika, jelenie, małpy i ptaki. Następnie wejdź na Sigiriya Lion Rock to cytadelę UNESCO z freskami, Lustrzaną Ścianą, Tarasem Lwiej Łapy i widokami ze szczytu na starożytne ogrody wodne."
+      "description": "Poranne safari jeepem w Parku Narodowym Kaudulla, podczas którego można zobaczyć stada dzikich słoni wokół zbiornika, jelenie, małpy i ptaki. Następnie wejdź na Sigiriya Lion Rock, cytadelę UNESCO z freskami, Lustrzaną Ścianą, Tarasem Lwiej Łapy i widokami ze szczytu na starożytne ogrody wodne.",
+      "highlights": [
+        "Safari w Parku Narodowym Kaudulla",
+        "Sigiriya Lion Rock Fortress"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Goście przy skalnej twierdzy Sigiriya"
+        }
+      ],
+      "accommodation": "Hotel w Sigiriyi"
     },
     {
-      "title": "Sigiriya to Kandy",
-      "description": "Udaj się w stronę stolicy wzgórza przez ogród ziół i przypraw Matale. W Kandy odwiedź Świątynię Najświętszego Zęba, weź udział w pokazie tańca kulturalnego Kandy w Kandy Lake Club, zatrzymaj się nad jeziorem Kandy / punktem widokowym i zwiedzaj Naturalne Klejnoty i Muzeum Gemmologiczne."
+      "title": "Sigiriya → Kandy",
+      "description": "Udaj się w stronę stolicy wzgórza przez ogród ziół i przypraw Matale. W Kandy odwiedź Świątynię Najświętszego Zęba, weź udział w pokazie tańca kulturalnego Kandy w Kandy Lake Club, zatrzymaj się nad jeziorem Kandy / punktem widokowym i zwiedzaj Naturalne Klejnoty i Muzeum Gemmologiczne.",
+      "highlights": [
+        "Ogród ziół i przypraw w Matale",
+        "Świątynia Świętego Zęba Buddy",
+        "Pokaz kulturalny w Kandy Lake Club",
+        "Jezioro Kandy i punkt widokowy",
+        "Muzeum gemmologiczne"
+      ],
+      "location": {
+        "region": "Prowincja Centralna"
+      },
+      "images": [
+        {
+          "alt": "Kulturalne przystanki w drodze do Kandy",
+          "title": "Kultura Kandy"
+        }
+      ],
+      "accommodation": "Hotel w Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "Wejdź na wyżyny przez wieżę Ambuluwawa, aby podziwiać 360° widoki na góry, zatrzymaj się przy wodospadzie Ramboda i odwiedź herbaciarnię/ogród (Damro Labookellie / Blue Field), aby zobaczyć produkcję herbaty cejlońskiej i skosztować świeżej filiżanki przed udaniem się do Elli."
+      "title": "Kandy → Ella",
+      "description": "Wejdź na wyżyny przez wieżę Ambuluwawa, aby podziwiać 360° widoki na góry, zatrzymaj się przy wodospadzie Ramboda i odwiedź herbaciarnię/ogród (Damro Labookellie / Blue Field), aby zobaczyć produkcję herbaty cejlońskiej i skosztować świeżej filiżanki przed udaniem się do Elli.",
+      "highlights": [
+        "Ambuluwawa Tower",
+        "Wodospad Ramboda",
+        "Wizyta na plantacji i w fabryce herbaty"
+      ],
+      "location": {
+        "region": "Prowincja Uva"
+      },
+      "images": [
+        {
+          "alt": "Plantacje herbaty w górach Sri Lanki",
+          "title": "Kraina herbaty"
+        }
+      ],
+      "accommodation": "Hotel w Elli"
     },
     {
       "title": "Ela",
-      "description": "Cały dzień w Elli: odwiedź kultowy most Dziewięciu Łuków, wejdź na Mały Szczyt Adama, aby podziwiać widoki na Ella Gap, zatrzymaj się przy wodospadzie Ravana i ciesz się malowniczą przejażdżką pociągiem po wzgórzach przez plantacje herbaty i mgliste góry."
+      "description": "Cały dzień w Elli: odwiedź kultowy most Dziewięciu Łuków, wejdź na Mały Szczyt Adama, aby podziwiać widoki na Ella Gap, zatrzymaj się przy wodospadzie Ravana i ciesz się malowniczą przejażdżką pociągiem po wzgórzach przez plantacje herbaty i mgliste góry.",
+      "highlights": [
+        "Most Dziewięciu Łuków",
+        "Little Adam’s Peak",
+        "Wodospad Ravana",
+        "Malownicza podróż pociągiem do Elli"
+      ],
+      "location": {
+        "region": "Prowincja Uva"
+      },
+      "images": [
+        {
+          "alt": "Rodzina przy Nine Arch Bridge w Elli",
+          "title": "Most Dziewięciu Łuków"
+        }
+      ],
+      "accommodation": "Hotel w Elli",
+      "locations": [
+        "Ella",
+        "Nine Arches",
+        "Wodospad Ravana"
+      ]
     },
     {
-      "title": "Ella to Mirisa to Yala",
-      "description": "Zejdź na południowe wybrzeże, aby obserwować wieloryby i delfiny w Mirissie, obserwować żółwie morskie w Turtle Beach i wziąć udział w wieczornym safari kajakowym w kierunku Kamburugamuwa, gdy linia brzegowa nabiera złotego koloru. Nocleg w pobliżu Yala."
+      "title": "Ella → Mirisa → Yala",
+      "description": "Zejdź na południowe wybrzeże, aby obserwować wieloryby i delfiny w Mirissie, obserwować żółwie morskie w Turtle Beach i wziąć udział w wieczornym safari kajakowym w kierunku Kamburugamuwa, gdy linia brzegowa nabiera złotego koloru. Nocleg w pobliżu Yala.",
+      "highlights": [
+        "Obserwacja wielorybów i delfinów w Mirissie",
+        "Plaża żółwi w Mirissie",
+        "Wieczorne safari kajakiem w Mirissie"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Południowe wybrzeże koło Mirissy",
+          "title": "Wybrzeże Mirissy"
+        }
+      ],
+      "accommodation": "Hotel w Yala"
     },
     {
-      "title": "Yala to Plaża/Lotnisko",
-      "description": "Elastyczny finał: zwiedzaj holenderski fort Galle, wybierz się na safari łodzią namorzynową po rzece Madu w Balapitiya i odwiedź wylęgarnię żółwi w Hikkaduwa. Zakończ wybranym pobytem na plaży (Hikkaduwa, Bentota lub Kalutara) lub transferem na lotnisko."
+      "title": "Yala → Plaża/Lotnisko",
+      "description": "Elastyczny finał: zwiedzaj holenderski fort Galle, wybierz się na safari łodzią namorzynową po rzece Madu w Balapitiya i odwiedź wylęgarnię żółwi w Hikkaduwa. Zakończ wybranym pobytem na plaży (Hikkaduwa, Bentota lub Kalutara) lub transferem na lotnisko.",
+      "highlights": [
+        "Galle Dutch Fort",
+        "Safari łodzią po rzece Madu",
+        "Wylęgarnia żółwi w Hikkaduwie",
+        "Pobyt na plaży lub transfer na lotnisko (do wyboru)"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Safari łodzią w stylu rzeki Madu na południowo zachodnim wybrzeżu",
+          "title": "Safari po rzece Madu"
+        }
+      ],
+      "locations": [
+        "Galle",
+        "Balapitiya",
+        "Hikkaduwa",
+        "Bentota / Kalutara / lotnisko"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Czy mogę wybrać, gdzie zakończy się Dzień 8?",
-      "answer": "Tak. Po przystankach na południowym wybrzeżu możesz kontynuować podróż do hotelu przy plaży w Hikkaduwa, Bentota lub Kalutara lub udać się bezpośrednio na lotnisko to w zależności od preferencji."
+      "answer": "Tak. Po przystankach na południowym wybrzeżu możesz kontynuować podróż do hotelu przy plaży w Hikkaduwa, Bentota lub Kalutara lub udać się bezpośrednio na lotnisko, w zależności od preferencji."
     },
     {
       "question": "Czy obserwowanie wielorybów jest sezonowe?",
@@ -89,6 +225,92 @@
     {
       "question": "Czy plan podróży można dostosować?",
       "answer": "Tak. Dostosowujemy tempo, hotele i doświadczenia do Twoich preferencji."
+    }
+  ],
+  "route": [
+    {
+      "name": "Lotnisko"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Sigiriya i przyroda podczas ośmiodniowej prywatnej podróży po Sri Lance",
+    "title": "8 dni od Wilpattu po wybrzeże"
+  },
+  "gallery": [
+    {
+      "alt": "Słonie na safari w parku narodowym na Sri Lance"
+    },
+    {
+      "alt": "Goście przy skale Sigiriya"
+    },
+    {
+      "alt": "Wycieczka po wiosce koło Habarany",
+      "title": "Wycieczka po wiosce"
+    },
+    {
+      "alt": "Podróżni przy świątyni w jaskiniach Dambulla"
+    },
+    {
+      "alt": "Rodzina przy Nine Arch Bridge w Elli"
+    },
+    {
+      "alt": "Safari łodzią na południowo zachodnim wybrzeżu",
+      "title": "Rzeka Madu / wybrzeże"
+    },
+    {
+      "alt": "Słonie w krajobrazie Sri Lanki",
+      "title": "Dzika przyroda"
+    },
+    {
+      "alt": "Goście zwiedzają z lokalnym przewodnikiem",
+      "title": "Lokalne chwile"
+    },
+    {
+      "alt": "Ochrona żółwi morskich na południowym wybrzeżu",
+      "title": "Wylęgarnia żółwi"
+    }
+  ],
+  "location": {
+    "region": "Cała wyspa"
+  },
+  "images": [
+    {
+      "alt": "8 dni od Wilpattu po wybrzeże",
+      "title": "8 dni od Wilpattu po wybrzeże"
+    }
+  ],
+  "includes": [
+    "Prywatny klimatyzowany samochód",
+    "Profesjonalny kierowca mówiący po angielsku",
+    "Nocleg i wyżywienie kierowcy",
+    "Odbiór i odwiezienie",
+    "Paliwo i opłaty parkingowe",
+    "Obsługa całodobowa",
+    "Darmowa woda butelkowana",
+    "Hotel 4 gwiazdkowy z dwoma posiłkami dziennie"
+  ],
+  "excludes": [
+    "Opłaty za wstęp",
+    "Obiad"
+  ],
+  "faq": [
+    {
+      "question": "Czy mogę wybrać, gdzie kończy się dzień 8?",
+      "answer": "Tak. Po przystankach na południowym wybrzeżu możesz pojechać do hotelu przy plaży w Hikkaduwie, Bentocie lub Kalutarze albo prosto na lotnisko, jak wolisz."
+    },
+    {
+      "question": "Czy obserwacja wielorybów zależy od sezonu?",
+      "answer": "Obserwacja wielorybów i delfinów w Mirissie jest zwykle najlepsza od listopada do kwietnia. Poza sezonem proponujemy obserwację żółwi, kajaki lub inne atrakcje na wybrzeżu."
+    },
+    {
+      "question": "Czy można dostosować plan podróży?",
+      "answer": "Tak. Dopasowujemy tempo, hotele i atrakcje do Twoich preferencji."
     }
   ]
 }

@@ -48,13 +48,112 @@
   "itinerary": [
     {
       "title": "Costa sur: tortugas, Bentota, memorial y Fuerte de Galle",
-      "description": "Recogida por la mañana y viaje al sur. Criadero de tortugas, barco en el Bentota, Memorial del tsunami y Fuerte holandés UNESCO de Galle antes del regreso por la noche."
+      "description": "Recogida por la mañana y viaje al sur. Criadero de tortugas, barco en el Bentota, Memorial del tsunami y Fuerte holandés UNESCO de Galle antes del regreso por la noche.",
+      "highlights": [
+        "Criadero de tortugas marinas, visita de conservación y especies de tortugas",
+        "Paseo en barco por el río Bentota, manglares y fauna",
+        "Memorial del tsunami, historia del tsunami de 2004",
+        "Fuerte holandés de Galle, murallas de la UNESCO y vistas al océano"
+      ],
+      "location": {
+        "region": "Provincia del Sur"
+      },
+      "images": [
+        {
+          "alt": "Torre del reloj y murallas del fuerte de Galle",
+          "title": "Torre del reloj del fuerte de Galle"
+        }
+      ],
+      "locations": [
+        "Criadero de tortugas marinas",
+        "Río Bentota",
+        "Memorial del tsunami",
+        "Galle Dutch Fort"
+      ],
+      "optionalActivities": [
+        "Opcional: parada en un café dentro del fuerte de Galle o más tiempo en las murallas"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "¿Es este un tour privado?",
       "answer": "Sí. Todos los tours de un día a Hai Sri Lanka son privados para su grupo."
+    }
+  ],
+  "destinations": [
+    "Galle",
+    "Galle Fort",
+    "Bentota",
+    "Provincia del Sur"
+  ],
+  "route": [
+    {
+      "name": "Criadero de tortugas marinas"
+    },
+    {
+      "name": "Río Bentota"
+    },
+    {
+      "name": "Memorial del tsunami"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Torre del reloj y murallas del fuerte de Galle en un tour privado de un día",
+    "title": "Excursión de un día a Galle"
+  },
+  "gallery": [
+    {
+      "alt": "Histórica torre del reloj de piedra del fuerte de Galle con visitantes en las murallas",
+      "title": "Torre del reloj del fuerte de Galle"
+    },
+    {
+      "alt": "Viajeros en el faro de Galle sobre las murallas del fuerte holandés al atardecer",
+      "title": "Faro de Galle"
+    },
+    {
+      "alt": "Interior de la iglesia reformada holandesa del fuerte de Galle",
+      "title": "Iglesia reformada holandesa"
+    },
+    {
+      "alt": "Lápidas holandesas históricas en la Groote Kerk del fuerte de Galle",
+      "title": "Lápidas de la iglesia holandesa"
+    },
+    {
+      "alt": "Tortugas marinas en un criadero de la costa sur",
+      "title": "Criadero de tortugas marinas"
+    },
+    {
+      "alt": "Paseo en barco por los manglares de la costa sur",
+      "title": "Paseo en barco por el río Bentota"
+    }
+  ],
+  "location": {
+    "region": "Provincia del Sur"
+  },
+  "images": [
+    {
+      "alt": "Torre del reloj y murallas del fuerte de Galle",
+      "title": "Excursión de un día a Galle"
+    }
+  ],
+  "includes": [
+    "Vehículo privado con aire acondicionado",
+    "Conductor profesional de habla inglesa",
+    "Recogida y traslado de regreso",
+    "Combustible y aparcamiento",
+    "Servicio las 24 horas",
+    "Agua embotellada gratuita"
+  ],
+  "excludes": [
+    "Entradas",
+    "Almuerzo"
+  ],
+  "faq": [
+    {
+      "question": "¿Es un tour privado?",
+      "answer": "Sí. Todas las excursiones de un día de Hai Sri Lanka son privadas para su grupo."
     }
   ]
 }

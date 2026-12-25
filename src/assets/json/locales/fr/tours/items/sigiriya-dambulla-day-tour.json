@@ -48,8 +48,75 @@
   "itinerary": [
     {
       "title": "Sigiriya, Dambulla et Habarana",
-      "description": "Prise en charge le matin, puis journée privée : Rocher du Lion de Sigiriya, temple des grottes de Dambulla et Bouddha doré, safari villageois à Habarana et safari éléphants au parc éco. Retour à l’hôtel le soir."
+      "description": "Prise en charge le matin, puis journée privée : Rocher du Lion de Sigiriya, temple des grottes de Dambulla et Bouddha doré, safari villageois à Habarana et safari éléphants au parc éco. Retour à l’hôtel le soir.",
+      "highlights": [
+        "Rocher du Lion à Sigiriya, ascension de la forteresse",
+        "Temple rupestre de Dambulla et Bouddha d’or",
+        "Safari au village de Habarana",
+        "Safari éléphants à Habarana dans le parc écologique"
+      ],
+      "location": {
+        "region": "Province du Centre"
+      },
+      "images": [
+        {
+          "alt": "Voyageurs au Temple d’or de Dambulla"
+        }
+      ],
+      "optionalActivities": [
+        "En option : plus de temps dans les jardins d’eau de Sigiriya ou pause café à Habarana"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Sigiriya",
+    "Dambulla",
+    "Habarana",
+    "Province du Centre"
+  ],
+  "heroImage": {
+    "alt": "Forteresse du Rocher du Lion à Sigiriya lors d’une excursion dans le Triangle culturel",
+    "title": "Excursion d’une journée à Sigiriya"
+  },
+  "gallery": [
+    {
+      "alt": "Forteresse du Rocher du Lion à Sigiriya dominant la jungle"
+    },
+    {
+      "alt": "Voyageurs au Temple d’or de Dambulla et sa statue géante de Bouddha",
+      "title": "Temple rupestre de Dambulla et Bouddha d’or"
+    },
+    {
+      "alt": "Voyageurs avec leur guide au temple rupestre de Dambulla",
+      "title": "Temple rupestre de Dambulla"
+    },
+    {
+      "alt": "Safari au village de Habarana en char à bœufs traditionnel",
+      "title": "Safari au village de Habarana"
+    },
+    {
+      "alt": "Éléphants sauvages lors d’un safari au parc écologique de Habarana"
+    }
+  ],
+  "location": {
+    "region": "Province du Centre"
+  },
+  "images": [
+    {
+      "title": "Excursion d’une journée à Sigiriya et Dambulla"
+    }
+  ],
+  "includes": [
+    "Véhicule privé climatisé",
+    "Chauffeur professionnel anglophone",
+    "Prise en charge et dépose",
+    "Carburant et frais de stationnement",
+    "Service 24 h/24",
+    "Eau en bouteille offerte"
+  ],
+  "excludes": [
+    "Droits d’entrée",
+    "Déjeuner"
+  ]
 }

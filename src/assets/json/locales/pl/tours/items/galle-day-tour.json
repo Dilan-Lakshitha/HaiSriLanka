@@ -48,13 +48,112 @@
   "itinerary": [
     {
       "title": "Południowe wybrzeże: żółwie, Bentota, memoriał i Fort Galle",
-      "description": "Poranny odbiór i jazda na południe. Wylęgarnia żółwi, rejs po Bentocie, Memoriał tsunami i holenderski Fort Galle UNESCO przed wieczornym powrotem."
+      "description": "Poranny odbiór i jazda na południe. Wylęgarnia żółwi, rejs po Bentocie, Memoriał tsunami i holenderski Fort Galle UNESCO przed wieczornym powrotem.",
+      "highlights": [
+        "Wylęgarnia żółwi morskich, wizyta poświęcona ochronie i gatunkom żółwi",
+        "Rejs łodzią po rzece Bentota, namorzyny i dzika przyroda",
+        "Pomnik tsunami, historia tsunami z 2004 roku",
+        "Holenderski fort Galle, mury z listy UNESCO i widoki na ocean"
+      ],
+      "location": {
+        "region": "Prowincja Południowa"
+      },
+      "images": [
+        {
+          "alt": "Wieża zegarowa i mury fortu Galle",
+          "title": "Wieża zegarowa w forcie Galle"
+        }
+      ],
+      "locations": [
+        "Wylęgarnia żółwi morskich",
+        "Rzeka Bentota",
+        "Pomnik tsunami",
+        "Galle Dutch Fort"
+      ],
+      "optionalActivities": [
+        "Opcjonalnie: przerwa na kawę w forcie Galle lub więcej czasu na murach"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Czy to prywatna wycieczka?",
       "answer": "Tak. Wszystkie jednodniowe wycieczki po Hai Sri Lance są prywatne dla Twojej grupy."
+    }
+  ],
+  "destinations": [
+    "Galle",
+    "Galle Fort",
+    "Bentota",
+    "Prowincja Południowa"
+  ],
+  "route": [
+    {
+      "name": "Wylęgarnia żółwi morskich"
+    },
+    {
+      "name": "Rzeka Bentota"
+    },
+    {
+      "name": "Pomnik tsunami"
+    },
+    {}
+  ],
+  "heroImage": {
+    "alt": "Wieża zegarowa i mury fortu Galle podczas prywatnej wycieczki",
+    "title": "Jednodniowa wycieczka do Galle"
+  },
+  "gallery": [
+    {
+      "alt": "Historyczna kamienna wieża zegarowa w forcie Galle z turystami na murach",
+      "title": "Wieża zegarowa w forcie Galle"
+    },
+    {
+      "alt": "Goście przy latarni w Galle na murach holenderskiego fortu o zachodzie słońca",
+      "title": "Latarnia morska w Galle"
+    },
+    {
+      "alt": "Wnętrze holenderskiego kościoła reformowanego w forcie Galle",
+      "title": "Holenderski kościół reformowany"
+    },
+    {
+      "alt": "Historyczne holenderskie nagrobki w Groote Kerk w forcie Galle",
+      "title": "Nagrobki kościoła holenderskiego"
+    },
+    {
+      "alt": "Żółwie morskie w wylęgarni na południowym wybrzeżu",
+      "title": "Wylęgarnia żółwi morskich"
+    },
+    {
+      "alt": "Rejs łodzią przez namorzyny południowego wybrzeża",
+      "title": "Rejs łodzią po rzece Bentota"
+    }
+  ],
+  "location": {
+    "region": "Prowincja Południowa"
+  },
+  "images": [
+    {
+      "alt": "Wieża zegarowa i mury fortu Galle",
+      "title": "Jednodniowa wycieczka do Galle"
+    }
+  ],
+  "includes": [
+    "Prywatny klimatyzowany samochód",
+    "Profesjonalny kierowca mówiący po angielsku",
+    "Odbiór i odwiezienie",
+    "Paliwo i opłaty parkingowe",
+    "Obsługa całodobowa",
+    "Darmowa woda butelkowana"
+  ],
+  "excludes": [
+    "Opłaty za wstęp",
+    "Obiad"
+  ],
+  "faq": [
+    {
+      "question": "Czy to prywatna wycieczka?",
+      "answer": "Tak. Wszystkie jednodniowe wycieczki Hai Sri Lanka są prywatne dla Twojej grupy."
     }
   ]
 }

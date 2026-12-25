@@ -48,8 +48,75 @@
   "itinerary": [
     {
       "title": "Sigiriya, Dambulla & Habarana",
-      "description": "Morgendliche Hotelabholung, dann ein privater Kulturdreieck Tag: Sigiriya Löwenfelsen, Höhlentempel Dambulla und Goldener Buddha, Dorf Safari Habarana und Elefantensafari im Ökopark. Abends Rückfahrt zum Hotel."
+      "description": "Morgendliche Hotelabholung, dann ein privater Kulturdreieck Tag: Sigiriya Löwenfelsen, Höhlentempel Dambulla und Goldener Buddha, Dorf Safari Habarana und Elefantensafari im Ökopark. Abends Rückfahrt zum Hotel.",
+      "highlights": [
+        "Löwenfelsen Sigiriya, Aufstieg zur Festung",
+        "Dambulla Höhlentempel und Goldener Buddha",
+        "Dorfsafari in Habarana",
+        "Elefantensafari in Habarana im Ökopark"
+      ],
+      "location": {
+        "region": "Zentralprovinz"
+      },
+      "images": [
+        {
+          "alt": "Reisende am Goldenen Tempel in Dambulla"
+        }
+      ],
+      "optionalActivities": [
+        "Optional: mehr Zeit in den Wassergärten von Sigiriya oder eine Cafépause in Habarana"
+      ]
     }
   ],
-  "faqs": []
+  "faqs": [],
+  "destinations": [
+    "Sigiriya",
+    "Dambulla",
+    "Habarana",
+    "Zentralprovinz"
+  ],
+  "heroImage": {
+    "alt": "Löwenfelsenfestung Sigiriya auf einer Tagestour ins Kulturdreieck",
+    "title": "Sigiriya Tagestour"
+  },
+  "gallery": [
+    {
+      "alt": "Löwenfelsenfestung Sigiriya über dem Dschungel"
+    },
+    {
+      "alt": "Gäste am Goldenen Tempel von Dambulla mit der riesigen Buddhastatue",
+      "title": "Dambulla Höhlentempel und Goldener Buddha"
+    },
+    {
+      "alt": "Reisende mit Guide am Dambulla Höhlentempel",
+      "title": "Dambulla Höhlentempel"
+    },
+    {
+      "alt": "Dorfsafari in Habarana mit traditionellem Ochsenkarren",
+      "title": "Dorfsafari in Habarana"
+    },
+    {
+      "alt": "Wilde Elefanten bei einer Ökopark Safari in Habarana"
+    }
+  ],
+  "location": {
+    "region": "Zentralprovinz"
+  },
+  "images": [
+    {
+      "title": "Sigiriya und Dambulla Tagestour"
+    }
+  ],
+  "includes": [
+    "Klimatisierter Privatwagen",
+    "Englischsprachiger professioneller Fahrer",
+    "Abholung und Rücktransfer",
+    "Kraftstoff und Parkgebühren",
+    "Service rund um die Uhr",
+    "Kostenloses Flaschenwasser"
+  ],
+  "excludes": [
+    "Eintrittsgelder",
+    "Mittagessen"
+  ]
 }

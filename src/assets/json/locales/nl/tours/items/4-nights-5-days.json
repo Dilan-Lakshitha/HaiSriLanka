@@ -10,19 +10,19 @@
   "highlights": [
     {
       "title": "Sigiriya or Pidurangala",
-      "description": "Climb Lion Rock or the quieter Pidurangala ridge, with village life or an elephant safari option in the Cultural Triangle."
+      "description": "Beklim de Leeuwenrots of de rustigere Pidurangala rug, met dorpsleven of een olifantensafari in de Culturele Driehoek."
     },
     {
-      "title": "Dambulla, spice and Kandy culture",
-      "description": "Cave temples, a spice garden stop, and a Kandyan cultural evening as you travel into the hill capital."
+      "title": "Dambulla, specerijen en cultuur in Kandy",
+      "description": "Grottempels, een stop bij een specerijentuin en een Kandyaanse cultuuravond op weg naar de hoofdstad van het heuvelland."
     },
     {
-      "title": "Temple of the Tooth, tea and Ella",
-      "description": "Sacred Kandy, tea country roads, and arrival in Ella’s cool highlands."
+      "title": "Tempel van de Tand, thee en Ella",
+      "description": "Het heilige Kandy, wegen door het theeland en aankomst in het koele hoogland van Ella."
     },
     {
-      "title": "Train, Yala and the south coast",
-      "description": "A scenic rail segment, Yala safari, then Mirissa, Galle Fort, and Bentota to close the circuit."
+      "title": "Trein, Yala en de zuidkust",
+      "description": "Een schilderachtig treintraject, Yala safari en daarna Mirissa, Galle Fort en Bentota als afsluiting van de rondreis."
     }
   ],
   "included": [
@@ -45,34 +45,207 @@
   },
   "itinerary": [
     {
-      "title": "BIA / Hotel to Sigiriya",
-      "description": "Reis landinwaarts naar Sigiriya voor een dorpstour of olifantensafari in Minneriya, Kaudulla of Hurulu Eco Park, plus Pidurangala of Lion Rock."
+      "title": "Luchthaven BIA / hotel naar Sigiriya",
+      "description": "Reis landinwaarts naar Sigiriya voor een dorpstour of olifantensafari in Minneriya, Kaudulla of Hurulu Eco Park, plus Pidurangala of Lion Rock.",
+      "highlights": [
+        "Dorpstour of safari in Minneriya / Kaudulla / ecopark",
+        "Pidurangala rots / Leeuwenrots"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Gasten bij de Sigiriya rots"
+        }
+      ],
+      "accommodation": "Hotel in Sigiriya",
+      "locations": [
+        "Luchthaven BIA / hotel",
+        "Sigiriya"
+      ]
     },
     {
       "title": "Sigiriya Kandy",
-      "description": "Verlaat de Driehoek via de Dambulla grottempel en de Matale Spice Garden, bezoek vervolgens een edelstenenmuseum en geniet 's avonds van een Kandyan culturele dans."
+      "description": "Verlaat de Driehoek via de Dambulla grottempel en de Matale Spice Garden, bezoek vervolgens een edelstenenmuseum en geniet 's avonds van een Kandyan culturele dans.",
+      "highlights": [
+        "Bezoek aan de grottempel van Dambulla",
+        "Specerijentuin in Matale",
+        "Edelsteenmuseum",
+        "Culturele dans in Kandy"
+      ],
+      "location": {
+        "region": "Centrale Provincie"
+      },
+      "images": [
+        {
+          "alt": "Reizigers bij de grottempel van Dambulla"
+        }
+      ],
+      "accommodation": "Hotel in Kandy"
     },
     {
-      "title": "Kandy to Ella",
-      "description": "'s Ochtends bij de Tempel van de Tandrelikwie, klim vervolgens naar het theeland voor een plantage- en fabrieksbezoek voordat u aan een stadstour door Ella begint."
+      "title": "Van Kandy naar Ella",
+      "description": "'s Ochtends bij de Tempel van de Tandrelikwie, klim vervolgens naar het theeland voor een plantage- en fabrieksbezoek voordat u aan een stadstour door Ella begint.",
+      "highlights": [
+        "Tempel van de Tandrelikwie",
+        "Bezoek aan de theeplantage en theefabriek",
+        "Stadstour Ella"
+      ],
+      "location": {
+        "region": "Provincie Uva"
+      },
+      "images": [
+        {
+          "alt": "Gezin bij de Nine Arch Bridge in Ella"
+        }
+      ],
+      "accommodation": "Hotel in Ella",
+      "locations": [
+        "Kandy",
+        "Theeland",
+        "Ella"
+      ]
     },
     {
-      "title": "Ella to Yala",
-      "description": "Berijd de schilderachtige trein door de heuvels, pauzeer bij Ravana Falls en ga vervolgens verder naar Yala voor een safari in het nationale park."
+      "title": "Van Ella naar Yala",
+      "description": "Berijd de schilderachtige trein door de heuvels, pauzeer bij Ravana Falls en ga vervolgens verder naar Yala voor een safari in het nationale park.",
+      "highlights": [
+        "Treinrit",
+        "Ravana waterval",
+        "Safari in het Yala National Park"
+      ],
+      "location": {
+        "region": "Zuidelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Wildsafari in het Yala National Park"
+        }
+      ],
+      "accommodation": "Hotel in Yala",
+      "locations": [
+        "Ella",
+        "Ravana watervallen",
+        "Yala"
+      ]
     },
     {
-      "title": "Yala to Afzetten",
-      "description": "Kustfinale met dolfijnen en walvissen spotten in Mirissa, Galle Dutch Fort, een schildpaddenkwekerij en een Bentota bootsafari voordat u naar uw hotel of de luchthaven wordt gebracht."
+      "title": "Van Yala naar Afzetten",
+      "description": "Kustfinale met dolfijnen en walvissen spotten in Mirissa, Galle Dutch Fort, een schildpaddenkwekerij en een Bentota bootsafari voordat u naar uw hotel of de luchthaven wordt gebracht.",
+      "highlights": [
+        "Dolfijnen en walvissen spotten in Mirissa",
+        "Galle Dutch Fort",
+        "Schildpaddenkwekerij",
+        "Bootsafari in Bentota",
+        "Afzetten bij het hotel / op de luchthaven"
+      ],
+      "location": {
+        "region": "Zuidelijke Provincie"
+      },
+      "images": [
+        {
+          "alt": "Bootsafari langs de zuidkust",
+          "title": "Bootsafari in Bentota"
+        }
+      ],
+      "locations": [
+        "Mirissa",
+        "Galle",
+        "Bentota",
+        "Hotel / luchthaven"
+      ]
     }
   ],
   "faqs": [
     {
       "question": "Kan het reisschema worden aangepast?",
-      "answer": "Ja. We stemmen het tempo, de hotels en de ervaringen af ​​ to bijvoorbeeld het kiezen van een dorpstour of een olifantensafari op dag 1 to op basis van uw voorkeuren."
+      "answer": "Ja. We stemmen het tempo, de hotels en de ervaringen af , bijvoorbeeld het kiezen van een dorpstour of een olifantensafari op dag 1, op basis van uw voorkeuren."
     },
     {
       "question": "Is het spotten van walvissen seizoensgebonden?",
       "answer": "Het spotten van dolfijnen en walvissen in Mirissa is doorgaans het beste van november tot april. Buiten het hoogseizoen raden wij andere kustalternatieven aan."
+    }
+  ],
+  "route": [
+    {
+      "name": "Luchthaven"
+    },
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "heroImage": {
+    "alt": "Sigiriya rots tijdens een privéreis van vijf dagen door Sri Lanka",
+    "title": "4 nachten 5 dagen"
+  },
+  "gallery": [
+    {},
+    {
+      "alt": "Reizigers bij de grottempel van Dambulla op weg naar Kandy"
+    },
+    {
+      "alt": "Gezin bij de Nine Arch Bridge in Ella"
+    },
+    {
+      "alt": "Wildsafari in het Yala National Park"
+    },
+    {
+      "alt": "Bootsafari aan de zuidkust bij Galle en Bentota",
+      "title": "Zuidkust"
+    },
+    {
+      "alt": "Gasten wassen een olifant in de rivier",
+      "title": "Olifantenbeleving"
+    },
+    {
+      "alt": "Olifanten die baden in een rivier in Sri Lanka",
+      "title": "Olifanten bij de rivier"
+    },
+    {
+      "alt": "Gezin tijdens een tractorrit door een dorp in Sri Lanka",
+      "title": "Dorpstour"
+    },
+    {
+      "alt": "Gasten en gids lachen in een tuktuk",
+      "title": "Tuktuk momenten"
+    }
+  ],
+  "location": {
+    "region": "Het hele eiland"
+  },
+  "images": [
+    {
+      "alt": "4 nachten 5 dagen",
+      "title": "4 nachten 5 dagen"
+    }
+  ],
+  "includes": [
+    "Privévoertuig met airconditioning",
+    "Professionele Engelstalige chauffeur",
+    "Verblijf en maaltijden van de chauffeur",
+    "Ophalen en terugbrengen",
+    "Brandstof en parkeerkosten",
+    "24 uursservice",
+    "Gratis flessenwater",
+    "4 sterrenhotel met halfpension"
+  ],
+  "excludes": [
+    "Toegangsprijzen",
+    "Lunch"
+  ],
+  "faq": [
+    {
+      "question": "Kan de reisroute worden aangepast?",
+      "answer": "Ja. We stemmen tempo, hotels en belevenissen af op uw wensen, bijvoorbeeld de keuze tussen dorpstour en olifantensafari op dag 1."
+    },
+    {
+      "question": "Is walvissen spotten seizoensgebonden?",
+      "answer": "Dolfijnen en walvissen spotten in Mirissa is meestal het best van november tot april. Buiten het hoogseizoen stellen we andere kustactiviteiten voor."
     }
   ]
 }
